@@ -1,0 +1,11 @@
+{
+  "method": "Paired bootstrap within each of six fixed synthetic families",
+  "seed": 72119,
+  "repetitions": 10000,
+  "mean_rank_difference": -0.0369605142332415,
+  "percentile_95_interval": [
+    -0.12017906336088154,
+    0.05280073461891644
+  ],
+  "scope": "Uncertainty within these synthetic generators only; not probability of winning the course competition"
+}

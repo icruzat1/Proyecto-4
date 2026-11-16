@@ -128,3 +128,9 @@ Se desactiva por defecto el contador de ciclos de 32 bits heredado del Proyecto 
 | `output/pdf/` | Informe previo a FPGA y figuras |
 
 Las métricas antiguas de `evidence/setup/` corresponden exclusivamente a HOLD y no describen el trading actual. El repositorio autorizado es privado `icruzat1/Proyecto-4`; ningún acceso a Maxtel-USA forma parte del flujo.
+
+## Cierre de la evaluación competitiva
+
+Se compararon 120 configuraciones y dos referencias en 72 series sintéticas, con semillas separadas de desarrollo y validación, además de ocho tramos de práctica. Se conserva reversión 64/8/16 porque la candidata ganadora de desarrollo no superó las comprobaciones fijadas. La justificación está en `docs/competencia.md`; reproducir con `python3 strategy/competition.py`. El PDF incluye la comparación ampliada.
+
+Para trabajar en este Mac, el siguiente paso operativo es la prueba de placa de `docs/validacion_fisica.md`. Windows es una plataforma adicional cuya ejecución sigue sin comprobarse. La sincronización remota depende de resolver el acceso a GitHub desde este entorno.

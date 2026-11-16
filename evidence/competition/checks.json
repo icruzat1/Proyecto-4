@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Deterministic generators for six families",
+    "Different development and validation seeds produce different series",
+    "2048 integer prices in1..255 per generator",
+    "Exact tie receives relative rank0.5",
+    "HOLD ranks1 against constant-price buy/hold rank0 after fee5"
+  ],
+  "reference": "Uses existing tested strategy/reference.py simulate for all accounting"
+}

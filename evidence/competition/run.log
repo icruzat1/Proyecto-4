@@ -1,0 +1,39 @@
+Completed development
+Completed validation
+{
+  "development_winner": "reversion_w32_t12_q48",
+  "selected": "reversion_w64_t8_q16",
+  "gates": {
+    "validation_rank": false,
+    "practice_full": false,
+    "practice_second_half": false
+  },
+  "validation_existing": {
+    "candidate": "reversion_w64_t8_q16",
+    "mode": "reversion",
+    "window": 64,
+    "threshold": 8,
+    "quantity": 16,
+    "mean_rank": 0.5666896235078054,
+    "mean_equity": 9890.583333333334,
+    "median_equity": 10060.0,
+    "minimum_equity": 7790,
+    "fraction_profitable": 0.5555555555555556,
+    "fraction_beats_buy_hold": 0.5277777777777778,
+    "worst_drawdown": 2798
+  },
+  "validation_proposed": {
+    "candidate": "reversion_w32_t12_q48",
+    "mode": "reversion",
+    "window": 32,
+    "threshold": 12,
+    "quantity": 48,
+    "mean_rank": 0.5297291092745638,
+    "mean_equity": 9901.888888888889,
+    "median_equity": 10196.0,
+    "minimum_equity": 3437,
+    "fraction_profitable": 0.5555555555555556,
+    "fraction_beats_buy_hold": 0.6666666666666666,
+    "worst_drawdown": 7326
+  }
+}

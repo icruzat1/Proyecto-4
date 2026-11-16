@@ -289,6 +289,40 @@ def main():
                'Yosys0.68+130 y nextpnr0.11.1-13. Consultar logs, versiones y hashes del repositorio '
                'privado icruzat1/Proyecto-4. No se atribuyen resultados a hardware físico.',size=8.5)
         p.finish()
+        competition=json.loads((ROOT/'evidence/competition/summary.json').read_text())
+        p=Page(pdf,9,'Evaluación competitiva ampliada','120 configuraciones, dos referencias y 72 series sintéticas')
+        p.para('Se compararon reversión y momentum, ventanas 16/32/64, umbrales 2/4/8/12 y '
+               'posiciones objetivo 8/16/32/48/63. Se añadieron mantener y comprar/mantener causal. '
+               'Cada simulación respeta comisión, restricciones de caja y ejecución al precio siguiente.')
+        p.para('Se utilizaron seis familias de precios y seis semillas por familia para desarrollo, '
+               'y otras seis semillas para validación. Las familias cubren tendencias ascendentes y '
+               'descendentes, reversión, caminatas aleatorias, saltos y cambios de comportamiento. '
+               'También se evaluaron ocho tramos de práctica. Todas las series artificiales tienen 2.048 ticks.')
+        p.heading('Selección y comprobación')
+        p.para('El criterio declarado elige por rango relativo medio en desarrollo. Para sustituir '
+               'la versión existente exige mejorar ese rango en validación y conservar o mejorar el '
+               'patrimonio en práctica completa y segunda mitad reiniciada. Estos criterios son una '
+               'decisión de desarrollo, basada en comparaciones entre candidatos simulados.')
+        p.table(['Medición','Actual 64/8/16','Candidata 32/12/48'],[
+            ['Rango medio en validación','0,5667','0,5297'],
+            ['Patrimonio medio de validación','9.890,58','9.901,89'],
+            ['Menor patrimonio en validación','7.790','3.437'],
+            ['Patrimonio práctica completa','11.003','9.485'],
+            ['Segunda mitad reiniciada','9.181','6.923']],widths=[.44,.28,.28],fontsize=9)
+        p.para('La candidata lideró el desarrollo, pero falló las tres condiciones de sustitución. '
+               'Se conserva reversión 64/8/16 para la primera prueba en placa. La pequeña diferencia '
+               'en patrimonio medio sintético no compensa la peor posición relativa y los resultados '
+               'inferiores en las comprobaciones fijadas.')
+        p.heading('Alcance de esta decisión')
+        p.para('Los grupos rivales y las series de competencia son desconocidos. El enunciado no '
+               'precisa cómo agrega las tres rondas. El rango simulado no representa una predicción '
+               'de la clasificación real. Las familias sintéticas tienen igual peso por decisión '
+               'experimental. La media de validación de ambas candidatas está bajo 10.000, por lo '
+               'que el estudio tampoco demuestra rentabilidad general.')
+        p.para('Reproducir con python3 strategy/competition.py. Resultados completos, semillas, '
+               'hashes y criterios en evidence/competition/ y docs/competencia.md. Las verificaciones '
+               'del firmware y los bitstreams de las páginas anteriores corresponden a la estrategia conservada.',size=9)
+        p.finish()
     print(output)
 
 if __name__=='__main__':main()
