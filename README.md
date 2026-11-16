@@ -76,3 +76,7 @@ El ensamblador admite `lui`, `addi`, `andi`, `add`, `sub`, `lw`, `sw`, `beq`, `b
 ## Verificación pendiente
 
 Las pruebas físicas necesitan la Go Board y la FPGA maestra. Los comandos Windows están preparados mediante Python y rutas relativas, pero deben ejecutarse en Windows para confirmar esa plataforma. La comparación completa con una referencia de inversión se implementará junto con la estrategia.
+
+## Referencia de estrategia
+
+La evaluación exploratoria está en `docs/estrategia.md`. Ejecutar `python3 strategy/evaluate.py` reproduce la selección de parámetros y genera métricas y decisiones en `evidence/strategy/`. La candidata Python usa reversión a la media de 64 precios, umbral 8 y posición objetivo de 16 acciones. Su traslado a assembly y la medición de ciclos están pendientes. `sw/trade.s` continúa verificando la integración mediante mantener.

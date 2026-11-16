@@ -1,0 +1,6 @@
+mode,window,threshold,quantity,training_score,equity,orders,commissions,max_drawdown
+reversion,64,8,16,11473,9181,7,35,1744
+reversion,16,8,16,11337,9079,5,25,1632
+reversion,32,8,16,10950,8983,5,25,1744
+reversion,8,12,16,10731,8955,1,5,1856
+reversion,16,12,16,10731,8955,1,5,1856

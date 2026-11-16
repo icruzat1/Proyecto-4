@@ -1,0 +1,6 @@
+{
+  "mode": "reversion",
+  "window": 64,
+  "threshold": 8,
+  "quantity": 16
+}

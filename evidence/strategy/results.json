@@ -1,0 +1,236 @@
+{
+  "selected": {
+    "mode": "reversion",
+    "window": 64,
+    "threshold": 8,
+    "quantity": 16
+  },
+  "full": {
+    "equity": 11003,
+    "orders": 33,
+    "commissions": 165,
+    "max_drawdown": 1744
+  },
+  "comparisons": [
+    {
+      "series": "first_half",
+      "strategy": "selected",
+      "equity": 11822,
+      "orders": 26,
+      "commissions": 130,
+      "max_drawdown": 698
+    },
+    {
+      "series": "first_half",
+      "strategy": "hold",
+      "equity": 10000,
+      "orders": 0,
+      "commissions": 0,
+      "max_drawdown": 0
+    },
+    {
+      "series": "first_half",
+      "strategy": "buy_hold_spi",
+      "equity": 11003,
+      "orders": 1,
+      "commissions": 5,
+      "max_drawdown": 6111
+    },
+    {
+      "series": "first_half",
+      "strategy": "original_reversion",
+      "equity": 10523,
+      "orders": 113,
+      "commissions": 565,
+      "max_drawdown": 878
+    },
+    {
+      "series": "first_half",
+      "strategy": "course_buy_hold",
+      "equity": 10853,
+      "orders": 1,
+      "commissions": 5,
+      "max_drawdown": 6402
+    },
+    {
+      "series": "second_half",
+      "strategy": "selected",
+      "equity": 9181,
+      "orders": 7,
+      "commissions": 35,
+      "max_drawdown": 1744
+    },
+    {
+      "series": "second_half",
+      "strategy": "hold",
+      "equity": 10000,
+      "orders": 0,
+      "commissions": 0,
+      "max_drawdown": 0
+    },
+    {
+      "series": "second_half",
+      "strategy": "buy_hold_spi",
+      "equity": 6030,
+      "orders": 1,
+      "commissions": 5,
+      "max_drawdown": 7076
+    },
+    {
+      "series": "second_half",
+      "strategy": "original_reversion",
+      "equity": 9673,
+      "orders": 43,
+      "commissions": 215,
+      "max_drawdown": 1112
+    },
+    {
+      "series": "second_half",
+      "strategy": "course_buy_hold",
+      "equity": 6035,
+      "orders": 1,
+      "commissions": 5,
+      "max_drawdown": 6960
+    },
+    {
+      "series": "full",
+      "strategy": "selected",
+      "equity": 11003,
+      "orders": 33,
+      "commissions": 165,
+      "max_drawdown": 1744
+    },
+    {
+      "series": "full",
+      "strategy": "hold",
+      "equity": 10000,
+      "orders": 0,
+      "commissions": 0,
+      "max_drawdown": 0
+    },
+    {
+      "series": "full",
+      "strategy": "buy_hold_spi",
+      "equity": 6845,
+      "orders": 1,
+      "commissions": 5,
+      "max_drawdown": 7434
+    },
+    {
+      "series": "full",
+      "strategy": "original_reversion",
+      "equity": 10185,
+      "orders": 155,
+      "commissions": 775,
+      "max_drawdown": 1112
+    },
+    {
+      "series": "full",
+      "strategy": "course_buy_hold",
+      "equity": 6497,
+      "orders": 1,
+      "commissions": 5,
+      "max_drawdown": 7788
+    }
+  ],
+  "stress": [
+    {
+      "series": "flat",
+      "equity": 10000,
+      "orders": 0,
+      "commissions": 0,
+      "max_drawdown": 0
+    },
+    {
+      "series": "up",
+      "equity": 10000,
+      "orders": 0,
+      "commissions": 0,
+      "max_drawdown": 0
+    },
+    {
+      "series": "down",
+      "equity": 10000,
+      "orders": 0,
+      "commissions": 0,
+      "max_drawdown": 0
+    },
+    {
+      "series": "alternating_extremes",
+      "equity": 64,
+      "orders": 6,
+      "commissions": 30,
+      "max_drawdown": 9936
+    },
+    {
+      "series": "random_walk_0",
+      "equity": 10683,
+      "orders": 17,
+      "commissions": 85,
+      "max_drawdown": 586
+    },
+    {
+      "series": "random_walk_1",
+      "equity": 9229,
+      "orders": 7,
+      "commissions": 35,
+      "max_drawdown": 1162
+    },
+    {
+      "series": "random_walk_2",
+      "equity": 9800,
+      "orders": 8,
+      "commissions": 40,
+      "max_drawdown": 746
+    },
+    {
+      "series": "random_walk_3",
+      "equity": 9979,
+      "orders": 17,
+      "commissions": 85,
+      "max_drawdown": 848
+    },
+    {
+      "series": "random_walk_4",
+      "equity": 9989,
+      "orders": 15,
+      "commissions": 75,
+      "max_drawdown": 528
+    },
+    {
+      "series": "random_walk_5",
+      "equity": 10158,
+      "orders": 10,
+      "commissions": 50,
+      "max_drawdown": 592
+    },
+    {
+      "series": "random_walk_6",
+      "equity": 10346,
+      "orders": 14,
+      "commissions": 70,
+      "max_drawdown": 970
+    },
+    {
+      "series": "random_walk_7",
+      "equity": 11120,
+      "orders": 16,
+      "commissions": 80,
+      "max_drawdown": 336
+    },
+    {
+      "series": "random_walk_8",
+      "equity": 9557,
+      "orders": 15,
+      "commissions": 75,
+      "max_drawdown": 1246
+    },
+    {
+      "series": "random_walk_9",
+      "equity": 10009,
+      "orders": 11,
+      "commissions": 55,
+      "max_drawdown": 986
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+series,equity,orders,commissions,max_drawdown
+flat,10000,0,0,0
+up,10000,0,0,0
+down,10000,0,0,0
+alternating_extremes,64,6,30,9936
+random_walk_0,10683,17,85,586
+random_walk_1,9229,7,35,1162
+random_walk_2,9800,8,40,746
+random_walk_3,9979,17,85,848
+random_walk_4,9989,15,75,528
+random_walk_5,10158,10,50,592
+random_walk_6,10346,14,70,970
+random_walk_7,11120,16,80,336
+random_walk_8,9557,15,75,1246
+random_walk_9,10009,11,55,986
