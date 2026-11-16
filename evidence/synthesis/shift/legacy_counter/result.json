@@ -1,0 +1,8 @@
+{
+  "lut4": 1164,
+  "bram": 12,
+  "logic_cells": 1336,
+  "fits": false,
+  "reason": "Initial configuration including inherited 32-bit cycle counter",
+  "peripheral_sha256": "3fb3cd50e8f3076056a90fff48f08c0b26d8c857db136e64c276c9c6d991c731"
+}

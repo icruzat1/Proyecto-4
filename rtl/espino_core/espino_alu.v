@@ -69,8 +69,12 @@ module espino_alu (
       ALU_AND:  result_o = operand_a_i & operand_b_i;
       ALU_SLT:  result_o = {31'b0, cmp_lt};
       ALU_SLTU: result_o = {31'b0, cmp_ltu};
-      // Shifts disabled to save LUTs
-      // ALU_SLL:  result_o = operand_a_i << shamt;
+      // Variant A: enable only the left shifter needed by precio * 64.
+      // No macro preserves the course baseline without shift hardware.
+`ifdef P4_SHIFT
+      ALU_SLL:  result_o = operand_a_i << shamt;
+`endif
+      // Right shifts remain disabled in every variant.
       // ALU_SRL:  result_o = operand_a_i >> shamt;
       // ALU_SRA:  result_o = a_s >>> shamt;
       default:  result_o = operand_a_i + operand_b_i;

@@ -1,0 +1,27 @@
+ERROR: Fallo de /Users/ics/oss-cad-suite/bin/yosys. Consulte /private/var/folders/dw/ln7pf6xs4b79_x3hzrw41vpw0000gn/T/p4-clean-eqru3s6h/build/window/full/synthesis.log.
+window: 68 instrucciones, 272 bytes código; RAM 2048 bytes.
+1. Analyzing design hierarchy..
+Top module:  \trade_top
+Used module:     \pochoco_soc
+Used module:         \pochoco_spi_slave
+Used module:         \pochoco_periph
+Used module:         \pochoco_window
+Used module:         \pochoco_ram
+Used module:         \espino_core
+Used module:             \espino_controller
+Used module:             \espino_load_store_unit
+Used module:             \espino_register_file
+Used module:                 \espino_regbank32
+Used module:             \espino_id_stage
+Used module:                 \espino_alu
+Used module:                 \espino_decoder
+Used module:             \espino_if_stage
+Parameter \NumWords = 512
+Parameter \MemFile = 96'011100110111011100101111011101000111001001100001011001000110010100101110011010000110010101111000
+
+15.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\pochoco_ram'.
+Parameter \NumWords = 512
+Parameter \MemFile = 96'011100110111011100101111011101000111001001100001011001000110010100101110011010000110010101111000
+Generating RTLIL representation for module `$paramod$9ea08668405c3d0c27b9c75ecda0c18c82c43b39\pochoco_ram'.
+rtl/pochoco_ram.v:36: ERROR: Can not open file `sw/trade.hex` for \$readmemh.
+

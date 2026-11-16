@@ -1,0 +1,2 @@
+PASS WINDOW SoC bus: window, SPI, periph, RAM, registered read mux
+tb/tb_window_bus.sv:48: $finish called at 430000 (1ps)

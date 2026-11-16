@@ -1,0 +1,96 @@
+window: 68 instrucciones, 272 bytes código; RAM 2048 bytes.
+es
+        - memory bits
+        - processes
+       28 cells
+       15   $scopeinfo
+       13   SB_RAM40_4K
+     1556 submodules
+      188   SB_CARRY
+       84   SB_DFF
+       49   SB_DFFE
+      193   SB_DFFER
+        8   SB_DFFR
+        3   SB_DFFS
+        4   SB_DFFSR
+     1027   SB_LUT4
+
+15.51. Executing CHECK pass (checking for obvious problems).
+Checking module trade_top...
+Found and reported 0 problems.
+
+15.52. Executing JSON backend.
+
+16. Printing statistics.
+
+=== trade_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1139 wires
+     4585 wire bits
+     1139 public wires
+     4585 public wire bits
+       21 ports
+       27 port bits
+     1584 cells
+       15   $scopeinfo
+      188   SB_CARRY
+       84   SB_DFF
+       49   SB_DFFE
+      193   SB_DFFER
+        8   SB_DFFR
+        3   SB_DFFS
+        4   SB_DFFSR
+     1027   SB_LUT4
+       13   SB_RAM40_4K
+
+End of script. Logfile hash: a395cab5b9, time: 2.45s, user: 1.91s, system: 0.04s, MEM: 61.77 MB peak
+Yosys 0.68+130 (git sha1 dd83bbad2-dirty, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)
+Time spent: 52% 11x techmap (1 sec), 19% 1x abc9_exe (0 sec), ...
+
+ 0.94 ns logic, 3.25 ns routing
+
+Info: Max frequency for clock 'i_Clk$SB_IO_IN_$glb_clk': 40.34 MHz (PASS at 25.00 MHz)
+
+Info: Max delay <async>                         -> posedge i_Clk$SB_IO_IN_$glb_clk: 2.00 ns
+Info: Max delay posedge i_Clk$SB_IO_IN_$glb_clk -> <async>                        : 4.19 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 5 endpoint(s)
+Info:          + represents [1,5) endpoint(s)
+Info: [ 15208,  16387) |+
+Info: [ 16387,  17566) |***+
+Info: [ 17566,  18745) |*****************+
+Info: [ 18745,  19924) |******+
+Info: [ 19924,  21103) |*******+
+Info: [ 21103,  22282) |**********+
+Info: [ 22282,  23461) |****+
+Info: [ 23461,  24640) | 
+Info: [ 24640,  25819) | 
+Info: [ 25819,  26998) |*+
+Info: [ 26998,  28177) |*****+
+Info: [ 28177,  29356) |*******************+
+Info: [ 29356,  30535) |**+
+Info: [ 30535,  31714) |***+
+Info: [ 31714,  32893) |*****+
+Info: [ 32893,  34072) |**+
+Info: [ 34072,  35251) |******+
+Info: [ 35251,  36430) |****************************************************+
+Info: [ 36430,  37609) |***************************+
+Info: [ 37609,  38788) |************************************************************ 
+
+Info: Program finished normally.
+
+
+{
+  "variant": "window",
+  "clock_target_mhz": 25,
+  "lut4": 1027,
+  "bram": 13,
+  "logic_cells": 1227,
+  "fmax_mhz": 40.34,
+  "bitstream_bytes": 32220,
+  "bitstream_sha256": "5376bec3224452fd35223028a86bcc0392caf0f8ea369be89a25474a3df1e97e",
+  "physical_test": false
+}

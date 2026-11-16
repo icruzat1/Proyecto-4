@@ -1,0 +1,11 @@
+PASS SPI all 255 legal prices at 1 MHz with phase variation
+PASS SPI mode 0 at 100 kHz
+PASS SPI DECISION latched per CS, update applies to following transaction
+PASS SPI PRICE read-clear and simultaneous arrival priority
+PASS SPI aborted frames 1..7 bits and recovery at next CS
+PASS SPI reset during partial frame and recovery
+PASS SPI ignores clocks while deselected after aborted 7-bit frame
+PASS SPI simultaneous CS assertion/clock discards stale partial counter
+PASS SPI deselected high SCLK then mode-0 recovery
+PASS protocol suite: 271 valid complete transfers
+tb/tb_spi_protocol.sv:165: $finish called at 2944440000 (1ps)

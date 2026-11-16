@@ -1,0 +1,2 @@
+PASS window unit: 1837 checked reads, warmup/wrap/limits/reset/BUSY
+tb/tb_window_unit.sv:104: $finish called at 73560000 (1ps)

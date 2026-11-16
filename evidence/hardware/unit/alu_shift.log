@@ -1,0 +1,2 @@
+PASS ALU unit: 8455 result checks and comparison regression
+tb/tb_alu_shift_unit.sv:49: $finish called at 8457000 (1ps)

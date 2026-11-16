@@ -2,7 +2,7 @@
 
 ## Alcance y reproducción
 
-Ejecutar desde la raíz `python3 strategy/evaluate.py` y `python3 -m unittest discover -s strategy -p 'test_*.py' -v`. El firmware FPGA sigue siendo la prueba mantener. La nueva referencia Python genera `evidence/strategy/reference.csv` con 20.000 decisiones, caja, acciones y patrimonio para una futura comparación con assembly.
+Ejecutar desde la raíz `python3 strategy/evaluate.py` y `python3 -m unittest discover -s strategy -p 'test_*.py' -v`. El firmware implementa ahora esta referencia en tres variantes equivalentes. La nueva referencia Python genera `evidence/strategy/reference.csv` con 20.000 decisiones, caja, acciones y patrimonio para la comparación automática con assembly y RTL.
 
 Se mantienen caja inicial 10.000 y comisión 5 del testbench. Cada decisión calculada con el precio actual se ejecuta al recibir el precio siguiente. La decisión generada con el último precio queda sin ejecutar. La referencia mantiene su propia contabilidad utilizando solamente precios recibidos y órdenes emitidas. Las compras se limitan al efectivo y las ventas al inventario, incluyendo la condición de cubrir la comisión.
 
@@ -39,6 +39,6 @@ Cinco pruebas automáticas comprueban el retraso de un tick y la última orden p
 
 La ventana circular ocupa 256 bytes si cada precio usa una palabra. Mantener la suma mediante una resta y una suma evita recorrer la ventana en cada tick. La comparación usa `64 * precio - suma`, con umbral 512, evitando división para calcular la media. En software base, multiplicar por 64 requiere seis duplicaciones mediante ADD. El puntero circular se actualiza con suma, comparación y retorno al inicio.
 
-La cartera propia debe ejecutar la orden anterior al precio nuevo antes de decidir. Para una posición máxima de 16, compras y ventas pueden resolverse mediante bucles acotados de sumas y restas. Debe reservarse memoria separada para código, ventana y estado. La latencia de esta estrategia aún no está medida sobre Espino. Los 18 ciclos registrados anteriormente corresponden al firmware mantener.
+La cartera propia debe ejecutar la orden anterior al precio nuevo antes de decidir. Para una posición máxima de 16, compras y ventas pueden resolverse mediante bucles acotados de sumas y restas. Debe reservarse memoria separada para código, ventana y estado. La latencia de trading se mide en las simulaciones RTL archivadas en evidence/rtl; el resumen se genera en docs/resultados.md. Los 18 ciclos de la preparación anterior pertenecen exclusivamente a mantener.
 
-Dos alternativas a medir después de disponer del assembly son habilitar el shifter y crear un periférico MMIO para actualizar suma y ventana. La ley de Amdahl y la elección del acelerador requieren primero medir el programa solo software. El diseño inicial utiliza 1.164 de 1.280 celdas, de modo que la síntesis decidirá qué variantes caben.
+Se implementaron el shifter y el periférico MMIO de ventana. Para que ambos quepan se desactivó el contador heredado no utilizado, de forma común en las tres variantes. Los contratos están en docs/hardware.md y la comparación de área, timing y Amdahl en docs/resultados.md. La candidata de hardware es window; conserva exactamente la estrategia, incluida su exposición a pérdidas. La aceleración no modifica el beneficio de una serie cuando todas las variantes cumplen el deadline.

@@ -1,5 +1,8 @@
 // //
 // Top del Proyecto 4. Instancia Pochoco y carga sw/trade.hex
+`ifndef P4_MEMFILE
+`define P4_MEMFILE "sw/trade.hex"
+`endif
 module trade_top (
   input  wire       i_Clk,
   output wire [3:0] o_LED,
@@ -15,7 +18,7 @@ module trade_top (
 );
 
   pochoco_soc #(
-    .MemFile("sw/trade.hex")
+    .MemFile(`P4_MEMFILE)
   ) u_pochoco (
     .i_Clk(i_Clk),
     .o_LED(o_LED),

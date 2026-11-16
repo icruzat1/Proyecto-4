@@ -63,8 +63,18 @@ module pochoco_soc #(
 
   wire is_mmio, spi_sel, per_sel;
   assign is_mmio = data_addr[31];
+`ifdef P4_WINDOW
+  wire window_sel, window_req;
+  wire [31:0] window_rdata;
+  reg rd_is_window;
+  assign window_sel = is_mmio & data_addr[17];
+  assign window_req = data_req & window_sel;
+  assign per_sel = is_mmio & ~data_addr[17] & ~data_addr[16];
+  assign spi_sel = is_mmio & ~data_addr[17] &  data_addr[16];
+`else
   assign per_sel = is_mmio & ~data_addr[16];
   assign spi_sel = is_mmio &  data_addr[16];
+`endif
 
   wire ram_b_req, per_req, spi_req;
   assign ram_b_req = data_req & ~is_mmio;
@@ -78,12 +88,22 @@ module pochoco_soc #(
     if (!rst_ni) begin
       rd_is_per <= 1'b0;
       rd_is_spi <= 1'b0;
+`ifdef P4_WINDOW
+      rd_is_window <= 1'b0;
+`endif
     end else if (data_req & ~data_we) begin
       rd_is_per <= per_sel;
       rd_is_spi <= spi_sel;
+`ifdef P4_WINDOW
+      rd_is_window <= window_sel;
+`endif
     end
   end
-  assign data_rdata = rd_is_per ? per_rdata :
+  assign data_rdata =
+`ifdef P4_WINDOW
+                      rd_is_window ? window_rdata :
+`endif
+                      rd_is_per ? per_rdata :
                       rd_is_spi ? spi_rdata : ram_b_rdata;
 
   pochoco_ram #(.NumWords(NumWords), .MemFile(MemFile)) u_ram (
@@ -98,6 +118,15 @@ module pochoco_soc #(
     .b_wdata_i (data_wdata),
     .b_rdata_o (ram_b_rdata)
   );
+
+`ifdef P4_WINDOW
+  // Variant B: rolling-window numeric kernel. All decisions remain in Espino.
+  pochoco_window u_window (
+    .clk_i(clk), .rst_ni(rst_ni), .sel_i(window_sel), .req_i(window_req),
+    .we_i(data_we), .addr_i(data_addr[7:0]), .wdata_i(data_wdata),
+    .rdata_o(window_rdata)
+  );
+`endif
 
   // Peripherals
   wire [6:0] seg1, seg2;

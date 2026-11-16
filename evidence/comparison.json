@@ -1,0 +1,131 @@
+{
+  "ticks": 20000,
+  "financial": {
+    "equity": 11003,
+    "orders": 33,
+    "commissions": 165,
+    "max_drawdown": 1744
+  },
+  "variants": [
+    {
+      "variant": "baseline",
+      "lut4": 901,
+      "bram": 12,
+      "logic_cells": 1079,
+      "fmax_mhz": 45.13,
+      "ic_mean": 27.16305,
+      "ic_max": 150,
+      "cycles_mean": 61.31525,
+      "cycles_max": 323,
+      "latency_max": 335,
+      "cpi": 2.2573035796790126,
+      "cpi_max": 2.28571429,
+      "us_mean": 2.45261,
+      "us_max": 12.92,
+      "ops_s": 407728.9092028492,
+      "speedup": 1.0,
+      "amdahl_prediction": 1.0,
+      "predicted_cycles": 1226305,
+      "measured_cycles": 1226305,
+      "prediction_error_cycles": 0,
+      "fast_deadline_margin_cycles": 1927
+    },
+    {
+      "variant": "shift",
+      "lut4": 1067,
+      "bram": 12,
+      "logic_cells": 1246,
+      "fmax_mhz": 41.51,
+      "ic_mean": 22.17905,
+      "ic_max": 145,
+      "cycles_mean": 51.34725,
+      "cycles_max": 313,
+      "latency_max": 325,
+      "cpi": 2.315123957067593,
+      "cpi_max": 2.31818182,
+      "us_mean": 2.05389,
+      "us_max": 12.52,
+      "ops_s": 486880.9916792038,
+      "speedup": 1.1941291890023322,
+      "amdahl_prediction": 1.1941291890023322,
+      "predicted_cycles": 1026945,
+      "measured_cycles": 1026945,
+      "prediction_error_cycles": 0,
+      "fast_deadline_margin_cycles": 1937
+    },
+    {
+      "variant": "window",
+      "lut4": 1027,
+      "bram": 13,
+      "logic_cells": 1227,
+      "fmax_mhz": 40.34,
+      "ic_mean": 18.17625,
+      "ic_max": 140,
+      "cycles_mean": 43.36045,
+      "cycles_max": 304,
+      "latency_max": 317,
+      "cpi": 2.385555326318685,
+      "cpi_max": 2.38888889,
+      "us_mean": 1.734418,
+      "us_max": 12.16,
+      "ops_s": 576562.2819873871,
+      "speedup": 1.4140824184250855,
+      "amdahl_prediction": 1.4140824184250855,
+      "predicted_cycles": 867209,
+      "measured_cycles": 867209,
+      "prediction_error_cycles": 0,
+      "fast_deadline_margin_cycles": 1945
+    }
+  ],
+  "amdahl": {
+    "scale_fraction": 0.19508360481283205,
+    "window_fraction": 0.5051010963830368,
+    "window_kernel_speedup": 2.5808666666666666,
+    "window_overhead_fraction": 0.016563579207456547,
+    "assumptions": "ADD/SLLI/ALU 2 cycles; LW 3; SW 2; BUSY clear on first read; control bubbles explicit"
+  },
+  "roofline": [
+    {
+      "variant": "baseline",
+      "scope": "numeric rolling-window kernel after 64-price warmup, not entire application",
+      "bytes_per_op": 8,
+      "intensity": 0.125,
+      "theoretical_port_bytes_s": 100000000.0,
+      "theoretical_compute_ops_s": 1388888.888888889,
+      "measured_kernel_ops_s": 805640.7786136642,
+      "mean_profiled_kernel_cycles": 31.031199839486355
+    },
+    {
+      "variant": "shift",
+      "scope": "numeric rolling-window kernel after 64-price warmup, not entire application",
+      "bytes_per_op": 8,
+      "intensity": 0.125,
+      "theoretical_port_bytes_s": 100000000.0,
+      "theoretical_compute_ops_s": 3125000.0,
+      "measured_kernel_ops_s": 1188710.1159612478,
+      "mean_profiled_kernel_cycles": 21.031199839486355
+    },
+    {
+      "variant": "window",
+      "scope": "numeric rolling-window kernel after 64-price warmup, not entire application",
+      "bytes_per_op": 2,
+      "intensity": 0.5,
+      "theoretical_port_bytes_s": 50000000.0,
+      "theoretical_compute_ops_s": 12500000.0,
+      "measured_kernel_ops_s": 2083333.3333333333,
+      "mean_profiled_kernel_cycles": 12.0
+    }
+  ],
+  "io_roofline": {
+    "spi_hz": 1000000,
+    "aggregate_bytes_per_tick": 2,
+    "full_duplex_bytes_s": 250000,
+    "theoretical_spi_ticks_s": 125000,
+    "tb_transaction_ticks_s": 105263.15789473684,
+    "round_ticks_s": [
+      100,
+      1000,
+      10000
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 // Testbench Proyecto 4: emula a la FPGA maestra.
 // Correr desde la raíz del repositorio:
-//   python3 tools/project.py sim --expect-hold
+//   python3 tools/project.py sim --variant baseline --archive
 //   iverilog -g2012 -s tb_proyecto_4 -o /tmp/tb_p4 $(yosys-config --datdir)/ice40/cells_sim.v rtl/*.v rtl/espino_core/*.v tb/tb_proyecto_4.sv
 //   vvp -n /tmp/tb_p4
 
@@ -9,8 +9,12 @@
 module tb_proyecto_4;
 
   // Configuración: pueden cambiar estos valores
-  localparam string PROGRAMA   = "sw/trade.hex";
-  localparam string SERIE      = "tb/practica.csv";
+  parameter string PROGRAMA   = "sw/trade.hex";
+  parameter string SERIE      = "tb/practica.csv";
+  parameter string OUTDIR     = "build";
+  parameter int SCALE_START = 0, SCALE_END = 0;
+  parameter int WINDOW_START = 0, WINDOW_END = 0;
+  parameter int HW_START = 0, HW_END = 0;
   parameter int    PERIODO_NS = 100000;   // ronda 1: 10000000, ronda 2: 1000000, ronda 3: 100000
   parameter int    NTICKS     = 20000;     // la serie completa tiene 20000
 
@@ -92,6 +96,14 @@ module tb_proyecto_4;
   // Mide los ciclos entre que llega el precio y el programa escribe DECISION
   int ciclos = 0, peor_caso = 0, respuestas = 0, precios_perdidos = 0;
   bit esperando = 0;
+  int medida_fd, calculada_fd, latencia = 0, medidos = 0;
+  int activos = 0, instrucciones = 0, escala = 0, ventana = 0;
+  bit procesando = 0;
+  // Active interval: first valid cycle of PRICE load through DECISION commit.
+  // It includes complete endpoint instructions and excludes idle STATUS polling.
+  wire commit = dut.u_core.u_id.commit;
+  wire [31:0] insn = dut.instr_rdata;
+  wire [31:0] pc = dut.u_core.pc_id;
 
   always @(posedge clk) begin
     ciclos++;
@@ -102,7 +114,27 @@ module tb_proyecto_4;
     end else if (esperando && dut.u_spi.wr && dut.u_spi.off == 2) begin
       if (ciclos > peor_caso) peor_caso = ciclos;
       respuestas++;
+      latencia = ciclos;
+      $fdisplay(calculada_fd, "%0d,%02h", respuestas-1, dut.data_wdata[7:0]);
       esperando = 0;
+    end
+    if (!procesando && dut.u_core.instr_valid_id && insn == 32'h0040a403) begin // lw x8,4(x1)
+      procesando = 1;
+      activos = 0; instrucciones = 0; escala = 0; ventana = 0;
+    end
+    if (procesando) begin
+      activos++;
+      if (commit) instrucciones++;
+      if (dut.u_core.instr_valid_id && pc >= SCALE_START && pc < SCALE_END) escala++;
+      if (dut.u_core.instr_valid_id && ((pc >= SCALE_START && pc < SCALE_END+4 && SCALE_START != SCALE_END) ||
+          (pc >= WINDOW_START && pc < WINDOW_END) ||
+          (pc >= HW_START && pc < HW_END))) ventana++;
+      if (commit && insn == 32'h00d0a423) begin // sw x13,8(x1)
+        $fdisplay(medida_fd, "%0d,%0d,%0d,%0d,%0d,%0d", medidos,
+                  latencia, activos, instrucciones, escala, ventana);
+        medidos++;
+        procesando = 0;
+      end
     end
   end
 
@@ -121,9 +153,14 @@ module tb_proyecto_4;
 
   initial begin
     leer_serie();
-    fd = $fopen("build/decisiones.csv", "w");
+    fd = $fopen({OUTDIR, "/decisiones.csv"}, "w");
     if (fd == 0) $fatal(1, "No se pudo abrir decisiones.csv");
     $fdisplay(fd, "tick,precio,decision,caja,acciones,patrimonio");
+    medida_fd = $fopen({OUTDIR, "/timing.csv"}, "w");
+    calculada_fd = $fopen({OUTDIR, "/computed.csv"}, "w");
+    if (!medida_fd || !calculada_fd) $fatal(1, "No se pudo abrir mediciones");
+    $fdisplay(medida_fd, "tick,latency_cycles,active_cycles,instructions,scale_cycles,window_cycles");
+    $fdisplay(calculada_fd, "tick,next_decision");
     #4000;
 
     for (int n = 0; n < NTICKS; n++) begin
@@ -133,6 +170,8 @@ module tb_proyecto_4;
       #(PERIODO_NS - SPI_NS);
     end
     $fclose(fd);
+    $fclose(medida_fd);
+    $fclose(calculada_fd);
 
     ref_q       = (CAJA0 - COMISION) / precio[0];
     ref_w       = CAJA0 - COMISION - ref_q * precio[0] + ref_q * precio[NTICKS - 1];
@@ -148,6 +187,7 @@ module tb_proyecto_4;
 
     chequear(bits_x == 0,           "MISO sin valores X");
     chequear(respuestas == NTICKS,  "una respuesta por precio");
+    if (medidos != NTICKS || procesando) $fatal(1, "Mediciones de retiro incompletas");
     chequear(!esperando,            "ultima respuesta completada");
     chequear(precios_perdidos == 0, "el programa lee todos los precios");
     chequear(peor_caso < presupuesto, "la decision llega antes del siguiente tick");

@@ -64,7 +64,9 @@ module pochoco_spi_slave (
   reg [7:0] price_q;
   reg       new_price_q;
 
-  wire byte_done = sclk_r & (bit_cnt == 4'd7);
+  // Ignore clocks while deselected and discard the previous partial counter
+  // on a fresh CS assertion. Otherwise an aborted 7-bit frame can publish PRICE.
+  wire byte_done = cs_active & ~cs_assert & sclk_r & (bit_cnt == 4'd7);
 
   always @(posedge clk_i or negedge rst_ni) begin
     if (!rst_ni) begin

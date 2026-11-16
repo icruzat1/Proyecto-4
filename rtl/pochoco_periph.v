@@ -30,7 +30,9 @@ module pochoco_periph (
   
   reg [3:0]  led_q;
   // \\
+`ifdef P4_CYCLE_COUNTER
   reg [31:0] cycles_q;
+`endif
   // \\
   reg [7:0]  digit_q;
 
@@ -41,9 +43,13 @@ module pochoco_periph (
     if (!rst_ni) begin
       led_q    <= 4'b0;
       digit_q  <= 8'b0;
+`ifdef P4_CYCLE_COUNTER
       cycles_q <= 32'b0;
+`endif
     end else begin
+`ifdef P4_CYCLE_COUNTER
       cycles_q <= cycles_q + 32'd1;
+`endif
       if (access & we_i) begin
         case (off)
           6'd0: digit_q <= wdata_i[7:0];
@@ -91,7 +97,9 @@ module pochoco_periph (
       case (off)
         6'd2: rdata_o <= {28'b0, btn_i};
         // \\
+`ifdef P4_CYCLE_COUNTER
         6'd3: rdata_o <= cycles_q;
+`endif
         // \\
         default: rdata_o <= 32'b0;
       endcase

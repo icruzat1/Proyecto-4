@@ -19,3 +19,15 @@ El banco adaptado permite seleccionar período y cantidad de ticks desde Icarus,
 ## Evidencia previa de selección de base
 
 La prueba del juego anterior regeneró las mismas 94 instrucciones y pasó el arranque de 2.000 ciclos. La síntesis y el ruteo a 25 MHz generaron un bitstream de 32.220 bytes. Yosys contó 986 LUT4 y 12 bloques RAM. nextpnr utilizó 1.164 de 1.280 celdas lógicas y 12 de 16 bloques RAM, con frecuencia máxima estimada de 45,86 MHz. Estas cifras corresponden al juego anterior y sirven como referencia de recursos. La evidencia del firmware mantener se registra por separado.
+
+## Implementación y validación pre-FPGA
+
+La autorización del 16 de noviembre permite completar autónomamente software, RTL, pruebas y documentación. Se implementa la referencia de reversión 64/8/16 manteniendo el riesgo de generalización explícito. La CPU conserva cartera, calentamiento y decisión. El anillo ocupa 256 B en software y 64 B en hardware.
+
+Las primeras síntesis con contador heredado alcanzaron 1.336 celdas en shift y 1.324 en window, superando 1.280. Se desactiva por defecto ese contador no utilizado para todas las variantes; la lógica permanece bajo `P4_CYCLE_COUNTER`. No se recorta Espino ni se acelera el reloj. Las mediciones se realizan desde el testbench. La evidencia del intento que no cabía se conserva en `evidence/synthesis/*/legacy_counter`.
+
+La revisión independiente detectó dos sesgos de instrumentación, corregidos antes de las ejecuciones finales: contar PCs anulados como kernel e iniciar CPI tras retirar PRICE, omitiendo su espera de operandos/carga. Se documentan las definiciones finales en `procedimiento.md`.
+
+La prueba SPI dirigida detectó un byte espurio tras abortar 7 bits y recibir reloj con CS inactivo. Se agregó `cs_active` y exclusión de `cs_assert` a `byte_done`; el test previo fallido y la regresión correcta están archivados.
+
+Se elige window para la primera prueba de placa porque mantiene igual resultado financiero y reduce el trabajo del procesador; baseline queda como respaldo simple. La selección económica sigue siendo exploratoria, con pérdidas documentadas fuera del tramo de selección. La placa y Windows permanecen pendientes.

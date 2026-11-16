@@ -8,6 +8,7 @@ OP = {
     "lui":  "0110111",
     "addi": "0010011",
     "andi": "0010011",
+    "slli": "0010011",
     "add":  "0110011",
     "sub":  "0110011",
     "lw":   "0000011",
@@ -94,6 +95,12 @@ def encode(mnemonic, args, pc, labels):
     if op in ("addi", "andi"):
         rd, rs1, im = reg(args[0]), reg(args[1]), imm(args[2])
         return signed_bits(im, 12) + bits(rs1, 5) + F3[op] + bits(rd, 5) + OP[op]
+
+    if op == "slli":
+        rd, rs1, shamt = reg(args[0]), reg(args[1]), imm(args[2])
+        if not 0 <= shamt <= 31:
+            raise ValueError("SLLI requiere shamt entre 0 y 31")
+        return "0000000" + bits(shamt, 5) + bits(rs1, 5) + "001" + bits(rd, 5) + OP[op]
 
     if op == "add":
         rd, rs1, rs2 = reg(args[0]), reg(args[1]), reg(args[2])

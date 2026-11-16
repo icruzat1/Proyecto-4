@@ -1,0 +1,8 @@
+PASS SPI all 255 legal prices at 1 MHz with phase variation
+PASS SPI mode 0 at 100 kHz
+PASS SPI DECISION latched per CS, update applies to following transaction
+PASS SPI PRICE read-clear and simultaneous arrival priority
+PASS SPI aborted frames 1..7 bits and recovery at next CS
+PASS SPI reset during partial frame and recovery
+FATAL: tb/tb_spi_protocol.sv:141: SPI bug: deselected clock completed aborted 7-bit PRICE
+       Time: 2893300000  Scope: tb_spi_protocol

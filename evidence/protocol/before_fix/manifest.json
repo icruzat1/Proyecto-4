@@ -1,0 +1,10 @@
+{
+  "command": "python3 tools/test_protocol.py",
+  "platform": "darwin",
+  "exit_code": 1,
+  "sha256": {
+    "rtl/pochoco_spi_slave.v": "dab33af8b2cb654590bc708afd3f68f46a6121705cee21f7bc33bb6b61e7e443",
+    "tb/tb_spi_protocol.sv": "964624983a4f027e7a45f14e9431577fbb6f1bb01e2552a8a558c5d959ba09f1",
+    "tools/test_protocol.py": "b6ae2b24a6c4ce4581ce0583031f714fe3c6155a70e7bdae92f4e1113e950f61"
+  }
+}

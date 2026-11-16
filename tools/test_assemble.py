@@ -23,6 +23,12 @@ class AssemblerTests(unittest.TestCase):
         self.assertEqual(assemble(".section .text\n.global _start\n_start: addi x0, x0, 0"),
                          ["00000013"])
 
+    def test_slli_encoding_and_range(self):
+        self.assertEqual(assemble("slli x12, x8, 6"), ["00641613"])
+        for shift in (-1, 32):
+            with self.assertRaises(SystemExit):
+                assemble(f"slli x12, x8, {shift}")
+
 
 if __name__ == "__main__":
     unittest.main()
