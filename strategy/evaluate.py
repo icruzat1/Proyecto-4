@@ -13,7 +13,7 @@ OUT = ROOT / 'evidence/strategy'
 
 def write_csv(name, rows):
     with (OUT / name).open('w', newline='', encoding='utf-8') as file:
-        writer = csv.DictWriter(file, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(file, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
