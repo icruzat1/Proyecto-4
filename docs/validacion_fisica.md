@@ -85,6 +85,12 @@ Antes de las pruebas oficiales se debe validar, con el profesor, un procedimient
 
 Tras cada reinicio, comprobar que la primera orden transmitida es mantener y que no aparece una orden conservada de la ronda anterior. Durante el calentamiento de 64 precios no deben generarse órdenes de compra o venta. La primera oportunidad de emitir una orden está en el tick 64; se ejecutaría en el tick 65.
 
+## Serie controlada para la maestra
+
+`evidence/physical/serie_spi_entrada.csv` contiene 68 precios y `serie_spi_controlada.csv` registra las respuestas y la cartera esperadas por la referencia. Con ticks desde cero: tras 64 precios de 100, enviar 1 en los ticks 64 y 65 y 200 en los ticks 66 y 67. Las respuestas MISO esperadas son `00`, `50`, `00` y `90`, respectivamente. La orden `50` compra 16 acciones y `90` vende 16. El patrimonio final esperado es 13.174 con caja inicial 10.000 y comisión de 5.
+
+La serie fue contrastada en simulación RTL con la referencia para los 68 ticks: 5/5 verificaciones aprobadas, latencia máxima observada de 312 ciclos con período simulado de 100 µs. Estos resultados no son una medición física. Para repetir: `python3 tools/project.py sim --variant window --ticks 68 --series evidence/physical/serie_spi_entrada.csv --tag spi_controlada`. Ver `evidence/physical/serie_spi_simulacion.log`.
+
 ## Secuencia de pruebas con la maestra
 
 1. Confirmar pinout, niveles, tierra, montaje y procedimiento de reinicio con el profesor; registrar la configuración aprobada.
