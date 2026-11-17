@@ -57,6 +57,23 @@ def run(command, log):
     return result.stdout
 
 
+def check_flash_id(output):
+    match = re.search(r'flash ID:\s*((?:0x[0-9a-fA-F]{2}\s*)+)', output)
+    if not match:
+        raise RuntimeError('No se pudo leer la identificación de la memoria flash.')
+    values = [int(value, 16) for value in re.findall(r'0x[0-9a-fA-F]{2}', match.group(1))]
+    if len(values) < 3 or values[:3] in ([0xff] * 3, [0x00] * 3):
+        raise RuntimeError('Identificación de flash inválida; se canceló la programación.')
+
+
+def check_program_result(output):
+    if not re.search(r'VERIFY\s+OK', output, re.IGNORECASE):
+        raise RuntimeError('No se confirmó la verificación de la flash.')
+    states = re.findall(r'cdone:\s*(high|low)', output, re.IGNORECASE)
+    if not states or states[-1].lower() != 'high':
+        raise RuntimeError('La FPGA no confirmó la configuración con CDONE alto.')
+
+
 def labels(source):
     result, pc = {}, 0
     for line in source.splitlines():
@@ -267,7 +284,10 @@ def main():
         else:
             build(args)
             if args.action == 'program':
-                run([tool('iceprog'), str(BUILD / 'trade.bin')], 'program.log')
+                programmer = tool('iceprog')
+                check_flash_id(run([programmer, '-t'], 'flash_id.log'))
+                output = run([programmer, str(BUILD / 'trade.bin')], 'program.log')
+                check_program_result(output)
         if args.archive and args.action in ('sim', 'build'):
             archive(args)
     except (OSError, RuntimeError, ValueError) as error:

@@ -1,6 +1,6 @@
 # Validación pendiente con Go Board y FPGA maestra
 
-**Estado: no ejecutada.** Este documento es un procedimiento y una ficha de resultados vacía. Las pruebas de software, RTL y place-and-route deben consultarse por separado. La verificación física necesita la placa, la maestra y el montaje acordado con el curso.
+**Estado: carga de window verificada el 17 de noviembre de 2026.** Las pruebas funcionales SPI con la maestra y el montaje acordado con el curso siguen pendientes. Las pruebas de software, RTL y place-and-route deben consultarse por separado. Los registros de la carga están en `evidence/physical/`.
 
 ## Identificación antes de comenzar
 
@@ -12,12 +12,12 @@ La variante que se lleve a la placa debe tener síntesis y ruteo satisfactorios 
 |---|---|
 | Fecha y hora, zona America/Santiago | Pendiente |
 | Integrantes presentes | Pendiente |
-| Identificación de Go Board y FPGA maestra | Pendiente |
+| Identificación de Go Board y FPGA maestra | Go Board identificada; maestra pendiente |
 | Sistema operativo y herramientas | Pendiente |
 | Commit y cambios locales | Pendiente |
-| Variante | Pendiente |
+| Variante | window |
 | SHA-256 assembly / HEX / bitstream | Pendiente |
-| Log y resultado de programación | Pendiente |
+| Log y resultado de programación | `evidence/physical/programacion_window.log`; lectura verificada y CDONE alto |
 | Serie y su identificación o hash, si está disponible | Pendiente |
 | Instrumentos y configuración | Pendiente |
 
@@ -64,6 +64,16 @@ python3 tools/project.py program --variant baseline --tag fisica
 ```
 
 En Windows, usar `py -3` en lugar de `python3`. Conservar `build/baseline/fisica/program.log`, `resources.json`, `trade.hex` y `trade.bin`. Comprobar el hash del bitstream efectivamente programado después de reconstruirlo; no atribuirle por defecto el hash de una compilación anterior.
+
+Si el programador detecta el FTDI pero la identificación de la flash devuelve `FF FF FF FF`, en el Mac se puede comprobar la lectura de datos desde la raíz del Proyecto 4:
+
+```sh
+python3 tools/diagnostico_flash_mac.py
+```
+
+La prueba lee los primeros 64 KiB a dos velocidades y guarda los resultados y registros en la ruta que imprime. Reinicia la FPGA durante cada lectura sin escribir en la flash. Si los datos coinciden con un bitstream conocido, hay evidencia de que la lectura de contenido funciona aunque la consulta de identificación falle. Una lectura uniforme o dos lecturas que difieren no permiten confirmar el contenido de la memoria.
+
+Para cargar `window` en el Mac tras obtener una lectura repetible con cabecera iCE40, ejecutar `python3 tools/diagnostico_flash_mac.py --program`. El comando conserva la lectura anterior en `build/flash_mac/`, comprueba que después del bitstream solo haya bytes `FF` en el bloque de borrado y verifica el hash del archivo antes de grabar. Confirma la carga al comprobar 64 KiB leídos tras la escritura y CDONE alto. Los registros quedan junto al respaldo.
 
 ## Reinicio entre rondas
 

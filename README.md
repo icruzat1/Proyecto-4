@@ -64,13 +64,13 @@ La simulación completa recorre **20.000 ticks a 100 µs** por defecto. Compara 
 
 Cada variante selecciona automáticamente su assembly y definición Verilog. No intercambiar firmware y bitstream entre variantes. `assemble --variant baseline` produce también `sw/trade.hex` para compatibilidad con el banco original. Las imágenes contienen 512 palabras; el runner impide invadir los datos desde 0x400.
 
-**Con la Go Board disponible**, después de revisar `docs/validacion_fisica.md`:
+**Para esta Go Board en macOS**, después de revisar `docs/validacion_fisica.md`:
 
 ```sh
-python3 tools/project.py program --variant window
+python3 tools/diagnostico_flash_mac.py --program
 ```
 
-Este comando reconstruye y ejecuta iceprog; **no se ha ejecutado durante la preparación sin placa**. El binario esperado es `build/window/full/trade.bin`. La copia archivada está en `evidence/synthesis/window/full/trade.bin`, con su SHA256 en `resources.json`.
+Este comando utiliza la imagen archivada `evidence/synthesis/window/full/trade.bin`, verifica su SHA-256, respalda la flash, y comprueba la lectura después de grabar. La variante window fue cargada y verificada el 17 de noviembre; una prueba interna breve pasó en la placa y la comunicación SPI externa sigue pendiente. La identificación de flash devuelve `FF`, por lo que el flujo general `tools/project.py program` se detiene en esta placa. Véase `evidence/physical/diagnostico_2026-11-17.md`.
 
 ## Firmware, memoria e interfaces
 

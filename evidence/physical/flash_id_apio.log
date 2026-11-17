@@ -1,0 +1,8 @@
+init..
+cdone: high
+reset..
+cdone: low
+Extended Device String Length is 0xFF, this is likely a read error. Ignoring...
+flash ID: 0xFF 0xFF 0xFF 0xFF
+cdone: high
+Bye.
