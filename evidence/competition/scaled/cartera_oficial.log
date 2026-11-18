@@ -1,0 +1,5 @@
+Práctica pública. Órdenes generadas por el modelo Python scaled.
+Contabilidad: tarea ejecutar extraída de tb/original/tb_proyecto_4.sv.
+SHA-256 tarea: ba26ff07a63546a2262c5dc3b4593ec0b8dc41dd82aa6d9ddeb1f2587312e056
+SHA-256 vector (precio, decisión, caja, acciones, patrimonio): 4a62b60edfc6492854234151983927fc21557a5696de13281b5bc0b8d78a9668
+PASS 20000 ticks, caja=18512 acciones=0 patrimonio=18512 ordenes=240 caida=2705

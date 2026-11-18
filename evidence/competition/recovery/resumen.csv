@@ -1,0 +1,5 @@
+grupo,margen,descuento,tendencia,victorias,empates,mediana_delta,mediana,p10,minimo,perdidas,caida_mediana,supera_mantener
+reserva,0,0,0,0,240,0.0,32351.0,7719,588,29,11093.5,206
+reserva,4,8,0,136,30,223.5,32875.5,9319,508,27,11151.5,208
+remuestreo,0,0,0,0,30,0.0,14538.0,11855,10070,0,2583.0,30
+remuestreo,4,8,0,8,0,-3103.0,12766.5,3889,2852,11,5021.5,21

@@ -79,7 +79,10 @@ class Trader:
 
 
 def simulate(prices, config, trace=False):
-    trader = Trader(config)
+    return simulate_trader(prices, Trader(config), trace)
+
+
+def simulate_trader(prices, trader, trace=False):
     peak, max_drawdown = INITIAL_CASH, 0
     rows = []
     for tick, price in enumerate(prices):

@@ -1,0 +1,18 @@
+window: 68 instrucciones, 272 bytes código; RAM 2048 bytes.
+
+Patrimonio final:          11003
+Ordenes ejecutadas:        33
+Perdida maxima:            1744
+No operar:                 10000
+Comprar y mantener:        6497
+Peor caso precio->decision: 317 ciclos (disponibles: 2262)
+Detalle por tick en decisiones.csv
+PASS MISO sin valores X
+PASS una respuesta por precio
+PASS ultima respuesta completada
+PASS el programa lee todos los precios
+PASS la decision llega antes del siguiente tick
+Testbenchs aprobados: 5/5
+tb/tb_proyecto_4.sv:197: $finish called at 2000004000000 (1ps)
+
+PASS equivalencia RTL/referencia: 20000 ticks, patrimonio 11003; latencia máxima 317 ciclos, CPI activo 2.386.

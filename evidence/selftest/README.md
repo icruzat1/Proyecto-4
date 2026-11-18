@@ -14,3 +14,9 @@ vvp build/selftest_tb.vvp
 ```
 
 La fuente de la prueba usa `evidence/selftest/trade.hex`, igual al firmware window utilizado al generar las imágenes. El resultado de simulación `PASS leds=0010 ... response=50` no reemplaza la observación física. La imagen selftest se sintetizó con 1248 de 1280 celdas lógicas y nextpnr informó 43,38 MHz para un objetivo de 25 MHz. La imagen diagnostic utilizó 1259 celdas y alcanzó 44,03 MHz. Ambas son imágenes de prueba y no son la imagen de competencia.
+
+## Prueba interna de compra y venta
+
+`compra_venta_top.v` amplía la secuencia anterior a 68 transacciones: 64 precios de 100, dos de 1 y dos de 200. Comprueba las respuestas `00` durante el calentamiento, `50` para comprar 16 acciones y `90` para venderlas, con el retraso de una transacción. En simulación RTL pasó con `leds=0010`, tick 67 y respuesta `90`. La síntesis usa 1261/1280 celdas y nextpnr informa 44,16 MHz para 25 MHz. Esta prueba aún no se ha observado físicamente.
+
+En el Mac, desde la raíz del proyecto, `python3 tools/diagnostico_flash_mac.py --selftest-trading` carga esta imagen. D2 indica éxito y D1 indica fallo. Al terminar se debe restaurar la imagen de competencia con `python3 tools/diagnostico_flash_mac.py --program-reset63`, y verificar el registro. La prueba es interna y no valida el PMOD.

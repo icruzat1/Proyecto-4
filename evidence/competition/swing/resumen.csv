@@ -1,0 +1,10 @@
+grupo,variante,rondas,mediana,p10,minimo,pierde_capital,alcanza_20000,supera_escalada,empata_escalada,diferencia_mediana,caida_mediana
+sintetica,escalada,240,29007.0,5292,98,44,145,0,240,0.0,10195.0
+sintetica,margen4,240,29838.5,6761,490,38,153,144,35,302.0,10252.0
+sintetica,oscilacion,240,44982.5,7428,488,30,177,198,2,15551.0,16220.0
+bloques_anterior,escalada,30,13838.0,10409,9906,1,1,0,30,0.0,2386.5
+bloques_anterior,margen4,30,9743.0,6872,5860,15,0,5,0,-3523.5,5649.0
+bloques_anterior,oscilacion,30,10171.5,7014,6157,13,1,6,0,-3287.5,4230.5
+bloques_meta,escalada,30,8380.0,5602,4306,23,0,0,30,0.0,3430.5
+bloques_meta,margen4,30,7680.0,5117,2416,21,1,13,0,-460.5,4709.5
+bloques_meta,oscilacion,30,9593.0,5014,3184,15,3,19,0,2626.0,4402.0

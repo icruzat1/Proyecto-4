@@ -1,0 +1,2 @@
+PASS leds=0010 tick=287
+build/scaled/selftest/tb.sv:11: $finish called at 28800381 (1ps)

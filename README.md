@@ -1,15 +1,23 @@
 # Proyecto 4 · Pochoco Trader
 
 Arquitectura de Computadores, Universidad de los Andes, semestre 2026-2.
-Entrega: **27 de noviembre de 2026, 10:00**. Competencia y defensa: **10:30**, Santiago. La prueba con la maestra figura para el 19 de noviembre. Estas fechas sustituyen el 24 impreso en el [enunciado](https://chatgpt.com/library?file_id=libfile_fde3_f-e6b073fafb108191b7d327e055e6041c_da192ca8c21881918569c8dedc38c031&account_id=personal).
+Entrega: **27 de noviembre de 2026, 10:00**. Competencia y defensa: **10:30**, Santiago. El usuario podrá acceder a la maestra el miércoles 18 de noviembre. La prueba indicada en el enunciado figura para el 19. Estas fechas sustituyen el 24 impreso en el [enunciado](https://chatgpt.com/library?file_id=libfile_fde3_f-e6b073fafb108191b7d327e055e6041c_da192ca8c21881918569c8dedc38c031&account_id=personal).
+
+## Candidata para la prueba con la maestra
+
+**Ancla** se preparó para competir en mercados desconocidos. De 1.210 rondas reservadas ganó a comprar y mantener en 1.058 y terminó entre las tres primeras de nueve estrategias locales en 556. Swing30 continúa como respaldo con mejor resultado en ambas prácticas públicas. El 17 de noviembre Ignacio observó D2 en la autoprueba de 288 respuestas. La Go Board quedó con la imagen de competencia de Ancla verificada en flash y CDONE alto. Queda la primera ronda con la maestra externa. El procedimiento y la comparación están en [Ancla](evidence/competition/ancla/README.md).
 
 ## Qué hace el proyecto
 
+**Variante de oscilación anterior.** La variante de oscilación (`swing`) obtuvo 23.339 en la práctica anterior y 20.684 en META, desde 10.000. En el remuestreo de META perdió capital en 15 de 30 rondas. Falta la medición en la maestra física. El procedimiento de carga, el respaldo y las comparaciones de riesgo están en [Oscilación](evidence/competition/swing/README.md).
+
+**Prueba previa de oscilación en la Go Board.** La imagen de competencia de oscilación (`swing`) se verificó byte por byte, con CDONE alto. El usuario observó D2 en la prueba interna de oscilación y los LED apagados después de cargar la imagen de competencia. La imagen anterior de segunda compra (`scaled`) también se verificó en la placa. El usuario observó D2 en la prueba interna de 288 respuestas y los cuatro LED apagados con la imagen de competencia. En la simulación RTL de 20.000 precios, la variante obtuvo 8.714 con la práctica vigente (`practica_meta.csv`, instalada como `tb/practica.csv`) y 18.512 con la anterior. Falta comprobar la comunicación por SPI con la maestra física. [Validación física](docs/validacion_fisica.md) · [Resultados de competencia](docs/competencia.md#segunda-compra-para-competencia-candidata-para-implementar).
+
 Espino recibe precios SPI, replica la cartera oficial, compara el precio con la media de los **64 precios anteriores** y publica una orden. La reversión utiliza un umbral de **8** y una posición objetivo de **16 acciones**. La orden se ejecuta al precio del tick siguiente. El mismo firmware sirve para todas las series y períodos; no contiene precios precargados.
 
-Se implementan tres variantes equivalentes: `baseline` solo software, `shift` con SLLI y `window` con un periférico de ventana circular. **La candidata de hardware para probar en placa es `window`**: acelera el kernel sin transferir la decisión al hardware. `baseline` permanece como respaldo y comparación. El resultado financiero depende de la serie: la candidata obtiene 11.003 en práctica, pero pierde en la segunda mitad reiniciada y en ciertos casos sintéticos. No se promete rentabilidad en las series ocultas.
+Se implementan tres variantes equivalentes: `baseline` solo software, `shift` con SLLI y `window` con un periférico de ventana circular. **La primera candidata de hardware fue `window`**: acelera el kernel sin transferir la decisión al hardware. `baseline` permanece como respaldo y comparación. El resultado financiero depende de la serie: la candidata obtiene 11.003 en práctica, pero pierde en la segunda mitad reiniciada y en ciertos casos sintéticos. No se promete rentabilidad en las series ocultas.
 
-El trabajo local incluye referencia Python, assembly, intérprete ISA independiente, bancos RTL, síntesis, ruteo y bitstreams. **La programación real, la conexión con la maestra, la competencia y la ejecución en Windows requieren validación posterior.** El informe y la evidencia distinguen esas pendientes de las pruebas de software.
+**Prueba previa del 17 de noviembre.** La candidata `activity` conserva el acelerador de ventana y cambia la estrategia en assembly. Su prueba interna en la Go Board terminó con D2 y 288/288 respuestas SPI correctas. La práctica de 20.000 precios en RTL terminó con patrimonio 13.978. La imagen para la maestra externa se carga con `python3 tools/diagnostico_flash_mac.py --program-actividad` desde la raíz del repositorio. La prueba por el conector de la placa, las rondas oficiales y la ejecución en Windows siguen pendientes. El procedimiento para reconstruir el patrimonio desde una captura se encuentra en [Validación física](docs/validacion_fisica.md).
 
 ## Requisitos
 
@@ -67,10 +75,10 @@ Cada variante selecciona automáticamente su assembly y definición Verilog. No 
 **Para esta Go Board en macOS**, después de revisar `docs/validacion_fisica.md`:
 
 ```sh
-python3 tools/diagnostico_flash_mac.py --program
+python3 tools/diagnostico_flash_mac.py --program-reset63
 ```
 
-Este comando utiliza la imagen archivada `evidence/synthesis/window/full/trade.bin`, verifica su SHA-256, respalda la flash, y comprueba la lectura después de grabar. La variante window fue cargada y verificada el 17 de noviembre; una prueba interna breve pasó en la placa y la comunicación SPI externa sigue pendiente. La identificación de flash devuelve `FF`, por lo que el flujo general `tools/project.py program` se detiene en esta placa. Véase `evidence/physical/diagnostico_2026-11-17.md`.
+Este comando utiliza la imagen archivada `evidence/synthesis/window/reset63/trade.bin`, verifica su SHA-256, respalda la flash, y comprueba la lectura después de grabar. La variante window fue cargada y verificada el 17 de noviembre; una prueba interna breve pasó en la placa y la comunicación SPI externa sigue pendiente. La identificación de flash devuelve `FF`, por lo que el flujo general `tools/project.py program` se detiene en esta placa. Véase `evidence/physical/diagnostico_2026-11-17.md`.
 
 ## Firmware, memoria e interfaces
 

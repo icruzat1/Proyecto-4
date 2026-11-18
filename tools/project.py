@@ -17,10 +17,30 @@ from assemble import assemble, strip_comment
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / 'build'
 sys.path.insert(0, str(ROOT / 'strategy'))
-from reference import Config, simulate as reference_simulate
+from channel100r import ReserveTrader
+from channel100 import ACTIONS, LOW_CUTS, OPEN_CUTS, Channel100Trader
+from ancla import AnclaTrader
+from activity import ActivityTrader
+from filtered import FilteredTrader
+from swing21 import ExperimentalTrader
+from swing30 import Swing30Trader
+from swing30_protected import ProtectedSwing30Trader
+from swing import SwingTrader
+from scaled import ScaledTrader
+from reference import Config, simulate as reference_simulate, simulate_trader
 
 VARIANTS = {'baseline': ('trade.s', None), 'shift': ('trade_shift.s', 'P4_SHIFT'),
-            'window': ('trade_window.s', 'P4_WINDOW')}
+            'window': ('trade_window.s', 'P4_WINDOW'),
+            'ancla': ('trade_ancla.s', None),
+            'activity': ('trade_activity.s', 'P4_WINDOW'),
+            'filtered': ('trade_filtered.s', 'P4_WINDOW'),
+            'scaled': ('trade_scaled.s', 'P4_WINDOW'),
+            'swing': ('trade_swing.s', 'P4_WINDOW'),
+            'swing21': ('trade_swing21.s', 'P4_WINDOW'),
+            'swing30': ('trade_swing30.s', 'P4_WINDOW'),
+            'swing30p': ('trade_swing30p.s', 'P4_WINDOW'),
+            'channel100': ('trade_channel100.s', None),
+            'channel100r': ('trade_channel100r.s', None)}
 
 
 def suite_root():
@@ -92,12 +112,24 @@ def labels(source):
 
 def assemble_firmware(args):
     source = (ROOT / 'sw' / VARIANTS[args.variant][0]).read_text(encoding='utf-8')
+    if args.variant in ('channel100', 'channel100r'):
+        source += (ROOT / 'sw/channel100_signal.s').read_text(encoding='utf-8')
     words = assemble(source)
-    if len(words) > 256:
-        raise RuntimeError('El código invade los datos reservados desde 0x400.')
+    if len(words) > (320 if args.variant == 'swing30p' else 256):
+        raise RuntimeError('El código invade los datos reservados.')
     if args.variant != 'shift' and re.search(r'^\s*slli\s', source, re.M):
         raise RuntimeError('SLLI requiere la variante shift.')
-    image = '\n'.join(words + ['00000000'] * (512 - len(words))) + '\n'
+    memory = words + ['00000000'] * (512 - len(words))
+    if args.variant in ('channel100', 'channel100r'):
+        if len(words) > 224:
+            raise RuntimeError('El código invade los umbrales desde 0x380.')
+        for start, cuts in ((224, LOW_CUTS), (240, OPEN_CUTS)):
+            for i, value in enumerate((*cuts, 255)):
+                memory[start + i] = f'{value & 0xffffffff:08x}'
+        encoded = {'0': '00000000', '1': '0000007f', '2': '000000bf'}
+        for i, action in enumerate(''.join(ACTIONS)):
+            memory[256 + i] = encoded[action]
+    image = '\n'.join(memory) + '\n'
     (BUILD / 'trade.hex').write_text(image, encoding='ascii')
     # Yosys elaborates the default SoC before deriving the selected top instance.
     # Always provide its default baseline image, including in a fresh checkout.
@@ -124,7 +156,19 @@ def cells_model():
 def manifest(args):
     files = [ROOT / 'sw' / VARIANTS[args.variant][0], ROOT / 'tb/tb_proyecto_4.sv',
              ROOT / 'tools/project.py', ROOT / 'tools/assemble.py', ROOT / 'strategy/reference.py',
-             ROOT / 'evidence/strategy/selected.json', ROOT / 'goboard.pcf']
+             ROOT / 'goboard.pcf']
+    files.append(ROOT / (('strategy/swing30_protected.py' if args.variant == 'swing30p' else f'strategy/{args.variant}.py') if args.variant in ('ancla', 'activity', 'filtered', 'scaled', 'swing', 'swing21', 'swing30', 'swing30p', 'channel100', 'channel100r')
+                         else 'evidence/strategy/selected.json'))
+    if args.variant in ('scaled', 'swing', 'swing21', 'swing30', 'swing30p'):
+        files.append(ROOT / 'strategy/filtered.py')
+    if args.variant in ('swing21', 'swing30', 'swing30p'):
+        files.append(ROOT / 'strategy/swing.py')
+    if args.variant in ('channel100', 'channel100r'):
+        files.append(ROOT / 'sw/channel100_signal.s')
+    if args.variant == 'channel100r':
+        files.append(ROOT / 'strategy/channel100.py')
+    if args.variant == 'swing30p':
+        files.append(ROOT / 'strategy/swing30.py')
     files += sorted((ROOT / 'rtl').rglob('*.v'))
     if args.action == 'sim':
         files.append(ROOT / args.series)
@@ -139,8 +183,12 @@ def read_csv(path):
 def verify_simulation(args):
     inputs = read_csv(ROOT / args.series)[:args.ticks]
     prices = [int(row['price']) for row in inputs]
-    config = Config(**json.loads((ROOT / 'evidence/strategy/selected.json').read_text()))
-    financial, expected = reference_simulate(prices, config, trace=True)
+    if args.variant in ('ancla', 'activity', 'filtered', 'scaled', 'swing', 'swing21', 'swing30', 'swing30p', 'channel100', 'channel100r'):
+        trader = {'ancla': AnclaTrader, 'filtered': FilteredTrader, 'activity': ActivityTrader, 'scaled': ScaledTrader, 'swing': SwingTrader, 'swing21': ExperimentalTrader, 'swing30': Swing30Trader, 'swing30p': ProtectedSwing30Trader, 'channel100': Channel100Trader, 'channel100r': ReserveTrader}[args.variant]()
+        financial, expected = simulate_trader(prices, trader, trace=True)
+    else:
+        config = Config(**json.loads((ROOT / 'evidence/strategy/selected.json').read_text()))
+        financial, expected = reference_simulate(prices, config, trace=True)
     executed = read_csv(BUILD / 'decisiones.csv')
     computed = read_csv(BUILD / 'computed.csv')
     timing = read_csv(BUILD / 'timing.csv')
@@ -186,14 +234,17 @@ def simulate(args):
     pcs = assemble_firmware(args)
     source_hashes = manifest(args)
     sources = [str(p.relative_to(ROOT)) for p in sorted((ROOT / 'rtl').rglob('*.v'))]
+    uses_hw_window = VARIANTS[args.variant][1] == 'P4_WINDOW'
     parameters = dict(NTICKS=args.ticks, PERIODO_NS=args.period_ns,
                       PROGRAMA=json.dumps((BUILD / 'trade.hex').relative_to(ROOT).as_posix()),
                       SERIE=json.dumps(args.series), OUTDIR=json.dumps(BUILD.relative_to(ROOT).as_posix()),
-                      SCALE_START=pcs['escalar'],
-                      SCALE_END=pcs['decidir'] - 4 if args.variant != 'window' else pcs['escalar'],
-                      WINDOW_START=pcs['ventana_llena'] if args.variant != 'window' else 0,
-                      WINDOW_END=pcs['publicar'] if args.variant != 'window' else 0,
+                      SCALE_START=pcs.get('escalar', 0),
+                      SCALE_END=pcs['escalar'] if uses_hw_window else pcs.get('decidir', 4) - 4,
+                      WINDOW_START=0 if uses_hw_window else pcs.get('ventana_llena', 0),
+                      WINDOW_END=pcs['publicar'] if 'ventana_llena' in pcs and not uses_hw_window else 0,
                       HW_START=pcs.get('hw_update', 0), HW_END=pcs.get('hw_fin', 0))
+    if args.variant == 'ancla':
+        parameters['SCALE_END'] = 0
     define = VARIANTS[args.variant][1]
     run([tool('iverilog'), '-g2012', '-s', 'tb_proyecto_4',
          *(['-D' + define] if define else []),

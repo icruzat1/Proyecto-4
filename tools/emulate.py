@@ -21,6 +21,14 @@ from assemble import assemble
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'strategy'))
+from activity import ActivityTrader  # noqa: E402
+from filtered import FilteredTrader
+from swing21 import ExperimentalTrader
+from ancla import AnclaTrader
+from swing30 import Swing30Trader
+from swing30_protected import ProtectedSwing30Trader
+from swing import SwingTrader
+from scaled import ScaledTrader  # noqa: E402
 from reference import Config, Trader  # noqa: E402
 
 MASK = (1 << 32) - 1
@@ -190,7 +198,11 @@ class Machine:
 
 
 def verify(prices, words, variant, config):
-    machine, reference = Machine(words, variant), Trader(config)
+    if variant in ('ancla', 'activity', 'filtered', 'scaled', 'swing', 'swing21', 'swing30', 'swing30p'):
+        machine = Machine(words, 'baseline' if variant == 'ancla' else 'window')
+        reference = {'ancla': AnclaTrader, 'filtered': FilteredTrader, 'activity': ActivityTrader, 'scaled': ScaledTrader, 'swing': SwingTrader, 'swing21': ExperimentalTrader, 'swing30': Swing30Trader, 'swing30p': ProtectedSwing30Trader}[variant]()
+    else:
+        machine, reference = Machine(words, variant), Trader(config)
     cash, shares, pending, orders, peak, drawdown = 10000, 0, 0, 0, 10000, 0
     rows, counts = [], []
     for tick, price in enumerate(prices):
@@ -222,7 +234,8 @@ def verify(prices, words, variant, config):
     if not counts:
         raise ValueError('Price series is empty')
     report = dict(model='RV32E instruction model, NOT RTL and NOT cycle-accurate',
-                  variant=variant, config=asdict(config), ticks=len(counts),
+                  variant=variant, config=asdict(config) if config is not None else
+                  {'strategy': variant, 'reference': f'strategy/{variant}.py'}, ticks=len(counts),
                   equality='all calculated decisions and external/internal ledgers match reference',
                   equity=rows[-1]['equity'], orders=orders, commissions=orders * 5,
                   max_drawdown=drawdown,
@@ -272,7 +285,7 @@ def stress_series():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--variant', choices=['baseline', 'shift', 'window'], default='baseline')
+    parser.add_argument('--variant', choices=['ancla', 'baseline', 'shift', 'window', 'activity', 'filtered', 'scaled', 'swing', 'swing21', 'swing30', 'swing30p'], default='baseline')
     parser.add_argument('--series', type=Path, default=ROOT / 'tb/practica.csv')
     parser.add_argument('--ticks', type=int)
     parser.add_argument('--output', type=Path, help='JSON report; optional trace shares its stem')
@@ -283,10 +296,13 @@ def main():
         parser.error('--ticks must be positive')
     if args.trace and args.output is None:
         parser.error('--trace requires --output')
-    filenames = dict(baseline='trade.s', shift='trade_shift.s', window='trade_window.s')
+    filenames = dict(ancla='trade_ancla.s', baseline='trade.s', shift='trade_shift.s', window='trade_window.s',
+                     activity='trade_activity.s', filtered='trade_filtered.s', scaled='trade_scaled.s',
+                     swing='trade_swing.s', swing21='trade_swing21.s', swing30='trade_swing30.s', swing30p='trade_swing30p.s')
     source = ROOT / 'sw' / filenames[args.variant]
     try:
-        config = Config(**json.loads((ROOT / 'evidence/strategy/selected.json').read_text()))
+        config = None if args.variant in ('ancla', 'activity', 'filtered', 'scaled', 'swing', 'swing21', 'swing30', 'swing30p') else Config(**json.loads(
+            (ROOT / 'evidence/strategy/selected.json').read_text()))
         source_text = source.read_text(encoding='utf-8')
         words = assemble(source_text)
         report, rows = verify(read_prices(args.series, args.ticks), words, args.variant, config)

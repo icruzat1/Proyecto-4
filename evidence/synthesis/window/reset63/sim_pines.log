@@ -1,0 +1,7 @@
+SHA-256 trade.bin: fdb2ad2c2a3f785cb76a51e25724467dd0b86ad5c5f8390bd044f59b1a3a20df
+Tick 64 MOSI=1 MISO=00
+Tick 65 MOSI=1 MISO=50
+Tick 66 MOSI=200 MISO=00
+Tick 67 MOSI=200 MISO=90
+PASS 68/68 respuestas SPI en los pines de la imagen de competencia
+tb/tb_competencia_pines.sv:44: $finish called at 6804000000 (1ps)

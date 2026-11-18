@@ -1,0 +1,13 @@
+{
+  "variant": "channel100r",
+  "physical_test": false,
+  "lut4": 937,
+  "bram": 14,
+  "logic_cells": 1111,
+  "bitstream_sha256": "17b3f13e3f0befbc9cc0d82ff6ab6fb11f4f2a3d2497a05070e5426f847aa205",
+  "bitstream_bytes": 32220,
+  "ticks": 288,
+  "fmax_mhz": 46.61,
+  "spi_vector_sha256": "eea521a9de07b14055ee2cf042cc8b0fb01de156ce6bcfb7409587d81a5c47f8",
+  "competition_sha256": "649b6bf7bcbb73b91a415e199d292c6bba72bd3c594bcfcd4cd108564da92f49"
+}

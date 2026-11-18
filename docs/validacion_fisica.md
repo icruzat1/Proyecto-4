@@ -1,8 +1,55 @@
 # Validación pendiente con Go Board y FPGA maestra
 
-**Estado: carga de window verificada el 17 de noviembre de 2026.** Las pruebas funcionales SPI con la maestra y el montaje acordado con el curso siguen pendientes. Las pruebas de software, RTL y place-and-route deben consultarse por separado. Los registros de la carga están en `evidence/physical/`.
+**Estado al 17 de noviembre de 2026.** El usuario observó D2 en la prueba interna de `swing21` y después cargó la imagen de competencia. La lectura de la flash coincidió con esa imagen y CDONE quedó alto. Los registros de programación están en [evidence/physical](../evidence/physical/diagnostico_2026-11-17.md). Sigue pendiente la ronda por el conector SPI con la maestra del curso.
 
-## Identificación antes de comenzar
+El reset de 63 ciclos dura aproximadamente 2,52 µs a 25 MHz. El testbench suministrado espera 4 µs antes de iniciar la primera trama. En la prueba interna de actividad la primera selección ocurre aproximadamente a los 10,24 µs. Falta comprobar el arranque con la maestra externa.
+
+## Carga y comprobación de Swing21
+
+Los comandos de esta sección se ejecutan en el Mac desde `Arquitectura de Computadores`, la carpeta que contiene `proyecto-4`. La prueba interna y la carga de competencia se realizaron el 17 de noviembre con D2 y flash verificada. Estos pasos permiten repetirlas.
+
+1. Con la Go Board conectada por USB, ejecutar `python3 proyecto-4/tools/diagnostico_flash_mac.py --prueba-swing21`. El grabador verifica el contenido de la flash y el estado final de CDONE. La autoprueba tiene una maestra interna. Esperar a que termine la carga y observar los cuatro LED de usuario.
+2. **Solo D2 encendido** confirma que se recibieron las 288 respuestas esperadas. D1 indica fallo. Si aparece D1 o la placa sigue con todos los LED apagados, guardar el registro y el patrón observado y detener la prueba en ese punto.
+3. Después de observar solo D2, ejecutar `python3 proyecto-4/tools/diagnostico_flash_mac.py --program-swing21`. Esperar la confirmación de flash verificada byte por byte y CDONE alto. En esta imagen los LED de usuario quedan apagados y los precios llegan por SPI desde la maestra externa.
+4. Para recuperar la versión de competencia anterior, ejecutar `python3 proyecto-4/tools/diagnostico_flash_mac.py --program-oscilacion`.
+
+**Con la maestra física.** Si permite elegir la serie, reiniciar la ronda desde el tick cero y enviar los 288 precios del [archivo de control](../evidence/selftest/swing21/precios.csv). Capturar los bytes observados en el conector con columnas `tick,precio,decision` (precio decimal y decisión MISO hexadecimal). El siguiente comando supone que la captura se guardó como `captura.csv` en `Arquitectura de Computadores`.
+
+```sh
+python3 proyecto-4/tools/verificar_ronda.py captura.csv --ticks 288 --variante swing21
+```
+
+En esa serie concreta se esperan cuatro compras y cuatro ventas de 63 acciones. En el tick 73, contando desde cero, aparece la primera diferencia. La respuesta es `00` con `swing21` y `BF` con `swing`. Los valores esperados al cierre son **16.449 en caja**, cero acciones y 40 en comisiones. Si la maestra usa otro mercado, usar su captura completa y su número de ticks. El saldo depende de los precios recibidos.
+
+## Ronda de control con segunda compra
+
+Con la imagen `scaled` cargada, la maestra puede enviar tras un reinicio los 288 precios de `evidence/selftest/scaled/precios.csv`. Registrar desde la primera trama un CSV con las columnas `tick,precio,decision`, precio decimal y byte MISO observado en hexadecimal. Desde la raíz del repositorio ejecutar `python3 tools/verificar_ronda.py captura.csv --ticks 288 --variante scaled`. En la referencia se esperan 288 respuestas coincidentes, 6 órdenes ejecutadas, 30 de comisión y patrimonio final 10.789. Esta referencia viene de simulación, pendiente de prueba con la maestra física.
+
+## Simulación de pines de la imagen escalada
+
+Se extrajo la red lógica del bitstream de competencia scaled y se simularon sus pines de encapsulado con una maestra que envía los 288 precios de control. La primera trama comenzó a los 4 µs, el reloj SPI fue de 1 MHz y las transacciones se separaron por 100 µs. Las 288 respuestas coincidieron con la referencia, incluidas las dos compras y las dos ventas de 63 acciones. El vector, registro y hashes están en evidence/synthesis/scaled/pines_control/. Es una simulación digital, con la conexión física a la maestra pendiente.
+
+## Práctica META para la sesión del 18 de noviembre
+
+El usuario indicó que tendrá acceso a la maestra el miércoles 18. Para la primera conexión conviene comprobar la serie de control anterior. Si la maestra permite enviar META, iniciar una ronda nueva desde el tick 0 tras reiniciar ambas placas. La secuencia vigente se encuentra en `tb/practica.csv`. Para esa secuencia y el firmware `scaled`, en RTL el patrimonio al completar 2.000 precios es 10.176. Al completar los 20.000 es 8.714, con 136 operaciones, 680 de comisión y cero acciones. El archivo de resultados `evidence/rtl/scaled/practica_meta/decisiones.csv` conserva el saldo por tick.
+
+Desde la raíz, `python3 tools/verificar_ronda.py captura.csv --ticks 20000 --variante scaled` reconstruye el patrimonio a partir de los bytes observados. Si el laboratorio usa su propia serie, la referencia debe calcularse con los precios de esa captura.
+
+## Prueba anterior con rebote filtrado
+
+Para repetir esta prueba anterior, primero cargar la versión filtrada con `python3 proyecto-4/tools/diagnostico_flash_mac.py --program-filtrada` desde la carpeta que contiene el proyecto. Iniciar la captura antes de la primera trama. Tras reiniciar la Go Board, enviar desde la maestra los 288 precios de la columna `precio_mosi` de `evidence/selftest/filtered/spi.csv`, en orden desde el tick 0. Guardar en `captura.csv` las columnas `tick,precio,decision`, con el precio MOSI en decimal y el byte MISO **observado** en hexadecimal. La orden recibida en cada trama corresponde al precio de ejecución de esa misma trama.
+
+Desde la raíz del repositorio ejecutar `python3 tools/verificar_ronda.py captura.csv --ticks 288 --variante filtered`. Para esta serie se esperan 288 respuestas coincidentes, 9 órdenes ejecutadas, 45 en comisiones, 10.774 en caja y 63 acciones al último precio de 100. El patrimonio de referencia es 17.074. Para la serie del curso, usar su captura y cambiar `--ticks` por su longitud.
+
+## Prueba anterior con la estrategia de actividad
+
+Desde la carpeta que contiene el proyecto, cargar la candidata con `python3 proyecto-4/tools/diagnostico_flash_mac.py --program-actividad`. Conservar la confirmación de lectura byte por byte y CDONE alto. La imagen de competencia espera el reloj y los precios de la maestra externa.
+
+Después de un reinicio, la maestra puede enviar los 288 precios de `evidence/physical/serie_actividad_entrada.csv`. Para cada trama registrar `tick,precio,decision` desde el tick 0, con el precio MOSI en decimal y el byte MISO observado en hexadecimal. Una orden viaja en la misma trama que el precio al que se ejecuta. La estrategia la calculó con el precio anterior.
+
+Desde el repositorio, ejecutar `python3 tools/verificar_ronda.py captura.csv --ticks 288` sobre la captura de la maestra. El programa reconstruye la cartera con los bytes recibidos y compara cada respuesta con la referencia de actividad. Para otra serie, usar su número de precios. En la serie de control se esperan 288 coincidencias, 9 órdenes ejecutadas, 45 de comisión, 3.760 en caja y 63 acciones a 100. El patrimonio esperado es 10.060. El resultado oficial lo determina la maestra. Las instrucciones de 68 precios que siguen corresponden al firmware anterior `window`.
+
+## Identificación de la prueba anterior con window
 
 Registrar fecha y hora de Santiago, responsables, sistema operativo, versión de Python y OSS CAD Suite, commit y estado del árbol Git, variante elegida y archivos programados. Conservar SHA-256 del assembly, HEX y bitstream; `resources.json` incluye el hash del bitstream generado y de sus fuentes. Guardar también el log de programación.
 
@@ -16,8 +63,8 @@ La variante que se lleve a la placa debe tener síntesis y ruteo satisfactorios 
 | Sistema operativo y herramientas | Pendiente |
 | Commit y cambios locales | Pendiente |
 | Variante | window |
-| SHA-256 assembly / HEX / bitstream | Pendiente |
-| Log y resultado de programación | `evidence/physical/programacion_window.log`; lectura verificada y CDONE alto |
+| SHA-256 assembly / HEX / bitstream | Assembly `ae1a111c3e2635dbc183cd01ed8ce8e4c2054b9cd9bb983a3708600b9248f14a`, HEX `d6928a289be8145eba81307ea4984ce1a7d52fb91ebecd24ea36e628befb7d3d`, bitstream `fdb2ad2c2a3f785cb76a51e25724467dd0b86ad5c5f8390bd044f59b1a3a20df` |
+| Log y resultado de programación | `evidence/physical/programacion_window_reset63.log` (17 de noviembre), lectura verificada y CDONE alto |
 | Serie y su identificación o hash, si está disponible | Pendiente |
 | Instrumentos y configuración | Pendiente |
 
@@ -36,34 +83,26 @@ El enunciado establece señales de **3,3 V y tierra común**. Confirmar con el p
 
 ## Preparación reproducible del computador
 
-Desde la raíz del repositorio, confirmar la instalación de Python y OSS CAD Suite. Los ejemplos siguientes usan `baseline`; sustituirla por la variante elegida para la prueba y mantener esa elección en todos los comandos.
+Desde la raíz del repositorio, confirmar la instalación de Python y OSS CAD Suite. Los ejemplos usan la candidata `window`. La simulación y la compilación se pueden repetir mientras la placa conserva la imagen ya verificada.
 
 macOS:
 
 ```sh
-python3 tools/project.py versions --variant baseline --tag fisica
-python3 tools/project.py sim --variant baseline --ticks 100 --tag previa_fisica
-python3 tools/project.py build --variant baseline --tag fisica --archive
+python3 tools/project.py versions --variant window --tag fisica
+python3 tools/project.py sim --variant window --ticks 100 --tag previa_fisica
+python3 tools/project.py build --variant window --tag fisica --archive
 ```
 
 Windows PowerShell, con la ruta de instalación propia:
 
 ```powershell
 $env:OSS_CAD_SUITE = 'C:\oss-cad-suite'
-py -3 tools/project.py versions --variant baseline --tag fisica
-py -3 tools/project.py sim --variant baseline --ticks 100 --tag previa_fisica
-py -3 tools/project.py build --variant baseline --tag fisica --archive
+py -3 tools/project.py versions --variant window --tag fisica
+py -3 tools/project.py sim --variant window --ticks 100 --tag previa_fisica
+py -3 tools/project.py build --variant window --tag fisica --archive
 ```
 
 **La ejecución en Windows está pendiente.** Comprobar localización de ejecutables, modelos de simulación, rutas con espacios, generación de archivos y acceso USB. Registrar cualquier controlador instalado y la versión usada; no marcar la plataforma como validada solo porque el comando esté preparado.
-
-Cuando estén confirmados montaje y conexión de la placa, el comando `program` reconstruye el bitstream y ejecuta `iceprog`:
-
-```sh
-python3 tools/project.py program --variant baseline --tag fisica
-```
-
-En Windows, usar `py -3` en lugar de `python3`. Conservar `build/baseline/fisica/program.log`, `resources.json`, `trade.hex` y `trade.bin`. Comprobar el hash del bitstream efectivamente programado después de reconstruirlo; no atribuirle por defecto el hash de una compilación anterior.
 
 Si el programador detecta el FTDI pero la identificación de la flash devuelve `FF FF FF FF`, en el Mac se puede comprobar la lectura de datos desde la raíz del Proyecto 4:
 
@@ -73,7 +112,7 @@ python3 tools/diagnostico_flash_mac.py
 
 La prueba lee los primeros 64 KiB a dos velocidades y guarda los resultados y registros en la ruta que imprime. Reinicia la FPGA durante cada lectura sin escribir en la flash. Si los datos coinciden con un bitstream conocido, hay evidencia de que la lectura de contenido funciona aunque la consulta de identificación falle. Una lectura uniforme o dos lecturas que difieren no permiten confirmar el contenido de la memoria.
 
-Para cargar `window` en el Mac tras obtener una lectura repetible con cabecera iCE40, ejecutar `python3 tools/diagnostico_flash_mac.py --program`. El comando conserva la lectura anterior en `build/flash_mac/`, comprueba que después del bitstream solo haya bytes `FF` en el bloque de borrado y verifica el hash del archivo antes de grabar. Confirma la carga al comprobar 64 KiB leídos tras la escritura y CDONE alto. Los registros quedan junto al respaldo.
+Para cargar `window` en el Mac tras obtener una lectura repetible con cabecera iCE40, ejecutar `python3 tools/diagnostico_flash_mac.py --program-reset63`. El comando conserva la lectura anterior en `build/flash_mac/`, comprueba que después del bitstream solo haya bytes `FF` en el bloque de borrado y verifica el hash del archivo antes de grabar. Confirma la carga al comprobar 64 KiB leídos tras la escritura y CDONE alto. Los registros quedan junto al respaldo.
 
 ## Reinicio entre rondas
 
@@ -90,6 +129,22 @@ Tras cada reinicio, comprobar que la primera orden transmitida es mantener y que
 `evidence/physical/serie_spi_entrada.csv` contiene 68 precios y `serie_spi_controlada.csv` registra las respuestas y la cartera esperadas por la referencia. Con ticks desde cero: tras 64 precios de 100, enviar 1 en los ticks 64 y 65 y 200 en los ticks 66 y 67. Las respuestas MISO esperadas son `00`, `50`, `00` y `90`, respectivamente. La orden `50` compra 16 acciones y `90` vende 16. El patrimonio final esperado es 13.174 con caja inicial 10.000 y comisión de 5.
 
 La serie fue contrastada en simulación RTL con la referencia para los 68 ticks: 5/5 verificaciones aprobadas, latencia máxima observada de 312 ciclos con período simulado de 100 µs. Estos resultados no son una medición física. Para repetir: `python3 tools/project.py sim --variant window --ticks 68 --series evidence/physical/serie_spi_entrada.csv --tag spi_controlada`. Ver `evidence/physical/serie_spi_simulacion.log`.
+
+### Comprobación de los pines del bitstream de competencia
+
+El 17 de noviembre se extrajo una red lógica directamente de `evidence/synthesis/window/reset63/trade.bin`. Una maestra simulada inició la primera transacción a los 4 µs y las siguientes cada 100 µs con SCLK de 1 MHz. Las 68 respuestas recibidas por el pin MISO coincidieron con el CSV, incluidas las cuatro últimas (`00 50 00 90`). El registro está en `evidence/synthesis/window/reset63/sim_pines.log`. Esta simulación digital cubre la imagen de competencia con su RAM inicial y sus pines de encapsulado. El cableado PMOD y el reinicio de la placa entre rondas se comprueban con la maestra del curso.
+
+Desde la raíz del proyecto en macOS, con las herramientas de OSS CAD Suite en el PATH, se puede repetir la prueba sin conectar la placa. Yosys normaliza las declaraciones Verilog emitidas por IceStorm para Icarus.
+
+```sh
+mkdir -p build/spi_maestra_reset63
+dir=build/spi_maestra_reset63
+iceunpack evidence/synthesis/window/reset63/trade.bin "$dir/imagen.asc"
+icebox_vlog -s -l -d vq100 "$dir/imagen.asc" > "$dir/imagen.v"
+yosys -Q -q -p "read_verilog $dir/imagen.v; proc; write_verilog -noattr $dir/imagen_sim.v"
+iverilog -g2012 -s tb_competencia_pines -o "$dir/sim.vvp" "$(yosys-config --datdir)/ice40/cells_sim.v" "$dir/imagen_sim.v" tb/tb_competencia_pines.sv
+vvp -n "$dir/sim.vvp"
+```
 
 ## Secuencia de pruebas con la maestra
 
@@ -115,7 +170,7 @@ La frecuencia del núcleo es 25 MHz. En la ronda rápida hay 2500 ciclos por per
 | Comprobación | Resultado observado | Archivo o captura | Responsable y fecha |
 |---|---|---|---|
 | Pinout físico aprobado | Pendiente | Pendiente | Pendiente |
-| Programación y hash del bitstream | Pendiente | Pendiente | Pendiente |
+| Programación y hash del bitstream | Verificada la imagen window de 63 ciclos | `evidence/physical/programacion_window_reset63.log` y manifiesto de síntesis | 17 de noviembre de 2026 |
 | SPI real: modo, frecuencia, bits y orden | Pendiente | Pendiente | Pendiente |
 | Estado inicial tras arranque | Pendiente | Pendiente | Pendiente |
 | Retraso de un tick y calentamiento | Pendiente | Pendiente | Pendiente |

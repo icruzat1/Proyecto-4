@@ -1,0 +1,14 @@
+{
+  "bitstream_bytes": 32220,
+  "bitstream_sha256": "5ba1a63faf9819da65252e1b75d54d8f21f957f4ae58a21bd849750ad095997e",
+  "logic_cells": 1273,
+  "bram": 15,
+  "clock_target_mhz": 25,
+  "fmax_mhz": 45.85,
+  "inputs": {
+    "tb/selftest_top.v": "14b0f1b757d30c04f2fed5c2b1dee2898d067e561a7523531f8def44e60cbb87",
+    "strategy/filtered.py": "12fbef2120437129e1a3e547e24aaef31ad2f27c48639cfc5f7ec592e8249193",
+    "evidence/selftest/filtered/spi.hex": "6ba52413f86904f01e2ac4cf1b29a4e6faa0754cfd6ffe68d886dd30764f26c5",
+    "evidence/synthesis/filtered/candidata/trade.hex": "28ee13d3a31c1f7a1082dc4b8f99107787fc36e7da7766055f2affd73a0c806e"
+  }
+}

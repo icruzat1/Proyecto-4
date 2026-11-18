@@ -1,0 +1,8 @@
+{
+  "bitstream_sha256": "158b9547751843dffec141f42e30daaedb864b3f62a216f33613f2bc00e46f97",
+  "bitstream_bytes": 32220,
+  "ticks": 288,
+  "fmax_mhz": 45.25,
+  "spi_vector_sha256": "9d98a6c45e643321f319c655daa2cea56b864b3d3e6bc9919c2dc146a95c06ee",
+  "competition_sha256": "2288df05953fddfa85fc691062f537fb58b31cecbfd926c77bd3a3ccfef22393"
+}

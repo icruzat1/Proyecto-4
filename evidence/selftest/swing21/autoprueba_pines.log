@@ -1,0 +1,2 @@
+PASS D2 encendido tras 288 tramas internas, D1 apagado
+evidence/selftest/activity/tb_led.sv:13: $finish called at 29020000000 (1ps)

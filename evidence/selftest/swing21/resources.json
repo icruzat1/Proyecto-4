@@ -1,0 +1,13 @@
+{
+  "bitstream_sha256": "683fde3bba2c2e653615acd2481a0f3f94fb74feddd1db773aff6937b7c9c056",
+  "bitstream_bytes": 32220,
+  "ticks": 288,
+  "fmax_mhz": 45.25,
+  "spi_vector_sha256": "30664ebcc0e7182cdd33932243a275d07d2eda370bde9c79d53ac91bf2e62767",
+  "competition_sha256": "03c815f7aaa253f20f8dc0e5abc2244a766aa95c142eab8af034c877ce52e341",
+  "variant": "swing21",
+  "physical_test": false,
+  "lut4": 1073,
+  "bram": 15,
+  "logic_cells": 1270
+}

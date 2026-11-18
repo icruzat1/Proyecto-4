@@ -1,0 +1,14 @@
+Patrimonio final:          10789
+Ordenes ejecutadas:        6
+Perdida maxima:            272
+No operar:                 10000
+Comprar y mantener:        16635
+Peor caso precio->decision: 1152 ciclos (disponibles: 2262)
+Detalle por tick en decisiones.csv
+PASS MISO sin valores X
+PASS una respuesta por precio
+PASS ultima respuesta completada
+PASS el programa lee todos los precios
+PASS la decision llega antes del siguiente tick
+Testbenchs aprobados: 5/5
+tb/tb_proyecto_4.sv:197: $finish called at 28804000000 (1ps)

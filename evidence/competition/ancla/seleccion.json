@@ -1,0 +1,9 @@
+{
+  "period": 512,
+  "anchor_mode": 2,
+  "discount": 6,
+  "premium": 2,
+  "core_budget": 0,
+  "reserve": 1000,
+  "momentum": 1
+}

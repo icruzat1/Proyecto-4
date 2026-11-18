@@ -1,0 +1,13 @@
+{
+  "variant": "ancla",
+  "physical_test": false,
+  "lut4": 928,
+  "bram": 14,
+  "logic_cells": 1095,
+  "bitstream_sha256": "ef240893554cc1448ef2a82ff0f922aff273e6e6947594ac6eb4bf537ab2f0e8",
+  "bitstream_bytes": 32220,
+  "ticks": 288,
+  "fmax_mhz": 45.88,
+  "spi_vector_sha256": "01defc40ad335c7db2621243b6f0326b9d5112ad92cea07f6f69ec5d343f84e2",
+  "competition_sha256": "b8bafe8dbf929026102c55185cb4c453fb9550ec895fe555fafb4d5de444d464"
+}

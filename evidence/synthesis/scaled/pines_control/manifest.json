@@ -1,0 +1,19 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "prueba": "Simulación postruteo de la imagen de competencia extraída del bitstream",
+  "ticks": 288,
+  "periodo_ns": 100000,
+  "primera_trama_ns": 4000,
+  "sclk_hz": 1000000,
+  "resultado": "288/288 respuestas SPI coincidentes",
+  "fpga_fisica": false,
+  "sha256": {
+    "evidence/synthesis/scaled/candidata/trade.bin": "c0eca9fa3ddb7dc51dfe6873b02003d044578a44f8da26e09b58f0ae19d6026f",
+    "evidence/selftest/scaled/precios.csv": "48d36ae1d94b51bea2a616dd454fa7a84fa6227b44d897540940dd78a6388858",
+    "strategy/scaled.py": "254713baefdce8492aa9c0e7aa1128284e34ade1a9c405bc763e5e6227d403b2",
+    "strategy/filtered.py": "12fbef2120437129e1a3e547e24aaef31ad2f27c48639cfc5f7ec592e8249193",
+    "strategy/reference.py": "faf5b4a3be3f954e93a807fd0b05d20e8a3964d08ba57741bc30d72e994d64ba",
+    "tb/tb_competencia_pines.sv": "d8bb074691d9be21aa5809a9a753ccda5628779a66079808dd71bd0a1ef4924b",
+    "evidence/synthesis/scaled/pines_control/vector.csv": "fdac356273517edcc396d3809419e42898514f6e4d35f5311a658b6a728a6c1f"
+  }
+}
