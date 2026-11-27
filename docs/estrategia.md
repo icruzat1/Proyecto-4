@@ -1,3 +1,5 @@
+> **Contexto histórico:** este documento describe la reversión 64/8/16 de la etapa inicial, no Ancla en SW1. La estrategia de referencia del selector está explicada en [defensa.md](defensa.md).
+
 # Evaluación inicial de estrategia
 
 ## Alcance y reproducción

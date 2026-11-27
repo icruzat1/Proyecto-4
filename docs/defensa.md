@@ -1,99 +1,84 @@
-# Guía de defensa del Proyecto 4
+# Defensa de la imagen de referencia: Ancla en SW1
 
-Esta guía explica el diseño. Las cifras de rendimiento, recursos y resultados deben consultarse en la evidencia de la variante que se presente. Un resultado de simulación no demuestra que la conexión física con la FPGA maestra funcione.
+Esta guía describe Ancla dentro del selector de cuatro modos cuya grabación se verificó el 25 de noviembre de 2026. El contenido actual de la placa debe comprobarse si se reprogramó desde entonces. El detalle de la estrategia anterior de reversión 64/8/16 se conserva en [la guía histórica](defensa_64_8_16_historica.md).
 
 ## Explicación de un minuto
 
-Espino recibe cada precio por SPI, actualiza su copia de la cartera con la orden anterior y decide si comprar, vender o mantener. Compara el precio con la media de los **64 precios anteriores**. Si está al menos 8 unidades bajo esa media, solicita completar una posición de 16 acciones; si está al menos 8 unidades sobre ella, solicita vender la posición. Durante los primeros 64 precios solo observa.
+La maestra envía por SPI precios enteros entre 1 y 255. Espino mantiene su propia caja y número de acciones, aplica contablemente la orden anterior con el precio recién recibido y decide la próxima orden. Ancla conserva el precio de apertura y una referencia lenta que se desplaza según el error acumulado. En operación normal compra cuando su señal baja de un umbral, dejando 3.000 de caja como reserva, y vende cuando alcanza el umbral superior. Si el precio cae a 8 o menos, activa una acumulación especial; al recuperarse hasta 24 empieza a liquidar esa posición.
 
-La orden calculada ahora se transmite en la próxima transacción y se ejecuta al precio de esa transacción. El programa reproduce ese retraso, la comisión y el recorte de cantidades. La referencia Python permite comparar decisiones y cartera. Las dos alternativas de hardware aceleran cálculos; Espino sigue leyendo el precio, manteniendo la contabilidad y escribiendo la decisión.
+La orden viaja en la siguiente transacción y se ejecuta al precio de ese nuevo tick. Hay comisión de 5 por orden ejecutada, según la configuración usada en nuestras pruebas. Esto hace que un salto entre ticks pueda cambiar el resultado previsto al decidir.
 
-## Estrategia y contabilidad
+## Cálculo exacto de la señal
 
-**¿Por qué 64, 8 y 16?** La ventana 64 y el umbral 8 corresponden a la candidata elegida en una exploración de ventanas y umbrales. La posición objetivo de 16 se fijó como una exposición inicial acotada y permite bucles contables cortos. No son parámetros óptimos demostrados. La selección y sus limitaciones están en [estrategia.md](estrategia.md) y `evidence/strategy/`.
+Con precio actual `p`, referencia lenta `a` y precio de apertura `p0`:
 
-**¿Por qué no calcular una división para la media?** Para la suma previa `S`, el precio `p` y una ventana de 64, usamos `d = 64p − S`. Comprar cuando `d ≤ −512` y vender cuando `d ≥ 512` equivale a comparar con una distancia de 8 a la media, sin truncar esa media mediante división entera. Las igualdades están incluidas.
+```text
+ajuste = limitar(a - p0, -24, 24)
+d = 2 * (p - a) + ajuste
 
-**¿Se incluye el precio actual en la media?** No. Primero se calcula la diferencia respecto de los 64 precios anteriores y después se reemplaza el precio más antiguo por el actual. Con índices desde cero, los ticks 0 a 63 son calentamiento; el tick 64 es el primero que puede emitir una orden. La variante MMIO devuelve también la diferencia respecto de la suma anterior, aunque actualiza su ventana internamente.
+d <= -4  : solicitar compra ordinaria
+d >= 32  : solicitar venta ordinaria, si hay acciones
+```
 
-**¿Cómo se mantiene la suma?** Una ventana circular conserva los precios. Cuando está llena, se resta el precio antiguo y se suma el nuevo. No se recorren 64 entradas en cada tick. Durante el calentamiento se añaden precios sin restar datos todavía no válidos.
+Por ejemplo, si la apertura y la referencia lenta son ambas 100, un precio de 98 da `d = -4` y activa la compra; con precio 116, `d = 32` activa la venta si hay acciones. Cuando la referencia se aleja de la apertura, el ajuste cambia esos precios de activación. Por eso los umbrales **-4 y 32 son valores de la señal calculada, no distancias fijas del precio al ancla**.
 
-**¿Qué significa objetivo de 16 acciones?** No se compran otras 16 cada vez que aparece una señal. Si ya hay `a` acciones, la solicitud de compra es `16 − a`, cuando esa cantidad es positiva. Una señal de venta solicita vender la posición. La caja disponible puede impedir completar el objetivo.
+En una compra normal se solicita como máximo 63 acciones y se calcula el tamaño de modo de conservar 3.000 en caja más la comisión al precio conocido. La maestra puede recortar la cantidad si el precio cambia antes de ejecutarla. Las ventas también se solicitan en bloques de hasta 63 acciones. La condición `p ≤ 8` tiene prioridad y permite acumular sin la reserva ordinaria; una vez en acumulación se espera `p ≥ 24` para comenzar a vender. La liquidación puede requerir varias órdenes.
 
-**¿Cuál es el retraso exacto?** Al recibir `p_n`, la maestra ejecuta la decisión `D_(n−1)` transmitida durante esa transacción. Espino calcula entonces `D_n`, que se ejecutará con `p_(n+1)`. La primera decisión transmitida es mantener. La decisión calculada con el último precio queda pendiente y no debe contarse como una operación ejecutada.
+La referencia se inicia con el primer precio. Después de cada decisión se suma `p - a` al error residual; si llega a 128 o más, el ancla sube una unidad y se descuentan 128 del residual. Si llega a -128 o menos, baja una unidad y se suman 128. El programa actualiza como máximo una unidad por tick.
 
-**¿Cómo sabe Espino su caja si no recibe el resultado de las operaciones?** Mantiene un espejo determinista: aplica su orden anterior al precio nuevo usando las mismas reglas de la maestra. Esto presupone que no se pierdan precios y que cada orden llegue a tiempo. El protocolo no entrega una confirmación individual de ejecución; una comunicación defectuosa puede desincronizar ese espejo. Por eso se comprueban recepción, respuestas, plazos y equivalencia de decisiones.
+## Selector y prueba física
 
-**¿Cómo se cobra la comisión?** La caja inicial es 10.000, las acciones iniciales son cero y la comisión es 5 por operación efectivamente ejecutada. Una compra solicita `q`, pero se ejecuta como máximo la cantidad que permite pagar precio y comisión. Si no se compra ninguna acción, no se cobra. Una venta se limita al inventario y solo se ejecuta si caja más ingreso permiten cubrir la comisión. Tampoco se cobra una venta vacía o rechazada. No se permite caja negativa ni venta en corto.
+La imagen parte con Ancla como valor predeterminado; SW1 selecciona Ancla y el último botón válido queda fijado cuando se recibe el primer precio. Las simulaciones de pines cubrieron cambios de botón, pero Ignacio observó un bloqueo intermitente al alternarlos repetidamente en la placa. La causa sigue sin identificar. Evitar cambiar de modo durante una ronda y no presentar las simulaciones como resolución de esa incidencia.
 
-**¿Cómo se codifica una orden?** Los bits 7:6 son la acción: `00` mantener, `01` comprar, `10` vender; `11` se interpreta como mantener. Los bits 5:0 son la cantidad, entre 0 y 63. `0x50` significa comprar 16 y `0x90` vender 16.
+La carga del 25 de noviembre registró `VERIFY OK`, CDONE alto y lecturas que coincidían con el bitstream. La confirmación visual de los cuatro modos permanece pendiente. El bitstream archivado tiene SHA-256:
 
-**¿Por qué esta estrategia puede perder?** Una desviación respecto de la media no garantiza una recuperación. Además, la compra tras un precio bajo se puede ejecutar al siguiente precio alto. La alternancia extrema de precios demuestra ese riesgo. El límite de 16 acciones limita unidades, pero no garantiza una pérdida máxima ni impide agotar casi toda la caja tras operaciones repetidas.
+```text
+b95cec7d826eae2acf6dfda25772f11acb96b78ac0a10ac5276c993cde6a3228
+```
 
-**¿Hay sobreajuste o información futura?** El algoritmo recibe únicamente precios presentes y pasados y las órdenes propias. No contiene la serie de práctica ni predicciones obtenidas de precios posteriores. Sin embargo, elegir parámetros después de explorar una serie sí puede producir sobreajuste: la serie completa había sido inspeccionada durante el desarrollo. La segunda mitad se usa como comprobación temporal adicional, no como prueba independiente sobre datos nunca vistos. No se puede prometer el resultado en las series de competencia.
+La autoprueba D2 corresponde a otra imagen de diagnóstico; comprobar un hash en el archivo del computador tampoco verifica por sí mismo la flash de la placa. La prueba con la maestra física de Apple se comunicó con cierre 11.275, pero no se conservaron las respuestas SPI por tick y no es posible comprobar aquí toda la contabilidad de esa ronda.
 
-## Assembly y memoria
+## Qué se midió para SW1
 
-**¿Qué impone RV32E?** Hay 16 registros de 32 bits, `x0` a `x15`; `x0` vale cero. El ensamblador rechaza registros fuera de ese conjunto. El firmware usa solo las instrucciones implementadas para su variante. No presupone multiplicación o división por hardware.
+En el selector, sobre los 20.000 precios de la práctica multimercado, el RTL y la referencia coincidieron en órdenes y cartera: patrimonio final 11.917, 25 órdenes ejecutadas, comisión total 125 y pérdida máxima desde un máximo 8.653. El mismo banco reportó 10.000 sin operar y 6.497 para comprar al inicio y mantener. [Log](../evidence/rtl/selector4_display/sw1_practica/simulation.log).
 
-**¿Cómo se multiplica por 64 en la base?** Se duplica el valor seis veces mediante `ADD`. La variante `shift` sustituye esas seis instrucciones por `SLLI` de 6 posiciones. La ALU original tiene los desplazamientos deshabilitados: no se puede cargar ese firmware en la variante base y esperar que funcione igual.
+A 25 MHz, en esa simulación la latencia máxima precio→decisión fue **417 ciclos**, unos 16,68 µs. El presupuesto conservador del banco para la ronda más rápida fue 2.262 ciclos. El promedio de instrucciones activas fue 41,20 y el máximo 183; el CPI activo agregado fue 2,347. El archivo por tick conserva las definiciones y muestras. Estos valores son observaciones de una serie, no cotas probadas para cualquier secuencia. [Resumen](../evidence/rtl/selector4_display/sw1_practica/summary.json) · [Datos por tick](../evidence/rtl/selector4_display/sw1_practica/timing.csv).
 
-**¿Cómo se calcula lo que alcanza a comprar sin DIV?** Se reserva la comisión y se resta el precio por cada acción que se puede comprar, hasta completar la cantidad solicitada o agotar el efectivo disponible. Las ventas acumulan el precio de cada acción y verifican la comisión antes de modificar definitivamente la cartera. Las solicitudes normales de esta estrategia no superan 16 unidades.
+La síntesis de toda la imagen de cuatro modos reportó 1.039 LUT4, 1.240 de 1.280 celdas lógicas y 13 de 16 BRAM. nextpnr estimó Fmax de 46,19 MHz con un objetivo de 25 MHz. Esos recursos son del selector completo. Los 544 ciclos y 47,21 MHz citados para una variante experimental de dos tramos pertenecen a otra imagen y no se deben atribuir a SW1.
 
-**¿Dónde caben programa y datos?** La RAM tiene 512 palabras de 32 bits: 2048 bytes. El runner exige que el código quede bajo `0x400`. Las variantes base y `shift` usan `0x400..0x4ff` para 64 precios almacenados como palabras. La variante `window` conserva la ventana dentro del periférico. No se debe confundir el tamaño del programa usado con toda la RAM física reservada.
+La reconstrucción del selector realizada en macOS el 27 de noviembre produjo el mismo SHA-256 que el archivo archivado. Los modelos Python `strategy/ancla.py` y `strategy/reference.py` cambiaron posteriormente a la medición original para permitir variar la comisión; sus versiones originales se conservan en el commit anterior al de organización. Con la comisión de 5, las pruebas recientes del selector y una simulación RTL de 100 ticks pasaron. No se leyó ni se reprogramó la placa durante esa comprobación.
 
-| Registro | Uso estable al publicar una decisión |
-|---|---|
-| `x1` | Base de registros SPI |
-| `x2`, `x3` | Caja y acciones del espejo contable |
-| `x4` | Decisión que queda pendiente para la transacción siguiente |
-| `x5`, `x6` | Puntero y suma en las variantes base y `shift` |
-| `x7`, `x8` | Cantidad de precios de calentamiento y precio actual |
-| `x13` | Decisión que se escribe en SPI |
-| `x15` | Base MMIO del acelerador en la variante `window` |
+## Cómo interpretar los históricos
 
-## Las dos alternativas de hardware
+La tabla de 127 ventanas del 25 de noviembre incluye 58 ventanas anteriores a 2022. Si se consideran solo las 69 que empiezan en 2022 o después, las medianas con la escala hipotética de banda ±25 % quedan así:
 
-**¿Qué hace `shift`?** Habilita el desplazamiento lógico a la izquierda en la ALU y usa `SLLI` para el escalado. Acelera una operación local. Hay que comprobar el coste del shifter en LUT y temporización; menos instrucciones no implica que un diseño quepa en la FPGA.
+| Empresa | Ventanas | Mediana Ancla SW1 | Mediana comprar y mantener |
+|---|---:|---:|---:|
+| Netflix | 13 | 11.444 | 17.156 |
+| Apple | 16 | 10.782 | 10.997 |
+| Tesla | 4 | 15.387,5 | 9.993,5 |
+| AMD | 19 | 12.474 | 9.257 |
+| Meta | 17 | 11.487 | 8.571 |
 
-**¿Qué hace `window`?** Recibe un precio por MMIO, calcula `64p − S` con la suma anterior y actualiza la ventana. Espino consulta el estado, lee la diferencia y decide. El periférico no conoce caja, acciones, comisión, umbral de compra o venta ni formato de DECISION.
+El panel es exploratorio, está desequilibrado y sus escalas no prueban cómo transforma precios la maestra. Estas son medianas separadas, no el número de rondas ganadas en cada comparación emparejada. Las 69 ventanas no son la tanda de 25 definida después. [Datos por ronda](../evidence/competition/ancla_maestra/rondas_cinco.csv).
 
-**¿Por qué el acelerador no reemplaza a Espino?** No genera órdenes de compra o venta. La contabilidad, los umbrales, la cantidad objetivo y la escritura de DECISION permanecen en assembly. El hardware acelera un kernel numérico reutilizable.
+En esas mismas 69 ventanas, una variante que solicitaba una compra inicial por hasta 25 % de la caja terminó mejor que SW1 en 15, igual en 4 y peor en 50. Se formuló después de observar Netflix, por lo que es un diagnóstico retrospectivo: no demuestra que aumentar la exposición siempre mejore el resultado. [Diseño de la variante](../experiments/ancla_maestra/inicio_parcial.md).
 
-**¿Por qué hay que consultar BUSY?** El periférico tiene una actualización secuencial. El software espera que termine antes de consumir el resultado. El modelo ISA la representa atómicamente para verificar lógica; solo el RTL permite medir su latencia e interacción con el bus.
+En la tanda posterior de 25 ventanas fijada en el proyecto, con cinco por empresa y banda ±25 %, SW1 promedió 13.991,72 y comprar y mantener 12.238,96; sus medianas fueron 11.407 y 12.480, respectivamente. SW1 superó al comparador en 13 de 25, cerró bajo 10.000 en 5 y alcanzó 23.000 en 2. Son simulaciones de investigación, no resultados oficiales observados en la competencia. La media puede verse afectada por valores extremos y se debe analizar junto con las rondas individuales. [Rondas](../evidence/competition/escalera/oficial_rondas.csv) · [Protocolo](../experiments/escalera/protocolo.md).
 
-## Cómo defender las mediciones
+## Co-diseño: explicar el alcance
 
-| Evidencia | Qué demuestra | Qué no demuestra |
-|---|---|---|
-| Referencia Python | Reglas de estrategia y contabilidad causal | Ejecución de instrucciones ni temporización del SoC |
-| Modelo ISA | Resultado del programa ensamblado, instrucciones y estados | Ciclos exactos, sincronizadores o funcionamiento eléctrico |
-| Simulación RTL | Comportamiento del circuito simulado y ciclos a 25 MHz | Funcionamiento de los cables, USB y placa real |
-| Síntesis y place-and-route | Recursos y temporización estimada para el dispositivo | Resultado físico medido ni comunicación con la maestra |
-| Prueba física | Funcionamiento del montaje concreto documentado | Rendimiento en todas las series futuras |
+Las variantes `baseline`, `shift` y `window` aplican a la reversión 64/8/16 de una etapa anterior. `shift` habilita SLLI y `window` calcula una diferencia con una ventana mediante MMIO; Espino sigue tomando la decisión. Es válido describirlas como trabajo y evidencia de esa etapa. **No se ha demostrado con esos resultados cuánto aceleran Ancla**, cuya fuente de SW1 no usa el cálculo de ventana de 64 precios.
 
-**¿Qué se cuenta como instrucción?** Una instrucción retirada por el núcleo, no cada ciclo de espera ni cada palabra especulativa descartada por un salto. El intervalo activo del testbench incluye la ejecución completa de la carga de PRICE y termina al retirar la escritura de DECISION. El sondeo ocioso anterior se excluye.
+El enunciado pide alternativas de hardware medidas y justificadas respecto del algoritmo y la variante final. Relacionar esas comparaciones históricas con Ancla requiere trabajo o una explicación explícita del alcance; no se debe presentar como una comparación ya medida para SW1. La decisión de evaluación corresponde al docente.
 
-**¿Latencia y CPI son lo mismo?** No. La latencia precio→decisión parte de la recepción del byte y puede incluir esperar al siguiente sondeo de STATUS. El CPI activo es ciclos activos divididos por instrucciones retiradas dentro del mismo intervalo. Se deben presentar media y peor caso y explicar las fronteras de medición.
+## Preguntas para ensayar
 
-**¿Por qué una mejora local de 6 veces no acelera todo 6 veces?** Solo se reemplazan seis ADD por un desplazamiento. La contabilidad, los saltos, las cargas, la actualización de estado y la publicación continúan. Amdahl pondera la fracción del tiempo original que pertenece al kernel. La predicción debe calcularse desde el programa base y el coste esperado del reemplazo, no reconstruirse usando el speedup final medido.
-
-**¿Qué es una operación útil?** Un precio procesado hasta publicar su decisión. La capacidad de cómputo calculada sin espera no es el ritmo real de la competencia. Las rondas entregan precios cada 10 ms, 1 ms o 0,1 ms: como máximo 100, 1000 o 10.000 operaciones útiles por segundo. Al explicar roofline se debe declarar si el ancho de banda corresponde a SPI o a RAM y mantener consistentes las unidades.
-
-**¿Cuál es la respuesta correcta si una variante no cabe o no cumple tiempo?** Presentar su resultado y limitación reales. Una alternativa descartada puede demostrar el intercambio entre coste y velocidad; no debe describirse como una solución programable validada.
-
-## Ensayo de todo el equipo
-
-Cada integrante debe poder, sin depender de otra persona:
-
-- Recorrer a mano una compra, su ejecución un tick después, la comisión y una venta.
-- Explicar el calentamiento y un caso exactamente en los umbrales de compra y venta.
-- Seguir los registros del assembly y distinguir código, ventana y MMIO.
-- Dibujar el recorrido PRICE → Espino → kernel opcional → Espino → DECISION.
-- Reproducir una prueba, encontrar su log y distinguir datos medidos de estimados.
-- Explicar una pérdida de la estrategia y una limitación de la evaluación.
-- Identificar el bitstream usado en la prueba física por variante, commit y SHA-256.
-
-Las respuestas que dependan de cifras finales deben actualizarse desde la evidencia, sin sustituir mediciones pendientes por valores de otra variante o del antiguo firmware mantener.
-
-**¿Por qué sube el CPI y aun así baja el tiempo?** Window reduce el IC medio de 27,16 a 18,18. Los accesos a memoria tienen mayor peso relativo, por eso el CPI agregado sube de 2,257 a 2,386, pero IC×CPI baja de 61,32 a 43,36 ciclos por tick. La rapidez depende de ciclos y frecuencia, no del CPI aislado.
+- ¿Por qué la ejecución ocurre un tick después y qué pasa si el precio salta?
+- ¿Cómo se calcula exactamente `d` y por qué -4 no son cuatro puntos bajo el ancla?
+- ¿Cuándo se usa la reserva de 3.000 y cuándo no?
+- ¿Por qué una venta puede necesitar varias órdenes de 63 acciones?
+- ¿Qué identifica el SHA del bitstream y qué comprobación física hizo falta?
+- ¿Qué prueban la referencia Python, el RTL y la lectura de flash por separado?
+- ¿Qué diferencia hay entre las alternativas de co-diseño 64/8/16 y la estrategia Ancla de SW1?
+- ¿Qué se sabe del bloqueo al alternar pulsadores y qué sigue sin conocerse?

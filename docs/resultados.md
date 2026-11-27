@@ -1,3 +1,5 @@
+> **Contexto histórico:** las comparaciones de esta página corresponden al kernel de reversión 64/8/16. No atribuir estos resultados como aceleración medida de Ancla en SW1; ver [defensa.md](defensa.md).
+
 # Resultados previos a FPGA
 
 Generado por `python3 tools/analyze.py` a partir de evidencia RTL completa y síntesis. Hardware físico y Windows pendientes.

@@ -1,3 +1,5 @@
+> **Contexto histórico:** las alternativas de ventana y desplazamiento descritas aquí se midieron con la reversión 64/8/16. No son una medición de aceleración para Ancla en SW1; ver [defensa.md](defensa.md).
+
 # Dos alternativas para acelerar el kernel numérico
 
 Las variantes se seleccionan al compilar y no se activan simultáneamente en la comparación. El procesador sigue leyendo PRICE, llevando la cartera, evaluando el umbral y escribiendo DECISION. Ninguna variante decide comprar o vender por hardware.

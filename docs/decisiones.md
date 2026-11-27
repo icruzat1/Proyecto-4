@@ -1,3 +1,5 @@
+> **Contexto histórico:** las decisiones siguientes registran etapas anteriores y se leen cronológicamente. Para el selector documentado más reciente y Ancla en SW1, ver [README principal](../README.md) y [defensa.md](defensa.md).
+
 # Decisiones de preparación
 
 ## 16 de noviembre de 2026
