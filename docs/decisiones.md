@@ -1,4 +1,4 @@
-> **Contexto histórico:** las decisiones siguientes registran etapas anteriores y se leen cronológicamente. Para el selector documentado más reciente y Ancla en SW1, ver [README principal](../README.md) y [defensa.md](defensa.md).
+> **Contexto histórico:** las decisiones siguientes registran etapas anteriores y se leen cronológicamente. Para el selector documentado más reciente y Ancla en SW1, ver [README principal](../README.md) y [informe del proyecto](../Proyecto_4_ARQ.pdf).
 
 # Decisiones de preparación
 

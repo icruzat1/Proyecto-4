@@ -1,4 +1,4 @@
-> **Contexto histórico:** este documento describe la reversión 64/8/16 de la etapa inicial, no Ancla en SW1. La estrategia de referencia del selector está explicada en [defensa.md](defensa.md).
+> **Contexto histórico:** este documento describe la reversión 64/8/16 de la etapa inicial, no Ancla en SW1. La estrategia de referencia del selector está explicada en [informe del proyecto](../Proyecto_4_ARQ.pdf).
 
 # Evaluación inicial de estrategia
 

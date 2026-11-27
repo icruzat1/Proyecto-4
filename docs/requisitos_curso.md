@@ -13,7 +13,7 @@ Resumen elaborado a partir del enunciado facilitado por el usuario. El PDF origi
 
 ## Alcance de lo archivado
 
-- El selector de cuatro modos incluye Ancla en SW1 y cuenta con simulación RTL, por tick y evidencia de la última grabación física conocida. La [guía de defensa](defensa.md) identifica sus archivos y métricas.
+- El selector de cuatro modos incluye Ancla en SW1 y cuenta con simulación RTL, por tick y evidencia de la última grabación física conocida. El [informe del proyecto](../Proyecto_4_ARQ.pdf) identifica sus archivos y métricas.
 - Las comparaciones `baseline`, `shift` y `window` corresponden a la estrategia anterior de reversión 64/8/16. Esas cifras no son una comparación de aceleración medida para Ancla. La relación con la variante final debe explicarse y, si se necesita demostrar para SW1, medirse.
 - La prueba física de Apple tuvo un resultado comunicado, pero no se guardaron todas las respuestas SPI de esa ronda. El bloqueo intermitente al cambiar pulsadores no se ha diagnosticado.
 - Los datos históricos son simulaciones con escalas supuestas; la escala real de la maestra es desconocida. La ejecución en Windows sigue pendiente de validación.

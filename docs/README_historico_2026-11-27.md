@@ -14,7 +14,7 @@ Entrega: **27 de noviembre de 2026, 10:00**. Competencia y defensa: **10:30**, S
 | `strategy/` y `tools/` | Modelos de referencia, ensamblador, simulación y herramientas de validación. |
 | `experiments/` y `evidence/` | Ensayos, resultados y registros de las distintas etapas, incluidas variantes anteriores. |
 | `docs/` | Protocolo, hardware, defensa, procedimiento y presentación de la prueba maestra. |
-| `output/` | Paquetes y PDF; la [comparación actualizada de Ancla y Swing](../output/pdf/Comparacion_Ancla_Swing_Practicas.pdf) conserva los resultados históricos. |
+| `output/` | Paquetes y material de consulta de etapas anteriores. |
 | `build/` | Archivos locales de trabajo y compilación; Git los ignora. |
 
 El [video de la competencia](../evidence/competition/Competencia.mp4), la [presentación para la maestra](../docs/Presentacion_Prueba_Maestra.pdf) y el [respaldo de las lecturas de flash](../evidence/physical/respaldo_flash_mac.zip) se conservan con el proyecto. La [guía de estructura y respaldo](../docs/estructura_y_respaldo.md) explica qué se limpió y cómo recuperar los archivos de trabajo anteriores.
@@ -177,7 +177,7 @@ Se desactiva por defecto el contador de ciclos de 32 bits heredado del Proyecto 
 | `docs/hardware.md` | Contratos del shifter y MMIO, FSM y pruebas |
 | `docs/procedimiento.md` | Alcance exacto de las mediciones y reproducción |
 | `docs/resultados.md` | Comparación generada, Amdahl y roofline |
-| `docs/defensa.md` | Preguntas para todos los integrantes |
+| `Proyecto_4_ARQ.pdf` | Informe del proyecto |
 | `docs/validacion_fisica.md` | Prueba en placa y registro pendiente |
 | `evidence/strategy/` | Selección de 32 configuraciones, trazas y estrés |
 | `evidence/isa/` | Tres firmwares contra referencia, 20.000 ticks y 14 series sintéticas |

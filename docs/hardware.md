@@ -1,4 +1,4 @@
-> **Contexto histórico:** las alternativas de ventana y desplazamiento descritas aquí se midieron con la reversión 64/8/16. No son una medición de aceleración para Ancla en SW1; ver [defensa.md](defensa.md).
+> **Contexto histórico:** las alternativas de ventana y desplazamiento descritas aquí se midieron con la reversión 64/8/16. No son una medición de aceleración para Ancla en SW1; ver [informe del proyecto](../Proyecto_4_ARQ.pdf).
 
 # Dos alternativas para acelerar el kernel numérico
 

@@ -14,3 +14,7 @@ sw/trade.hex
 .env
 .env.*
 !.env.example
+
+# Material de defensa, incluidas sus carpetas y archivos auxiliares.
+**/*[Dd]efensa*/
+**/*[Dd]efensa*

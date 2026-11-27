@@ -1,4 +1,4 @@
-> **Contexto histórico:** las comparaciones de esta página corresponden al kernel de reversión 64/8/16. No atribuir estos resultados como aceleración medida de Ancla en SW1; ver [defensa.md](defensa.md).
+> **Contexto histórico:** las comparaciones de esta página corresponden al kernel de reversión 64/8/16. No atribuir estos resultados como aceleración medida de Ancla en SW1; ver [informe del proyecto](../Proyecto_4_ARQ.pdf).
 
 # Resultados previos a FPGA
 

@@ -17,7 +17,7 @@ from matplotlib.font_manager import FontProperties
 from matplotlib.patches import Rectangle
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'Informe_Proyecto_4_Ancla.pdf'
+OUT = ROOT / 'build' / 'informes_anteriores' / 'Informe_Proyecto_4_Ancla_historico.pdf'
 W, H, M = 595, 842, 52
 NAVY, TEAL, INK = '#183248', '#126E67', '#233847'
 MUTED, LINE, PALE = '#526775', '#CAD8DA', '#EFF5F4'
@@ -133,6 +133,7 @@ def main():
     metadata={'Title':'Proyecto 4: Pochoco Trader - Ancla','Author':'Grupo 10 - Arquitectura de Computadores',
               'Subject':'Informe de arquitectura, estrategia y evidencia',
               'CreationDate':datetime(2026,11,27,12,0,tzinfo=timezone.utc)}
+    OUT.parent.mkdir(parents=True, exist_ok=True)
     with PdfPages(OUT,metadata=metadata) as pdf:
         # 1. Portada basada en la estructura académica del Proyecto 3.
         f,a=pagina(1)
