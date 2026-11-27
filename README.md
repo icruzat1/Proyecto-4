@@ -2,6 +2,8 @@
 
 Arquitectura de Computadores, Universidad de los Andes, semestre 2026-2. La entrega consiste en un agente que procesa precios por SPI mediante Espino en una Go Board. La fecha informada por el equipo para entrega y competencia fue el 27 de noviembre de 2026.
 
+**Informe principal:** [Proyecto 4 · Ancla](Informe_Proyecto_4_Ancla.pdf). Reúne la arquitectura, el algoritmo, las pruebas y la evidencia en un solo documento. Para regenerarlo se usa `python3 tools/informe_proyecto4_ancla.py` con matplotlib instalado.
+
 ## Imagen de referencia para la placa
 
 La última imagen cuya grabación quedó documentada es el **selector de cuatro modos**. La lectura de la flash del 25 de noviembre coincidió con el bitstream archivado y el registro informó `VERIFY OK` y CDONE alto. Eso demuestra lo observado entonces, no el contenido actual de una placa que después pudiera haberse reprogramado.
