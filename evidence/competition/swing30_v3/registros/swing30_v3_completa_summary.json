@@ -1,0 +1,81 @@
+{
+  "variant": "swing30_v3",
+  "ticks": 20000,
+  "period_ns": 100000,
+  "clock_hz": 25000000,
+  "engine": "verilator",
+  "reference_equality": "ALL executed and calculated decisions + ledgers",
+  "financial": {
+    "equity": 36339,
+    "orders": 112,
+    "commissions": 560,
+    "max_drawdown": 9605
+  },
+  "timing": {
+    "latency_cycles": {
+      "total": 2838660,
+      "mean": 141.933,
+      "minimum": 91,
+      "maximum": 426
+    },
+    "active_cycles": {
+      "total": 2649540,
+      "mean": 132.477,
+      "minimum": 85,
+      "maximum": 414
+    },
+    "instructions": {
+      "total": 1079812,
+      "mean": 53.9906,
+      "minimum": 35,
+      "maximum": 182
+    },
+    "scale_cycles": {
+      "total": 0,
+      "mean": 0,
+      "minimum": 0,
+      "maximum": 0
+    },
+    "window_cycles": {
+      "total": 240000,
+      "mean": 12,
+      "minimum": 12,
+      "maximum": 12
+    }
+  },
+  "active_cpi": 2.4537049041870254,
+  "active_cpi_max": 2.49206349,
+  "active_us_mean": 5.29908,
+  "active_us_max": 16.56,
+  "useful_ops_per_second": 188712.0028382285,
+  "useful_operation": "one price processed into a published decision; capacity excludes idle polling",
+  "sha256": {
+    "sw/trade_swing30_v3.s": "3a6e2ec4dd6d784c2414700996f2b8a0753a7babc58deb562c6dc04a6ba90a06",
+    "tb/tb_proyecto_4.sv": "4f1c397359f4f9de94dfdb0c18e34e91ac6362da80f65bd2136564d076dd598a",
+    "tools/project.py": "c8f2ab890606249131d3271358c77c92d0854912248802b4821aa1640196d41e",
+    "tools/assemble.py": "281272fb0f2251e34e3bdabf6345dba7044d459ab3cca2cbe47ae7bd62c8b8eb",
+    "strategy/reference.py": "faf5b4a3be3f954e93a807fd0b05d20e8a3964d08ba57741bc30d72e994d64ba",
+    "strategy/variantes.py": "03973afd10028c7af5fcc3ef18fec19bb292dcb6c84d1dd946c6050560394799",
+    "goboard.pcf": "3a05f16c2a9b6b09e92546113f61ac7a8d0e322310ce949ffaf60c9a4672b75f",
+    "strategy/swing30_v3.py": "81d89c1a7862e86586bb58cb079dab8990e59e7baa213ec4bb7f3bbbfcb8053e",
+    "strategy/filtered.py": "12fbef2120437129e1a3e547e24aaef31ad2f27c48639cfc5f7ec592e8249193",
+    "strategy/swing.py": "75ced0f4bf1a79c663374cf3485950e435146bb04fdfec0daf033e737792fb6e",
+    "strategy/swing30.py": "181233a1a7d36cf6293852554a2f25045fcdbbbc10c27e41bee6c74b39b8bfe9",
+    "strategy/swing30_v2.py": "78af160dcd15cd806b0f7608d95cab5aabde470175b9e3a278f64bf428fbf49d",
+    "rtl/espino_core/espino_alu.v": "b2c9d809834d54f798230cbf43b1451d625851db7ed97eeade2c9a81d0aa4503",
+    "rtl/espino_core/espino_controller.v": "bd82d8404d8f09de2a6968da87e6a7e9c750af9138a4b74c43b3ec89a742c215",
+    "rtl/espino_core/espino_core.v": "9e3e3cae616a4ff057ddcb01728bf8f912eab721d26e3a5fe68daf1c68e9905c",
+    "rtl/espino_core/espino_decoder.v": "33e913fec63d9fc899e27a10a31493b3bcb634a86cc0fc10d70ed391febf7ad3",
+    "rtl/espino_core/espino_id_stage.v": "740698037d1e4372e3e26c3a828143debb71b62992d7a69e21ed3b6fc128c704",
+    "rtl/espino_core/espino_if_stage.v": "4734ae2fb9cd60c8f5019be50303504e50e6d25bc09d09a3f06d396d1c5902f4",
+    "rtl/espino_core/espino_load_store_unit.v": "76051d9aba219452dc4e80fd47f306d024c40aea47050dd59fc3c821ea7f5954",
+    "rtl/espino_core/espino_register_file.v": "a19d94587e54d05373a257c95e515979d2f7910328ec8920f649d280bc07b212",
+    "rtl/pochoco_periph.v": "2f566d4f0a8ae713c35e453cec30c334d9f821f68e04b63bfd574a989b813193",
+    "rtl/pochoco_ram.v": "0eda65a86c53f468ec10342706a9be87c3cfdf1b64f4b7c6ec64c57db0ba1fd8",
+    "rtl/pochoco_soc.v": "456efb16b313d6149f44e9d3cd879538747bfadd05c0c5fc6bcac7680b207810",
+    "rtl/pochoco_spi_slave.v": "b5a99ef1870b1c38945d35b8352c12d6c5b8384e4fb3dfb83c1586bd8732b047",
+    "rtl/pochoco_window.v": "1722c6ee501821f84d27590abb3f21c7428a40dfaaca3b9bbfbc943a19954396",
+    "rtl/trade_top.v": "93dd466aa955da5489fc0d9a312a945f6f32fa3f714844fdea790e27e2b9766d",
+    "tb/practica.csv": "9db90594ce790c7d046f4045a0affcefdb04012a7f2e2ab989ba45d15794ec7f"
+  }
+}

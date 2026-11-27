@@ -1,0 +1,41 @@
+{
+  "solo_si_20000": true,
+  "programacion_fisica": false,
+  "verificado": "ISA, RTL, 60000 ticks continuos a 100 us, tres cuentas externas reiniciadas",
+  "instrucciones": 130,
+  "celdas": 1060,
+  "fmax_mhz": 47.21,
+  "plazo_ciclos": 2262,
+  "sha_bin": "856b3d59dab29cd6f97b770b1e3b8a2a7b01ca6a9a336bcb02d6c29b37a91331",
+  "sha_asm": "8d11994a96bfcd35311606d14b82614119c8e294af631a7f45af789486298f77",
+  "sha_banco_original": "8ee9298b18126b51a7c53ed02cd181d4c74e98f61211a21c685640c3ada59142",
+  "series": [
+    {
+      "serie": "practica",
+      "ticks": 20000,
+      "patrimonio": 11917,
+      "ordenes": 25,
+      "ciclos_max": 417,
+      "sha_precios": "1f0e504e7e88e77180a625146a14e5e15f114193eb63840219ecca6226573113",
+      "sha_respuestas": "ef255c67c2ae7699c6cbb13fe4377ab638e5d57a37082467635740e016115368"
+    },
+    {
+      "serie": "TSLA_20230119_1406",
+      "ticks": 20000,
+      "patrimonio": 10605,
+      "ordenes": 2,
+      "ciclos_max": 234,
+      "sha_precios": "2a859c3dbdd3e722903865d40fccfd488bd0f3567cf8d61f343bbf46fe8b176f",
+      "sha_respuestas": "fad82da9dee22a0d5cc66ebfbd23b1af4ff80f672ad0104796c4ffb505be4579"
+    },
+    {
+      "serie": "META_20240315_1126",
+      "ticks": 20000,
+      "patrimonio": 14141,
+      "ordenes": 16,
+      "ciclos_max": 445,
+      "sha_precios": "90ef30dcfd3ea883482036a7b327a97c4512d8943ea14d489d46b86aa76530e0",
+      "sha_respuestas": "6d79ae88fbb8a91b3b4aaf0c5671a99fb6d0ccd07bdffd2f84f7b06678e33018"
+    }
+  ]
+}

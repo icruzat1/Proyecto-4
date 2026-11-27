@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-11-24",
+  "origen": "Comando ejecutado por el usuario en terminal de VS Code",
+  "imagen_sha256": "5205cbf0dcff998d01bcfa2d8813ff0f59d6a8d3a0c36a26a6f9cfc79ec35ac7",
+  "imagen_previa": "evidence/synthesis/ancla/candidata/trade.bin",
+  "flash_previa_sha256": "7d70348ac3bb23b17f42d3af9cafd5a39b3a197e58833aa0406f71998d44a6e5",
+  "dos_lecturas_previas_identicas": true,
+  "grabacion_verify_ok": true,
+  "flash_final_igual_a_la_imagen": true,
+  "cdone_alto": true,
+  "pantallas_confirmadas_por_usuario": {
+    "SW1": "A",
+    "SW2": "S2",
+    "SW3": "S3"
+  },
+  "comunicacion_maestra_verificada": false,
+  "directorio_respaldo": "build/flash_mac/p4_flash_0z5_gi48"
+}

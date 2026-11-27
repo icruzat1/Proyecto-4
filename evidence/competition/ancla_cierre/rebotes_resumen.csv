@@ -1,0 +1,13 @@
+grupo,estrategia,rondas,meta,perdidas,mediana,minimo,caida_mediana,caida_max,ordenes_mediana
+principal,confirmada,67,8,19,11514,2389,39.2667,96.8013,12
+principal,rebote,67,7,17,11176,2389,31.5706,96.8013,23
+poco_borde,confirmada,41,0,16,10672,2389,40.9186,96.8013,7
+poco_borde,rebote,41,0,14,10634,2389,36.1676,96.8013,24
+cinco_reservadas,confirmada,5,2,0,17585,10672,45.2207,95.6102,29
+cinco_reservadas,rebote,5,2,0,14353,12769,19.2164,95.5981,38
+banda50,confirmada,67,0,27,10466,3694,19.7325,95.9046,2
+banda50,rebote,67,0,22,10410,4486,17.2922,95.4197,6
+extremos100,confirmada,67,0,26,10797,5963,35.9397,46.1087,8
+extremos100,rebote,67,0,28,10558,6037,28.7204,45.2682,20
+otros_mercados,confirmada,7,0,4,9048,4605,39.1444,61.4406,3
+otros_mercados,rebote,7,0,4,9608,4749,31.9303,61.4959,15

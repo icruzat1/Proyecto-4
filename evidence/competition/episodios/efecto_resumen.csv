@@ -1,0 +1,5 @@
+tanda,escala,media_mitad,media_pasiva,mediana_dif_rebalanceo_ronda,mediana_dif_rebalanceo_terna,victorias_frente_pasiva,w_pasiva_SW1,max_delta_implementacion,mismos_bytes
+N,banda25,13046.68,12310.04,0.0,1555.0,1646,2755.0,587,11
+N,banda50,11492.08,11515.6,0.0,-74.0,914,1656.0,215,15
+O,banda25,18557.76,11051.32,109.0,1435.0,1874,-2808.5,4025,9
+O,banda50,10707.64,10679.08,0.0,34.0,1238,-884.0,337,13

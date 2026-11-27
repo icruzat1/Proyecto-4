@@ -1,0 +1,31 @@
+{
+  "archivos": {
+    "hf_AMD.parquet": "3b0ffd18282dc4d6b69ff4f0195408d008ea89753570a7c8987a00dc310ebc60",
+    "hf_META.parquet": "52906b63cf817d7565cd7df9887abd7608acd2d7da2d931d28d38684a9fed4c0",
+    "nasdaq100.zip": "e8e0b6d83dbc6fb345ddc6b2d4a2b3e9fe05a5117e4f6809f5245aad2155ebe0",
+    "ucsd_AAPL.csv.gz": "748d500e54e214e706bdc65ea758296c6df3475f75a2fbfca6a7d7071449e5ec",
+    "ucsd_NFLX.csv.gz": "0e3dbb5528b8c60801d571df1329ff52e0064f4c9d8b9a53c6c1cd9bf9363c92"
+  },
+  "fuente": "syncster-data/historical-market-data",
+  "fuente_UCSD": "NASDAQ100, stock_data_GOOGLE, AAPL, NFLX y TSLA, minutos 1–390",
+  "omitidos": [
+    {
+      "fin": "2016-12-21",
+      "inicio": "2016-10-10",
+      "mercado": "AAPL"
+    },
+    {
+      "fin": "2016-12-21",
+      "inicio": "2016-10-10",
+      "mercado": "NFLX"
+    },
+    {
+      "fin": "2016-12-21",
+      "inicio": "2016-10-10",
+      "mercado": "TSLA"
+    }
+  ],
+  "revision": "eff0dac55d843b3b83caec819efa213021a3e3e5",
+  "semilla": 20261125,
+  "zona": "America/New_York"
+}

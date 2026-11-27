@@ -1,0 +1,182 @@
+{
+  "serie": "tb/practica.csv",
+  "advertencia": "Tercera exploración adaptada; práctica y segunda mitad ya conocidas.",
+  "criterios": "Mismas puertas fijadas en tools/optimizar_tres_practica.py",
+  "resultados": {
+    "ancla": {
+      "candidata": "base",
+      "parametros": {},
+      "aceptada": false,
+      "puertas": {
+        "cambio_propuesto": false,
+        "mitad_final_no_baja": true,
+        "tramos_sin_perdida_mayor_500": true,
+        "caida_mitad_final_no_sube_mas_2pp": true,
+        "completa_no_baja": true,
+        "caida_completa_no_sube_mas_2pp": true
+      },
+      "completa_base": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 11917,
+        "cambio": 1917,
+        "caja": 2999,
+        "acciones": 91,
+        "ordenes": 25,
+        "comisiones": 125,
+        "caida_max_unidades": 8653,
+        "caida_max_pct": 47.5335
+      },
+      "completa_candidata": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 11917,
+        "cambio": 1917,
+        "caja": 2999,
+        "acciones": 91,
+        "ordenes": 25,
+        "comisiones": 125,
+        "caida_max_unidades": 8653,
+        "caida_max_pct": 47.5335
+      },
+      "mitad_final_base": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 8101,
+        "cambio": -1899,
+        "caja": 3005,
+        "acciones": 52,
+        "ordenes": 5,
+        "comisiones": 25,
+        "caida_max_unidades": 5304,
+        "caida_max_pct": 44.0056
+      },
+      "mitad_final_candidata": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 8101,
+        "cambio": -1899,
+        "caja": 3005,
+        "acciones": 52,
+        "ordenes": 5,
+        "comisiones": 25,
+        "caida_max_unidades": 5304,
+        "caida_max_pct": 44.0056
+      }
+    },
+    "swing_v2_1": {
+      "candidata": "espera_384",
+      "parametros": {
+        "duration": 384
+      },
+      "aceptada": false,
+      "puertas": {
+        "cambio_propuesto": true,
+        "mitad_final_no_baja": true,
+        "tramos_sin_perdida_mayor_500": false,
+        "caida_mitad_final_no_sube_mas_2pp": false,
+        "completa_no_baja": true,
+        "caida_completa_no_sube_mas_2pp": true
+      },
+      "completa_base": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 34690,
+        "cambio": 24690,
+        "caja": 9994,
+        "acciones": 252,
+        "ordenes": 100,
+        "comisiones": 500,
+        "caida_max_unidades": 11735,
+        "caida_max_pct": 29.5324
+      },
+      "completa_candidata": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 39497,
+        "cambio": 29497,
+        "caja": 14801,
+        "acciones": 252,
+        "ordenes": 100,
+        "comisiones": 500,
+        "caida_max_unidades": 11964,
+        "caida_max_pct": 26.6405
+      },
+      "mitad_final_base": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 11476,
+        "cambio": 1476,
+        "caja": 10,
+        "acciones": 117,
+        "ordenes": 12,
+        "comisiones": 60,
+        "caida_max_unidades": 2496,
+        "caida_max_pct": 22.8362
+      },
+      "mitad_final_candidata": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 11968,
+        "cambio": 1968,
+        "caja": 12,
+        "acciones": 122,
+        "ordenes": 12,
+        "comisiones": 60,
+        "caida_max_unidades": 3043,
+        "caida_max_pct": 25.7032
+      }
+    },
+    "swing_v3_1": {
+      "candidata": "espera_384",
+      "parametros": {
+        "duration": 384
+      },
+      "aceptada": false,
+      "puertas": {
+        "cambio_propuesto": true,
+        "mitad_final_no_baja": true,
+        "tramos_sin_perdida_mayor_500": false,
+        "caida_mitad_final_no_sube_mas_2pp": false,
+        "completa_no_baja": true,
+        "caida_completa_no_sube_mas_2pp": true
+      },
+      "completa_base": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 37899,
+        "cambio": 27899,
+        "caja": 13203,
+        "acciones": 252,
+        "ordenes": 102,
+        "comisiones": 510,
+        "caida_max_unidades": 9943,
+        "caida_max_pct": 24.2052
+      },
+      "completa_candidata": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 43743,
+        "cambio": 33743,
+        "caja": 19047,
+        "acciones": 252,
+        "ordenes": 100,
+        "comisiones": 500,
+        "caida_max_unidades": 11964,
+        "caida_max_pct": 24.3393
+      },
+      "mitad_final_base": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 11476,
+        "cambio": 1476,
+        "caja": 10,
+        "acciones": 117,
+        "ordenes": 12,
+        "comisiones": 60,
+        "caida_max_unidades": 2496,
+        "caida_max_pct": 22.8362
+      },
+      "mitad_final_candidata": {
+        "patrimonio_inicial": 10000,
+        "patrimonio": 11968,
+        "cambio": 1968,
+        "caja": 12,
+        "acciones": 122,
+        "ordenes": 12,
+        "comisiones": 60,
+        "caida_max_unidades": 3043,
+        "caida_max_pct": 25.7032
+      }
+    }
+  }
+}

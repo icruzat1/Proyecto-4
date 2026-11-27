@@ -1,0 +1,13 @@
+{
+  "campo": "adj_close",
+  "csv": "minute_by_symbol/TSLA_minute.csv",
+  "csv_sha256": "c837a8de97af8179e19b4ad31780a4c20691b390fc91bcd90c38137b8e3ce534",
+  "fecha_sorteo": "2026-11-24 America/Santiago",
+  "fechas_sha256": "87e499c09c16e424a57a56a956dd7149ba379c72ed74d163c4a8bb3960789850",
+  "fuente": "https://historicaldata.net/stocks.html?direct=1",
+  "seleccion_sha256": "c70398a8f0953c80ae149024e2548b038bf98c064249f3c3de5aec4905ae8b76",
+  "semilla": 2026112424,
+  "sesion": "reg",
+  "zip_sha256": "3640e34b8de32d86a3e1fd83e68e99013e5c130f72ed3a93287a2b651b24f843",
+  "zona": "America/New_York"
+}

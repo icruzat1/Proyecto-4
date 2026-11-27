@@ -1,0 +1,87 @@
+{
+  "practica_sha256": "9db90594ce790c7d046f4045a0affcefdb04012a7f2e2ab989ba45d15794ec7f",
+  "firmware_sha256": "90b6610e44d5824d2f7224cabad212ec232b275e03805ceb6f0dc50644142c25",
+  "bitstream_sha256": "97fe3a3961ad4006ad6dfabd99d5589c392ba73680acd9cc66335a9d26747d5c",
+  "logicas": 1245,
+  "bram": 13,
+  "fmax_mhz": 46.04,
+  "pruebas": [
+    {
+      "boton": "sw1",
+      "modo": 1,
+      "estrategia": "ancla",
+      "decisiones_sha256": "86fd3dfd90394c2c27386eb602d735748c2376cafa8213b83b166db402682416",
+      "latencia_max_ciclos": 417
+    },
+    {
+      "boton": "sw2",
+      "modo": 2,
+      "estrategia": "swing30_v2",
+      "decisiones_sha256": "fa8fc693e3585aa5cdf48ad1b5e035695a3ac5bcc5aaa0344d7569a87dd40334",
+      "latencia_max_ciclos": 430
+    },
+    {
+      "boton": "sw3",
+      "modo": 4,
+      "estrategia": "swing30_v3",
+      "decisiones_sha256": "a7789bf511ba89bc2432d101dac8506be95db49810b9e0ee7a1ce1ddce83b262",
+      "latencia_max_ciclos": 434
+    }
+  ],
+  "pines": [
+    {
+      "prueba": "sw1_ancla",
+      "ticks": 288,
+      "patrimonio": 12872,
+      "inicial": 1,
+      "cambio_en_tick": 100,
+      "posterior": 2,
+      "sha256_vector": "712e61b6562553e766963b836d71c015deaa2cdff0c865829b4cbd6ee9e3e2a1"
+    },
+    {
+      "prueba": "sw2_swing_v2",
+      "ticks": 288,
+      "patrimonio": 12699,
+      "inicial": 2,
+      "cambio_en_tick": 100,
+      "posterior": 4,
+      "sha256_vector": "ce26a49a055f8b0ea255df1e0e89c896a0511e0a776a7f1f991ae67cc2f2ea56"
+    },
+    {
+      "prueba": "sw3_swing_v3",
+      "ticks": 288,
+      "patrimonio": 12699,
+      "inicial": 4,
+      "cambio_en_tick": 100,
+      "posterior": 2,
+      "sha256_vector": "ce26a49a055f8b0ea255df1e0e89c896a0511e0a776a7f1f991ae67cc2f2ea56"
+    }
+  ],
+  "pines_diferencias": [
+    {
+      "prueba": "sw2_diferencia_v2",
+      "ticks": 400,
+      "primer_tick_archivo": 9056,
+      "patrimonio": 11066,
+      "inicial": 2,
+      "cambio_en_tick": 100,
+      "posterior": 4,
+      "sha256_vector": "e5b75982a8a2ef99734d566699e149c8ad093479ddecce777fada3f405199ef1",
+      "primer_tick_decision_distinta": 301,
+      "cantidad_decisiones_distintas": 1
+    },
+    {
+      "prueba": "sw3_diferencia_v3",
+      "ticks": 400,
+      "primer_tick_archivo": 9056,
+      "patrimonio": 10620,
+      "inicial": 4,
+      "cambio_en_tick": 100,
+      "posterior": 2,
+      "sha256_vector": "694a4a3ff7499244134b7aa117d1ec00b6d711946aa5e91c39c507c00628202c",
+      "primer_tick_decision_distinta": 301,
+      "cantidad_decisiones_distintas": 1
+    }
+  ],
+  "validacion_fisica": false
+}

@@ -1,0 +1,3 @@
+# La evidencia y sus manifiestos usan SHA-256 de los archivos originales.
+# Conservar los bytes al clonar o guardar en Windows y macOS, sin convertir CRLF/LF.
+* -text

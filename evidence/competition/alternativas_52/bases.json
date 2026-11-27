@@ -1,0 +1,105 @@
+{
+  "banco_original_sha256": "f83486755fe2b3de385a2bdc39c2f275b9dd690342fb4fc0391401706876f8f3",
+  "zip_curso": {
+    "revision": "33e8b5ae78faad7a9a36431d5ee8cf145e8573ec",
+    "sha256": "b56e4e48237727ea688874e2940e50f2be7a388b834b6b818804e734edde6694",
+    "bytes": 28764,
+    "entradas": 28,
+    "origen": "https://github.com/nic0villegasc/pochoco_soc/tree/33e8b5ae78faad7a9a36431d5ee8cf145e8573ec",
+    "nombres_y_crc_validos": true,
+    "solo_doce_hdl_importados": true,
+    "huellas": {
+      ".gitignore": "a7af9681caf80d91c95b40109112acf53fce69c44c3ea1bc48955f3e9538713f",
+      "Makefile": "ae38915b90ee9defe47c8d0d968452ac28a7605c0e5305923d9a896921bd1335",
+      "README.md": "c22bf9830848f4927ad7ae9b69a28b0384615554cfea01358a75de1a7c590890",
+      "goboard.pcf": "ef0230834192f7b55dd0bf289b1040288479cf16a881eecae274e4a184310caf",
+      "pochoco_soc.svg": "58e6ba3bc0eb6fafb99046adbb05ff0b0477c8c2d1e4f3b4a2587751ddd23ae0",
+      "rtl/espino_core/espino_alu.v": "1b958157b3fb1224857e4171d9df8c910523bae6f15d2a84e6ba0dd18b617601",
+      "rtl/espino_core/espino_controller.v": "bd82d8404d8f09de2a6968da87e6a7e9c750af9138a4b74c43b3ec89a742c215",
+      "rtl/espino_core/espino_core.v": "9e3e3cae616a4ff057ddcb01728bf8f912eab721d26e3a5fe68daf1c68e9905c",
+      "rtl/espino_core/espino_decoder.v": "33e913fec63d9fc899e27a10a31493b3bcb634a86cc0fc10d70ed391febf7ad3",
+      "rtl/espino_core/espino_id_stage.v": "740698037d1e4372e3e26c3a828143debb71b62992d7a69e21ed3b6fc128c704",
+      "rtl/espino_core/espino_if_stage.v": "4734ae2fb9cd60c8f5019be50303504e50e6d25bc09d09a3f06d396d1c5902f4",
+      "rtl/espino_core/espino_load_store_unit.v": "76051d9aba219452dc4e80fd47f306d024c40aea47050dd59fc3c821ea7f5954",
+      "rtl/espino_core/espino_register_file.v": "a19d94587e54d05373a257c95e515979d2f7910328ec8920f649d280bc07b212",
+      "rtl/pochoco_periph.v": "795bcc27c1a4a93c7f67086f0634be7cf0f9d104f93869eecc0ae21cc47aec66",
+      "rtl/pochoco_ram.v": "0eda65a86c53f468ec10342706a9be87c3cfdf1b64f4b7c6ec64c57db0ba1fd8",
+      "rtl/pochoco_soc.v": "b28561814003a201d40bb5e41f5969a8fd3c99d187f95b2631dcf4e1b36b99cf",
+      "rtl/pochoco_spi_slave.v": "dab33af8b2cb654590bc708afd3f68f46a6121705cee21f7bc33bb6b61e7e443",
+      "sw/7seg.hex": "8fc3800519fdc39af7b47a5e3e58d58ccb21f85bf0b029114980986a9c490b1d",
+      "sw/7seg.s": "db077c026664cd5e571c0b09e7bfb19bc39463827ae79981b70a88782febf40e",
+      "sw/Makefile": "03730a290d1343fc1ad402f7a2858ee5e4acd07c7ed29c9d86dcbd5e5280c320",
+      "sw/blink.hex": "b03c0945bd11d0815724b80263706bc8119541c8ae5fe11aa1c803a4f55004c9",
+      "sw/blink.s": "0d52bd44f55cfcb3be55eb23a594c0770da1a46ffeb6b7e8c2d851bacc9aab50",
+      "sw/buttons_leds.hex": "daff1ff65f32aaf6426fb00d6d2069a6c498f3a1674ca5d5cd2338f498910686",
+      "sw/buttons_leds.s": "91fa35cbcb06bb04e01278e70d50b7b4d8c7cec859a66f6d5a06a3772d532deb"
+    },
+    "p2_distintos": [
+      "rtl/pochoco_periph.v"
+    ],
+    "actual_distintos": [
+      "rtl/espino_core/espino_alu.v",
+      "rtl/pochoco_periph.v",
+      "rtl/pochoco_soc.v",
+      "rtl/pochoco_spi_slave.v"
+    ]
+  },
+  "simulaciones": [
+    {
+      "base": "curso",
+      "serie": "practica",
+      "modelo": "SW1",
+      "ticks": 20000,
+      "patrimonio": 11917,
+      "ordenes": 25,
+      "ciclos": 413,
+      "plazo": 2262,
+      "sha_precios": "1f0e504e7e88e77180a625146a14e5e15f114193eb63840219ecca6226573113",
+      "sha_traza": "4c0b45dcd9688e1ec8f51388b6a9fdb5323a5e5aaff152b24ac4dd1deebe1ca8",
+      "sha_hex": "52510768d4c36f1e237404e9a53c9360358a2be0537cc39160eef5299da12177",
+      "banco": "4/4"
+    },
+    {
+      "base": "curso",
+      "serie": "AAPL_20220712_1024",
+      "modelo": "SW1",
+      "ticks": 20000,
+      "patrimonio": 11383,
+      "ordenes": 11,
+      "ciclos": 325,
+      "plazo": 2262,
+      "sha_precios": "7e29afd75c16328c7368b24ca93c8947e72cc53dc3222bc8446df5b64caff51a",
+      "sha_traza": "ecc84a26a786ae8ce9613fa89fcd8230652043905a65de12c6a5bf11475c2746",
+      "sha_hex": "52510768d4c36f1e237404e9a53c9360358a2be0537cc39160eef5299da12177",
+      "banco": "4/4"
+    },
+    {
+      "base": "actual",
+      "serie": "practica",
+      "modelo": "SW1",
+      "ticks": 20000,
+      "patrimonio": 11917,
+      "ordenes": 25,
+      "ciclos": 413,
+      "plazo": 2262,
+      "sha_precios": "1f0e504e7e88e77180a625146a14e5e15f114193eb63840219ecca6226573113",
+      "sha_traza": "4c0b45dcd9688e1ec8f51388b6a9fdb5323a5e5aaff152b24ac4dd1deebe1ca8",
+      "sha_hex": "52510768d4c36f1e237404e9a53c9360358a2be0537cc39160eef5299da12177",
+      "banco": "4/4"
+    },
+    {
+      "base": "actual",
+      "serie": "AAPL_20220712_1024",
+      "modelo": "SW1",
+      "ticks": 20000,
+      "patrimonio": 11383,
+      "ordenes": 11,
+      "ciclos": 325,
+      "plazo": 2262,
+      "sha_precios": "7e29afd75c16328c7368b24ca93c8947e72cc53dc3222bc8446df5b64caff51a",
+      "sha_traza": "ecc84a26a786ae8ce9613fa89fcd8230652043905a65de12c6a5bf11475c2746",
+      "sha_hex": "52510768d4c36f1e237404e9a53c9360358a2be0537cc39160eef5299da12177",
+      "banco": "4/4"
+    }
+  ]
+}

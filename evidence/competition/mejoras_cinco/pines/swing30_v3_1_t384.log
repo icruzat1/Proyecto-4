@@ -1,0 +1,2 @@
+PASS 400/400 respuestas SPI del bitstream experimental
+tb/tb_candidata_practica_pines.sv:37: $finish called at 40004000000 (1ps)

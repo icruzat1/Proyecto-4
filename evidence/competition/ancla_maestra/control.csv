@@ -1,0 +1,16 @@
+etapa,clave,mercado,escala,inicio,fin,extremos,regla,patrimonio,parcial,caja,acciones,comprar_mantener,compras,ventas,compras_menores_8,comision_compras,comision_total,ganancia_en_alzas,perdida_en_bajas,ticks_con_acciones,caida_pct
+control,practica,Práctica oficial,price,,,0,SW1,11917,,2999,91,6497,15,10,4,75,125,292605,-290563,16931,47.53
+control,practica,Práctica oficial,price,,,0,lote8,11809,,3087,89,6497,11,9,0,55,100,287645,-285736,16930,47.36
+control,practica,Práctica oficial,price,,,0,rebote,10900,,3060,80,6497,11,7,2,55,90,251888,-250898,16281,42.35
+control,practica,Práctica oficial,price,,,0,salida,11374,,3044,85,6497,25,20,4,125,225,272741,-271142,16636,46.2
+control,practica,Práctica oficial,price,,,0,rebote_salida,9762,,3000,69,6497,16,12,4,80,140,216304,-216402,16031,41.8
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,SW1,13086,,3,1869,557,192,154,6,960,1730,4125492,-4120676,19481,98.55
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,lote8,13217,,1,1888,557,188,155,0,940,1715,4155213,-4150281,19482,98.55
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,rebote,13974,,2,1996,557,204,159,10,1020,1815,4348519,-4342730,19058,98.53
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,salida,11518,,3,1645,557,352,315,9,1760,3335,3666983,-3662130,19465,98.63
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,rebote_salida,13022,,2,1860,557,376,334,10,1880,3550,4150666,-4144094,18612,98.65
+control,practica_meta,Práctica histórica META,price,,,1,SW1,10774,,3094,48,9695,8,6,1,40,70,90195,-89351,8099,36.08
+control,practica_meta,Práctica histórica META,price,,,1,lote8,10779,,3099,48,9695,7,6,0,35,65,90126,-89282,8099,36.07
+control,practica_meta,Práctica histórica META,price,,,1,rebote,11330,,2850,53,9695,8,6,1,40,70,77049,-75649,6691,32.14
+control,practica_meta,Práctica histórica META,price,,,1,salida,8952,,3032,37,9695,7,6,0,35,65,74577,-75560,7653,35.53
+control,practica_meta,Práctica histórica META,price,,,1,rebote_salida,9558,,2998,41,9695,8,6,1,40,70,65062,-65434,6305,31.22

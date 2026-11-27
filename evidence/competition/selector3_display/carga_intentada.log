@@ -1,0 +1,4 @@
+Registros y respaldo de lectura: /Users/ics/Desktop/Universidad/UAndes/Segundo Semestre - 2026/Arquitectura de Computadores/proyecto-4/build/flash_mac/p4_flash_hyjyub9_
+lectura_normal: salida 2. Can't find iCE FTDI USB device (vendor_id 0x0403, device_id 0x6010 or 0x6014). | ABORT.
+lectura_lenta: salida 2. Can't find iCE FTDI USB device (vendor_id 0x0403, device_id 0x6010 or 0x6014). | ABORT.
+Diagnóstico: no se completaron ambas lecturas USB.

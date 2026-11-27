@@ -1,0 +1,29 @@
+[
+  {
+    "prueba": "sw1_ancla",
+    "ticks": 288,
+    "patrimonio": 12872,
+    "inicial": 1,
+    "cambio_en_tick": 100,
+    "posterior": 2,
+    "sha256_vector": "712e61b6562553e766963b836d71c015deaa2cdff0c865829b4cbd6ee9e3e2a1"
+  },
+  {
+    "prueba": "sw2_swing_v2",
+    "ticks": 288,
+    "patrimonio": 12699,
+    "inicial": 2,
+    "cambio_en_tick": 100,
+    "posterior": 4,
+    "sha256_vector": "ce26a49a055f8b0ea255df1e0e89c896a0511e0a776a7f1f991ae67cc2f2ea56"
+  },
+  {
+    "prueba": "sw3_swing_v3",
+    "ticks": 288,
+    "patrimonio": 12699,
+    "inicial": 4,
+    "cambio_en_tick": 100,
+    "posterior": 2,
+    "sha256_vector": "ce26a49a055f8b0ea255df1e0e89c896a0511e0a776a7f1f991ae67cc2f2ea56"
+  }
+]

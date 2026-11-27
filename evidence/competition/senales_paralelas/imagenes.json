@@ -1,0 +1,52 @@
+{
+  "ancla": {
+    "archivo": "ancla_p32_experimental.bin",
+    "bytes": 32220,
+    "sha256": "77687560118e2e272a58fa1162731a408b57fff97dacb1c58d664cd0879e98bd",
+    "sha256_hex": "1ab1becf9abd83f0469258f116184e148af452fe72725a816c8b75495c4d62b9",
+    "ruta_sintesis": "Yosys + nextpnr-ice40, HX1K vq100, 25 MHz, semilla de ruteo 1",
+    "grabado_en_placa": false
+  },
+  "giro_sw": {
+    "archivo": "giro32_experimental.bin",
+    "bytes": 32220,
+    "sha256": "4e3a2819f1e057a8a832671f672065e7f4b75dd0cbb64ccb199e7f3697cc250d",
+    "sha256_hex": "7064a6a302e9e01cb66ec04c700cd5ffae971b335fb4af03640e1085d145b315",
+    "ruta_sintesis": "Yosys + nextpnr-ice40, HX1K vq100, 25 MHz, semilla de ruteo 1",
+    "grabado_en_placa": false
+  },
+  "fuentes": {
+    "experiments/senales/calendario.py": "f0beee832d5248598898ee6fe7751c0ce725cd76c636dbb7b39cbedba38cbafe",
+    "experiments/senales/control_exposicion.py": "83895399dbd4952549fc88195d5a167ad56c416ea571008f83646e115b639c85",
+    "experiments/senales/empaquetar.py": "ed9396cda6d2c1c5896a89d3df265f3681e3904081dba25f968c2bd7e799b990",
+    "experiments/senales/evaluar.py": "9149a90683beb3f0319f03041a3c5a60b319c905156db22d594e02a88463b8ac",
+    "experiments/senales/giro32.s": "dc8d80b6093010863acfdd87a32dff3d54232c62eb8fc1b759c3073d642e38fb",
+    "experiments/senales/hardware.py": "1bea6d97d258c26ec1cde7d3fd3de6fe953236cee983371d77bd40a24e638862",
+    "experiments/senales/observador.py": "e183fd02dcec908a946b74cd1977dbee1acd5da923683bfe372c721b28785aba",
+    "experiments/senales/p32.v": "8f629fd9b0f4c913002ccf741f32c0c4bebcd5db22c543afb1ba5f1282b32c1b",
+    "experiments/senales/reporte.py": "b69c55ac63eb501c4b0adb371b7643584b21852b98cd5696e22e9cf001082919",
+    "experiments/senales/resumir.py": "5fd0515a756f758c67d07568a66837724d63279e016d41b348fbaa4921a865e7",
+    "experiments/senales/sortear.py": "e1a9fef92198669fcfab91b4959dd8557d05a60e4dd94a195c76309a3cba3c90",
+    "experiments/senales/tb_p32.sv": "6912a3dc4511722c3adbecbe74bffea90da39bf89371f464a9ad5ba532fc24b0",
+    "goboard.pcf": "3a05f16c2a9b6b09e92546113f61ac7a8d0e322310ce949ffaf60c9a4672b75f",
+    "rtl/espino_core/espino_alu.v": "b2c9d809834d54f798230cbf43b1451d625851db7ed97eeade2c9a81d0aa4503",
+    "rtl/espino_core/espino_controller.v": "bd82d8404d8f09de2a6968da87e6a7e9c750af9138a4b74c43b3ec89a742c215",
+    "rtl/espino_core/espino_core.v": "9e3e3cae616a4ff057ddcb01728bf8f912eab721d26e3a5fe68daf1c68e9905c",
+    "rtl/espino_core/espino_decoder.v": "33e913fec63d9fc899e27a10a31493b3bcb634a86cc0fc10d70ed391febf7ad3",
+    "rtl/espino_core/espino_id_stage.v": "740698037d1e4372e3e26c3a828143debb71b62992d7a69e21ed3b6fc128c704",
+    "rtl/espino_core/espino_if_stage.v": "4734ae2fb9cd60c8f5019be50303504e50e6d25bc09d09a3f06d396d1c5902f4",
+    "rtl/espino_core/espino_load_store_unit.v": "76051d9aba219452dc4e80fd47f306d024c40aea47050dd59fc3c821ea7f5954",
+    "rtl/espino_core/espino_register_file.v": "a19d94587e54d05373a257c95e515979d2f7910328ec8920f649d280bc07b212",
+    "rtl/pochoco_periph.v": "a6ca921313c2dae49019787d363649e4bf325791458a42a7803fcf8317847222",
+    "rtl/pochoco_ram.v": "0eda65a86c53f468ec10342706a9be87c3cfdf1b64f4b7c6ec64c57db0ba1fd8",
+    "rtl/pochoco_soc.v": "456efb16b313d6149f44e9d3cd879538747bfadd05c0c5fc6bcac7680b207810",
+    "rtl/pochoco_spi_slave.v": "b5a99ef1870b1c38945d35b8352c12d6c5b8384e4fb3dfb83c1586bd8732b047",
+    "rtl/pochoco_window.v": "1722c6ee501821f84d27590abb3f21c7428a40dfaaca3b9bbfbc943a19954396",
+    "rtl/trade_top.v": "93dd466aa955da5489fc0d9a312a945f6f32fa3f714844fdea790e27e2b9766d",
+    "sw/trade_ancla.s": "73709445e25eed5e3b8a98ee23c60f2376a55de6cbcdb507aaccdeb7bf14045b",
+    "sw/trade_swing30_v2.s": "fc5d867fdb1e97edc8a75793608e7f3012d3f4faf40c04bfd27861e08530ba07",
+    "sw/trade_swing30_v3.s": "3a6e2ec4dd6d784c2414700996f2b8a0753a7babc58deb562c6dc04a6ba90a06",
+    "tb/practica.csv": "9db90594ce790c7d046f4045a0affcefdb04012a7f2e2ab989ba45d15794ec7f",
+    "tb/tb_proyecto_4.sv": "8ee9298b18126b51a7c53ed02cd181d4c74e98f61211a21c685640c3ada59142"
+  }
+}

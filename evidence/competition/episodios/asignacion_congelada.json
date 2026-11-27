@@ -1,0 +1,41 @@
+{
+  "regla": "seguir",
+  "modelo": {
+    "caso": "siempre"
+  },
+  "por_empresa_excluida": {
+    "NFLX": {
+      "caso": "siempre"
+    },
+    "AAPL": {
+      "caso": "siempre"
+    },
+    "TSLA": {
+      "caso": "siempre"
+    },
+    "AMD": {
+      "caso": "siempre"
+    },
+    "META": {
+      "caso": "siempre"
+    }
+  },
+  "notas": {
+    "SW1": 0.0,
+    "mitad_previa": 8038.89,
+    "mitad_directa": 7934.56,
+    "mitad_pasiva": -21938.02,
+    "seguir": 10600.82,
+    "contraria": 5808.76,
+    "eleccion_temprana": 5927.59
+  },
+  "codigo": {
+    "asignacion.py": "62818ee6c491525ae484477b80258ca1f0adebab93f0331c4677bf52865b201c",
+    "desarrollo_movil.py": "dbb993106567c328a05c697a1a6add173ebc10cf57839ec71a4f6b31f7a693cf",
+    "efecto.py": "ac94058aaf5700f4804af72eda5bea0c5880ff2eefddb394f2c938ca06e217df",
+    "funciones.py": "694657fa3b735c1f7082bd3fe7abcb928ea740f7dea256dcd37a25f6c9dc2c31",
+    "protocolo_asignacion.md": "5b103fe2177320ffba0b550dd49099e7aa59ad16ac5a1579065c6cf7ba61e8d9"
+  },
+  "datos": "8d82070764ac57ae1bab64b47424309327fd4da66150aa21e2a2986e943e1154",
+  "numero_ventanas": 108
+}

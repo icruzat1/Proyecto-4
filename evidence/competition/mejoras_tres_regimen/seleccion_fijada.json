@@ -1,0 +1,45 @@
+{
+  "ancla": {
+    "candidata": "base",
+    "parametros": {},
+    "razon": "Sin alternativa elegible en desarrollo"
+  },
+  "swing_v2": {
+    "candidata": "descuento_6",
+    "parametros": {
+      "discount": 6
+    },
+    "score": [
+      1,
+      0.0,
+      0,
+      2420
+    ],
+    "deltas_cuartos": [
+      0,
+      1633,
+      0,
+      0
+    ],
+    "delta_mitad_inicial": 2420
+  },
+  "swing_v3": {
+    "candidata": "descuento_6",
+    "parametros": {
+      "discount": 6
+    },
+    "score": [
+      0,
+      0.0,
+      -6,
+      2760
+    ],
+    "deltas_cuartos": [
+      0,
+      1633,
+      0,
+      -6
+    ],
+    "delta_mitad_inicial": 2760
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "practica": {
+    "ticks": 20000,
+    "ordenes_software_rtl": 20000,
+    "cuentas_software_rtl": 20000,
+    "pasos_contabilidad": 160000,
+    "reglas": 8
+  },
+  "apple": {
+    "ticks": 20000,
+    "ordenes_software_rtl": 20000,
+    "cuentas_software_rtl": 20000,
+    "pasos_contabilidad": 160000,
+    "reglas": 8
+  }
+}

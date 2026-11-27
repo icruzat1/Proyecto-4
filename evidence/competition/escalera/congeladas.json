@@ -1,0 +1,37 @@
+{
+  "parametros": [
+    {
+      "familia": "escalera",
+      "nombre": "es_profunda_igual_maximo_seguir",
+      "formacion": 275.21,
+      "seleccion": 89.39,
+      "nota": 135.845,
+      "principal": 1
+    },
+    {
+      "familia": "pivote",
+      "nombre": "pv_12_mixto_gradual",
+      "formacion": 1245.73,
+      "seleccion": -412.35,
+      "nota": 2.1699999999999875,
+      "principal": 0
+    },
+    {
+      "familia": "percentil",
+      "nombre": "pc_512_rebote_1",
+      "formacion": 606.58,
+      "seleccion": -253.16,
+      "nota": -38.22499999999998,
+      "principal": 0
+    }
+  ],
+  "fuentes": {
+    "estrategias.py": "2c4c068d1b25f16283a149ced0016c5b68db520233329f47fb1a54100a53e404",
+    "protocolo.md": "75c3774bee185c053d3873a3c32c341fb51329f8d286c04eb2b056cdc15ff83e"
+  },
+  "manifiestos": {
+    "formacion": "9b5a8517117c235ce4736abfb3cfc8fb391e6e0f22b713f53d61d2d344686bd3",
+    "seleccion": "e68000b74fab4c3eafb461df222510ef901c16f2f782edee696fe624765df55e",
+    "oficial": "30983ea5ead08e7beb8d870de6479af3c3251866b572ca41daf5f44395ec9bed"
+  }
+}

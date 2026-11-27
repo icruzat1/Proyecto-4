@@ -1,0 +1,2 @@
+PASS displays: A, S2 y S3 con LEDs correspondientes
+tb/tb_selector3_display_unit.sv:49: $finish called at 401000 (1ps)

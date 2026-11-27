@@ -1,0 +1,48 @@
+{
+  "instrucciones": 117,
+  "sintesis": {
+    "ruta_completa": true,
+    "celdas": 1060,
+    "capacidad": 1280,
+    "lut4": 882,
+    "bram": 12,
+    "fmax_mhz": 47.21
+  },
+  "simulaciones": [
+    {
+      "estrategia": "Giro32R",
+      "serie": "practica",
+      "ticks": 20000,
+      "controles": "5/5",
+      "cierre": 14782,
+      "ordenes": 39,
+      "peor_ciclos": 919,
+      "plazo_ciclos": 2262,
+      "sha_ordenes": "133d79a81d5bd4ef820ed9741153fc4875cb14a303bb6ce3e9776d34b2216172"
+    },
+    {
+      "estrategia": "Giro32R",
+      "serie": "AMD_2016-03-18_1231",
+      "ticks": 20000,
+      "controles": "5/5",
+      "cierre": 10000,
+      "ordenes": 0,
+      "peor_ciclos": 76,
+      "plazo_ciclos": 2262,
+      "sha_ordenes": "28b4f41a7f3ee6d8cc87272db6e09c6d3566551fd4d18702b041a21658272a85"
+    },
+    {
+      "estrategia": "Giro32R",
+      "serie": "AMD_2016-09-23_0942",
+      "ticks": 20000,
+      "controles": "5/5",
+      "cierre": 13151,
+      "ordenes": 43,
+      "peor_ciclos": 919,
+      "plazo_ciclos": 2262,
+      "sha_ordenes": "8d9c17ecec722de5434b3f357d160bfbba470bc9c2c07ea43810079f84b0bf7a"
+    }
+  ],
+  "bitstream_sha256": "9b902807afcd3e3a2868e5339c1886d00d5b6cc4c5a93971fb0c7f568a3489a8",
+  "placa_fisica": false
+}

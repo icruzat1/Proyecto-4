@@ -1,0 +1,34 @@
+clave,mercado,grupo,escala,extremos,estrategia,patrimonio,caja,acciones,ordenes,comisiones,caida_pct,intentos,fallidos,meta_en_caja,sha_ordenes
+practica,practica,control,price,0,No operar,10000,10000,0,0,0,0,0,0,0,
+practica,practica,control,price,0,Banco,6497,29,66,1,5,61.962,0,0,0,
+practica,practica,control,price,0,Ancla,11917,2999,91,25,125,47.5335,0,0,0,ef255c67c2ae7699c6cbb13fe4377ab638e5d57a37082467635740e016115368
+practica,practica,control,price,0,Swing v2,33794,9098,252,104,520,26.272,0,0,0,84ab6e4c380c0cabe18c4291afee0d77216227fdab46d87ab9dc67e2d53108cd
+practica,practica,control,price,0,Swing v2.1,34690,9994,252,100,500,29.5324,0,0,0,11687b5942bc158bb0263cd840e0509b4ed3e18701ff9c874433a08f0989f27d
+practica,practica,control,price,0,Swing v3,36339,11643,252,112,560,24.5088,0,0,0,c520b237bf3ec346f42732a105706fa8b047f9cad319855c312e61c9c17293ea
+practica,practica,control,price,0,Swing v3.1,37899,13203,252,102,510,24.2052,0,0,0,446a120da1489631b5e971810f8b60d57468b7832e8f836f11492703ec2a4e65
+practica,practica,control,price,0,Ancla primer cierre,11917,2999,91,25,125,47.5335,0,0,0,ef255c67c2ae7699c6cbb13fe4377ab638e5d57a37082467635740e016115368
+practica,practica,control,price,0,Ancla confirmada,11917,2999,91,25,125,47.5335,0,0,0,ef255c67c2ae7699c6cbb13fe4377ab638e5d57a37082467635740e016115368
+practica,practica,control,price,0,Ancla reserva,11917,2999,91,25,125,47.5335,0,0,0,ef255c67c2ae7699c6cbb13fe4377ab638e5d57a37082467635740e016115368
+practica,practica,control,price,0,Ancla escalonada,11917,2999,91,25,125,47.5335,0,0,0,ef255c67c2ae7699c6cbb13fe4377ab638e5d57a37082467635740e016115368
+practica_meta,practica_meta,control,price,1,No operar,10000,10000,0,0,0,0,0,0,0,
+practica_meta,practica_meta,control,price,1,Banco,9695,95,60,1,5,60.4092,0,0,0,
+practica_meta,practica_meta,control,price,1,Ancla,10774,3094,48,14,70,36.0806,0,0,0,d4e6f891a0ef7ae958aee8f1947d8800b01aa43dad2152e204d5fcf8a9b92cea
+practica_meta,practica_meta,control,price,1,Swing v2,35421,61,221,116,580,19.4208,0,0,0,136e4f60fc53cba9be5f913b0cfb37fff50d8231d4b1cb0a82337b73a2d0871c
+practica_meta,practica_meta,control,price,1,Swing v2.1,23040,0,144,71,355,19.012,0,0,0,7dd77ea9ed9106395e19d47cc22df8b5acc73b325215eee7526b0b5eaa4808bc
+practica_meta,practica_meta,control,price,1,Swing v3,32597,2357,189,111,555,19.784,0,0,0,c344fb0751436d2aadc23ad24783d20ff6e9d7db9e4be64a51c3300cf04d5a92
+practica_meta,practica_meta,control,price,1,Swing v3.1,20600,440,126,60,300,20.4401,0,0,0,f5b74d760bf17dce768b0f380cb74717c37f9e44600e7aaccbc55c8ae0f115a9
+practica_meta,practica_meta,control,price,1,Ancla primer cierre,10774,3094,48,14,70,36.0806,0,0,0,d4e6f891a0ef7ae958aee8f1947d8800b01aa43dad2152e204d5fcf8a9b92cea
+practica_meta,practica_meta,control,price,1,Ancla confirmada,10774,3094,48,14,70,36.0806,0,0,0,d4e6f891a0ef7ae958aee8f1947d8800b01aa43dad2152e204d5fcf8a9b92cea
+practica_meta,practica_meta,control,price,1,Ancla reserva,10774,3094,48,14,70,36.0806,0,0,0,d4e6f891a0ef7ae958aee8f1947d8800b01aa43dad2152e204d5fcf8a9b92cea
+practica_meta,practica_meta,control,price,1,Ancla escalonada,10774,3094,48,14,70,36.0806,0,0,0,d4e6f891a0ef7ae958aee8f1947d8800b01aa43dad2152e204d5fcf8a9b92cea
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,No operar,10000,10000,0,0,0,0,0,0,0,
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,Banco,557,11,78,1,5,99.2245,0,0,0,
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,Ancla,13086,3,1869,346,1730,98.5484,0,0,0,ed9f880778b7a315b1ebe9c122117e5e8431ff955b009ff019e7d061fbe029ce
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,Swing v2,819,49,110,14,70,98.6913,0,0,0,27cf8666b10b769e61f79dbd16333747e8c5c782e8c25da77ff88f45c658e458
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,Swing v2.1,819,49,110,14,70,98.6913,0,0,0,27cf8666b10b769e61f79dbd16333747e8c5c782e8c25da77ff88f45c658e458
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,Swing v3,819,49,110,14,70,98.6913,0,0,0,27cf8666b10b769e61f79dbd16333747e8c5c782e8c25da77ff88f45c658e458
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,Swing v3.1,819,49,110,14,70,98.6913,0,0,0,27cf8666b10b769e61f79dbd16333747e8c5c782e8c25da77ff88f45c658e458
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,Ancla primer cierre,22125,22125,0,88,440,95.6807,1,1,0,bb4c1fcbbf03b8151912df845d2a699311e2d53a59a42749d5b7bab6ba5fa5b6
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,Ancla confirmada,27330,27330,0,129,645,95.6807,2,1,1,daa0d1fa5762461342c61419767188b4ea1a001f29903eb95b8361a737b770c0
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,Ancla reserva,3641,2934,101,33,165,71.2159,0,0,0,25e7723ea4d00ca600356a2a15cec16b20de911eb0690ec73d0af480be6789bb
+precios_AMD_3ene2022_20000_ticks,precios_AMD_3ene2022_20000_ticks,control,inicio128_banda25,3836,Ancla escalonada,23698,23698,0,98,490,93.1827,2,1,1,35244f1ebf3f4035e5ee7187221dc19d7fdb653e9a5b80b06296dc6c2626c89f

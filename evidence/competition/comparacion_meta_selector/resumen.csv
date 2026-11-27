@@ -1,0 +1,12 @@
+practica,estrategia,patrimonio_inicial,patrimonio,cambio,caja,acciones,ordenes,comisiones,caida_max_unidades,caida_max_pct
+practica_meta.csv,Ancla (SW1),10000,10774,774,3094,48,14,70,4334,36.0806
+practica_meta.csv,Swing30 v3 (SW2),10000,32597,22597,2357,189,111,555,5066,19.784
+practica_meta.csv,Swing30 original,10000,32968,22968,8,206,108,540,4804,22.6818
+practica_meta.csv,Swing30 v2,10000,35421,25421,61,221,116,580,5552,19.4208
+practica.csv,Ancla (SW1),10000,11917,1917,2999,91,25,125,8653,47.5335
+practica.csv,Swing30 v3 (SW2),10000,36339,26339,11643,252,112,560,9605,24.5088
+practica.csv,Swing30 v2,10000,33794,23794,9098,252,104,520,9671,26.272
+practica_meta.csv,no_operar,10000,10000,0,10000,0,0,0,0,0.0
+practica_meta.csv,comprar_y_mantener_banco,10000,9695,-305,95,60,1,5,9300,60.4092
+practica.csv,no_operar,10000,10000,0,10000,0,0,0,0,0.0
+practica.csv,comprar_y_mantener_banco,10000,6497,-3503,29,66,1,5,7788,61.962

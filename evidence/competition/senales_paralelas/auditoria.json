@@ -1,0 +1,48 @@
+{
+  "rondas": 40,
+  "etapas": {
+    "A": 24,
+    "B": 16
+  },
+  "sesiones": 52,
+  "ticks": 20000,
+  "primer_byte": [
+    18,
+    135.5,
+    255
+  ],
+  "tocan_borde": 15,
+  "pct_ticks_borde": 11.586625,
+  "diagnostico_horizonte32": {
+    "baja_con_rebote": {
+      "sube": 48,
+      "igual": 14,
+      "baja": 47
+    },
+    "baja_sin_rebote": {
+      "sube": 231,
+      "igual": 60,
+      "baja": 249
+    },
+    "resto": {
+      "sube": 8556,
+      "igual": 7523,
+      "baja": 8192
+    }
+  },
+  "principal": "40_movil",
+  "sensibilidad_mismas_fechas": "40_centrada",
+  "clase": "ensayo del proyecto; maestra física pendiente",
+  "archivos": {
+    "sorteo_52.csv": "52c268d9166a425c55db76088eca04a1fd441150715ed8e3776c25f513abb600",
+    "sorteo_52.npz": "fbb142cb096d52efa3ee5ac85190c1fc0e45ec169b9575d1dd315e9d7ae2b149",
+    "rondas.csv": "d95b07d79c659ac0bf381347a3def00ab86c2a0bc8277a411f20b9d6b95acbad",
+    "sorteo_calendario.csv": "1ed5c7cc2370b281bd2ca7009017bdd800735dfd059f8aba78ba50a3f4b36813",
+    "calendario_rondas.csv": "ba96d7699c0ffd6c65a792ad3b25c4a741bc478e8699b0b2e8b3d66a0b1d1644",
+    "exposicion_rondas.csv": "6da1e8abbc8c373aaec287146676e91d9e90bf3945b181017b9079692891c14f",
+    "hw_ancla.json": "546a0b038096d254005bb482aeeff3a50da51c864e87af8fc93048b4aa94cae2",
+    "hw_selector.json": "9b220aa5cd5de8864d9d219ddd08f54cb5c29a14cbbded9c938c513543251c71",
+    "hw_unidad.json": "77182271310009068e31cf8f768195f4160eb35dba2e8f1c7e68e3db6931048a",
+    "hw_giro_sw.json": "fee7157bb4123df747ddd6dd56ed51a5a5302d93535d18f7522cced7b07dd458"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "politicas": {
+    "proteccion": {
+      "familia": "proteccion",
+      "modo": 0,
+      "fr": 8750,
+      "multiplo": 2,
+      "retenido": 3,
+      "puntaje": -284.7275
+    },
+    "inventario": {
+      "familia": "inventario",
+      "modo": 1,
+      "fr": 1,
+      "multiplo": 1,
+      "retenido": 0,
+      "puntaje": -138.4866
+    }
+  },
+  "principal": "inventario",
+  "huellas": {
+    "capital.py": "0fd918bb2b302815d8ca7d193f38fc34b11060cb4b51c053355c29a1f63bbb92",
+    "evaluacion_caja.py": "8f7b801bbb3b875d357c0faf47fd45d6b97d641826780c3d18da1e8be205c549",
+    "protocolo_capital.md": "49398437997cb1bfc22d6e9c3910a881093866d2da0074a5ca89a9707b55003e",
+    "cartera_ociosa.py": "023beae5ff45e87b2525f2ce15b76fc51a98a047e24da1762b74c41abfabef66"
+  }
+}

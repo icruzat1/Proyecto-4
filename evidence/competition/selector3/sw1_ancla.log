@@ -1,0 +1,2 @@
+PASS 288/288 respuestas, LEDs y selección fija
+tb/tb_selector3_pines.sv:65: $finish called at 28804000000 (1ps)

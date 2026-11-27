@@ -7,6 +7,11 @@ from swing import SwingTrader
 class Swing30Trader(SwingTrader):
     """Buy a quiet rebound of three after a discount of five to the 64-tick mean."""
 
+    stale_gain = 0
+
+    def reinforcement_price_ok(self, price):
+        return self.entry <= price <= self.entry + 4
+
     def entry_order(self, price, deviation):
         if self.active_market:
             return FilteredTrader.decide(self, price, deviation)
@@ -56,12 +61,12 @@ class Swing30Trader(SwingTrader):
             sell = price >= 240 or (price > 16 and price <= self.pivot - 24)
         else:
             recovered = deviation >= 8 * 64 and price >= self.entry + 12
-            expired = self.tick - self.opened >= 256 and price < self.entry
+            expired = self.tick - self.opened >= 256 and price < self.entry + self.stale_gain
             sell = recovered or expired
         if sell or self.liquidating:
             self.liquidating = True
             return 128 | min(63, shares)
-        if (can_buy and shares in (63, 126, 189) and self.entry <= price <= self.entry + 4
+        if (can_buy and shares in (63, 126, 189) and self.reinforcement_price_ok(price)
                 and self.account.cash >= 16 * price + COMMISSION):
             return 127
         return 0

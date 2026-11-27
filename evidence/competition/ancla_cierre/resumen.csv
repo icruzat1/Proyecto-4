@@ -1,0 +1,826 @@
+escala,grupo,mercado,estrategia,rondas,meta,perdidas,mediana,minimo,caida_med,caida_max,ordenes_med,comisiones_med,gana_banco
+banda25,todas,TOTAL,No operar,67,0,0,10000,10000,0,0,0,0,31
+banda25,todas,TOTAL,Banco,67,2,31,10667,105,54.691,99.0766,1,5,0
+banda25,todas,TOTAL,Ancla,67,5,21,11444,1148,39.267,98.8377,12,60,42
+banda25,todas,TOTAL,Swing v2,67,2,32,10207,141,33.306,98.9437,29,145,38
+banda25,todas,TOTAL,Swing v2.1,67,3,27,10187,141,31.86,98.9909,22,110,34
+banda25,todas,TOTAL,Swing v3,67,2,32,10164,141,33.306,98.9437,29,145,37
+banda25,todas,TOTAL,Swing v3.1,67,3,28,10187,141,31.86,98.9909,24,120,35
+banda25,todas,TOTAL,Ancla primer cierre,67,6,19,11514,2389,39.267,96.8013,12,60,42
+banda25,todas,TOTAL,Ancla confirmada,67,8,19,11514,2389,39.267,96.8013,12,60,42
+banda25,todas,TOTAL,Ancla reserva,67,1,25,11172,3056,39.267,74.8483,7,35,42
+banda25,todas,TOTAL,Ancla escalonada,67,8,19,11514,2663,39.267,95.1344,12,60,42
+banda25,todas,AAPL,No operar,16,0,0,10000.0,10000,0.0,0,0.0,0.0,6
+banda25,todas,AAPL,Banco,16,0,6,10997.0,419,43.374,98.0119,1.0,5.0,0
+banda25,todas,AAPL,Ancla,16,0,5,10782.0,2389,27.14,96.8013,5.5,27.5,9
+banda25,todas,AAPL,Swing v2,16,0,8,10071.5,1303,22.763,93.4065,22.0,110.0,8
+banda25,todas,AAPL,Swing v2.1,16,0,7,10125.0,1303,18.341,93.4065,19.0,95.0,7
+banda25,todas,AAPL,Swing v3,16,0,8,10050.0,1303,21.45,93.4065,22.0,110.0,7
+banda25,todas,AAPL,Swing v3.1,16,0,8,10080.5,1303,16.155,93.4065,19.0,95.0,7
+banda25,todas,AAPL,Ancla primer cierre,16,0,5,10782.0,2389,27.14,96.8013,5.5,27.5,9
+banda25,todas,AAPL,Ancla confirmada,16,0,5,10782.0,2389,27.14,96.8013,5.5,27.5,9
+banda25,todas,AAPL,Ancla reserva,16,0,5,10782.0,3209,27.14,69.6098,5.0,25.0,9
+banda25,todas,AAPL,Ancla escalonada,16,0,5,10782.0,2663,27.14,95.1344,5.5,27.5,9
+banda25,todas,AMD,No operar,19,0,0,10000,10000,0,0,0,0,10
+banda25,todas,AMD,Banco,19,0,10,9257,1084,68.91,98.8435,1,5,0
+banda25,todas,AMD,Ancla,19,2,7,12474,4824,45.462,98.8377,15,75,13
+banda25,todas,AMD,Swing v2,19,1,10,9761,2619,47.568,96.7791,46,230,12
+banda25,todas,AMD,Swing v2.1,19,2,9,10062,2619,47.732,96.4354,42,210,11
+banda25,todas,AMD,Swing v3,19,1,10,9761,2619,47.406,96.7791,46,230,12
+banda25,todas,AMD,Swing v3.1,19,2,9,10062,2619,45.496,96.4354,42,210,11
+banda25,todas,AMD,Ancla primer cierre,19,2,7,12474,4824,45.462,95.7379,15,75,13
+banda25,todas,AMD,Ancla confirmada,19,3,7,12474,4824,45.462,95.7379,15,75,13
+banda25,todas,AMD,Ancla reserva,19,1,9,10369,4432,45.462,74.8483,15,75,13
+banda25,todas,AMD,Ancla escalonada,19,3,7,12474,4824,45.462,94.4394,15,75,13
+banda25,todas,META,No operar,17,0,0,10000,10000,0,0,0,0,10
+banda25,todas,META,Banco,17,0,10,8571,199,63.946,98.6304,1,5,0
+banda25,todas,META,Ancla,17,2,5,11487,1148,45.221,97.6934,13,65,14
+banda25,todas,META,Swing v2,17,0,8,10090,141,45.71,98.9437,26,130,11
+banda25,todas,META,Swing v2.1,17,0,7,10247,141,48.66,98.9909,20,100,9
+banda25,todas,META,Swing v3,17,0,8,10090,141,46.164,98.9437,26,130,11
+banda25,todas,META,Swing v3.1,17,0,7,10247,141,46.007,98.9909,20,100,10
+banda25,todas,META,Ancla primer cierre,17,2,4,11737,2868,45.221,95.6102,13,65,14
+banda25,todas,META,Ancla confirmada,17,3,4,11737,2868,45.221,95.6102,13,65,14
+banda25,todas,META,Ancla reserva,17,0,6,10704,3056,45.221,70.8305,7,35,14
+banda25,todas,META,Ancla escalonada,17,3,4,11737,2868,45.221,93.5531,13,65,14
+banda25,todas,NFLX,No operar,13,0,0,10000,10000,0,0,0,0,4
+banda25,todas,NFLX,Banco,13,2,4,17156,105,51.159,99.0766,1,5,0
+banda25,todas,NFLX,Ancla,13,0,4,11444,2221,28.094,97.6248,5,25,4
+banda25,todas,NFLX,Swing v2,13,0,5,10320,5617,28.415,57.1826,35,175,6
+banda25,todas,NFLX,Swing v2.1,13,0,4,10361,6176,28.696,57.1826,29,145,6
+banda25,todas,NFLX,Swing v3,13,0,5,10320,5617,28.415,57.1826,35,175,6
+banda25,todas,NFLX,Swing v3.1,13,0,4,10361,6176,28.696,57.1826,29,145,6
+banda25,todas,NFLX,Ancla primer cierre,13,1,3,11514,2877,28.094,74.2868,5,25,4
+banda25,todas,NFLX,Ancla confirmada,13,1,3,11514,2877,28.094,74.2868,5,25,4
+banda25,todas,NFLX,Ancla reserva,13,0,4,11444,3067,28.094,72.2815,4,20,4
+banda25,todas,NFLX,Ancla escalonada,13,1,3,11514,2877,28.094,74.2868,5,25,4
+banda25,todas,TSLA,No operar,2,0,0,10000.0,10000,0.0,0,0.0,0.0,1
+banda25,todas,TSLA,Banco,2,0,1,9993.5,6838,75.985,98.6805,1.0,5.0,0
+banda25,todas,TSLA,Ancla,2,1,0,24377.5,17585,58.994,95.579,32.5,162.5,2
+banda25,todas,TSLA,Swing v2,2,1,1,16967.0,9707,51.877,62.0731,37.0,185.0,1
+banda25,todas,TSLA,Swing v2.1,2,1,0,18523.0,12819,47.99,62.0731,35.0,175.0,1
+banda25,todas,TSLA,Swing v3,2,1,1,17027.0,9707,51.358,61.0357,37.0,185.0,1
+banda25,todas,TSLA,Swing v3.1,2,1,0,18583.0,12819,47.471,61.0357,35.0,175.0,1
+banda25,todas,TSLA,Ancla primer cierre,2,1,0,20580.5,17585,58.994,95.579,35.5,177.5,2
+banda25,todas,TSLA,Ancla confirmada,2,1,0,20580.5,17585,58.994,95.579,35.5,177.5,2
+banda25,todas,TSLA,Ancla reserva,2,0,1,12807.0,8029,46.418,70.4266,23.0,115.0,2
+banda25,todas,TSLA,Ancla escalonada,2,1,0,20870.5,17585,57.021,91.632,47.5,237.5,2
+banda25,2022-23,TOTAL,No operar,32,0,0,10000.0,10000,0.0,0,0.0,0.0,17
+banda25,2022-23,TOTAL,Banco,32,1,17,8921.5,105,53.927,99.0766,1.0,5.0,0
+banda25,2022-23,TOTAL,Ancla,32,2,14,11075.5,1148,36.192,98.8377,14.0,70.0,19
+banda25,2022-23,TOTAL,Swing v2,32,0,17,9666.0,141,30.533,98.9437,35.0,175.0,16
+banda25,2022-23,TOTAL,Swing v2.1,32,1,15,10121.0,141,30.078,98.9909,29.0,145.0,14
+banda25,2022-23,TOTAL,Swing v3,32,0,18,9539.0,141,30.93,98.9437,35.0,175.0,16
+banda25,2022-23,TOTAL,Swing v3.1,32,1,16,9892.0,141,30.267,98.9909,29.0,145.0,14
+banda25,2022-23,TOTAL,Ancla primer cierre,32,4,12,11511.5,2389,36.192,96.8013,14.0,70.0,19
+banda25,2022-23,TOTAL,Ancla confirmada,32,5,12,11511.5,2389,36.192,96.8013,14.0,70.0,19
+banda25,2022-23,TOTAL,Ancla reserva,32,1,16,9998.5,3056,36.192,74.0062,6.5,32.5,19
+banda25,2022-23,TOTAL,Ancla escalonada,32,5,12,11511.5,2663,36.192,95.1344,14.0,70.0,19
+banda25,2022-23,AAPL,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,4
+banda25,2022-23,AAPL,Banco,8,0,4,10068.5,419,43.374,98.0119,1.0,5.0,0
+banda25,2022-23,AAPL,Ancla,8,0,4,10358.5,2389,27.918,96.8013,5.5,27.5,5
+banda25,2022-23,AAPL,Swing v2,8,0,4,10092.5,1303,31.351,93.4065,24.0,120.0,4
+banda25,2022-23,AAPL,Swing v2.1,8,0,4,9935.5,1303,31.708,93.4065,21.0,105.0,3
+banda25,2022-23,AAPL,Swing v3,8,0,5,9666.0,1303,32.45,93.4065,24.0,120.0,4
+banda25,2022-23,AAPL,Swing v3.1,8,0,5,9668.5,1303,31.951,93.4065,21.0,105.0,3
+banda25,2022-23,AAPL,Ancla primer cierre,8,0,4,10358.5,2389,27.918,96.8013,5.5,27.5,5
+banda25,2022-23,AAPL,Ancla confirmada,8,0,4,10358.5,2389,27.918,96.8013,5.5,27.5,5
+banda25,2022-23,AAPL,Ancla reserva,8,0,4,10358.5,3209,27.918,69.6098,5.0,25.0,5
+banda25,2022-23,AAPL,Ancla escalonada,8,0,4,10358.5,2663,27.918,95.1344,5.5,27.5,5
+banda25,2022-23,AMD,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,4
+banda25,2022-23,AMD,Banco,8,0,4,10641.0,1084,61.6,97.9902,1.0,5.0,0
+banda25,2022-23,AMD,Ancla,8,1,3,12782.0,5638,42.569,98.8377,16.0,80.0,5
+banda25,2022-23,AMD,Swing v2,8,0,5,8741.5,2619,51.13,93.7607,52.5,262.5,4
+banda25,2022-23,AMD,Swing v2.1,8,1,5,8864.5,2619,47.989,93.7607,42.5,212.5,4
+banda25,2022-23,AMD,Swing v3,8,0,5,8741.5,2619,47.487,93.7607,53.5,267.5,4
+banda25,2022-23,AMD,Swing v3.1,8,1,5,8864.5,2619,44.85,93.7607,42.5,212.5,4
+banda25,2022-23,AMD,Ancla primer cierre,8,1,3,12782.0,5638,42.569,95.7379,16.0,80.0,5
+banda25,2022-23,AMD,Ancla confirmada,8,2,3,12782.0,5638,42.569,95.7379,16.0,80.0,5
+banda25,2022-23,AMD,Ancla reserva,8,1,4,10989.5,4432,42.569,74.0062,16.0,80.0,5
+banda25,2022-23,AMD,Ancla escalonada,8,2,3,12782.0,5638,42.569,92.0235,16.0,80.0,5
+banda25,2022-23,META,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,5
+banda25,2022-23,META,Banco,8,0,5,8383.0,199,54.128,98.5447,1.0,5.0,0
+banda25,2022-23,META,Ancla,8,1,3,11114.5,1148,33.359,97.5526,21.0,105.0,6
+banda25,2022-23,META,Swing v2,8,0,4,10623.0,141,26.658,98.9437,24.0,120.0,4
+banda25,2022-23,META,Swing v2.1,8,0,3,11387.0,141,22.984,98.9909,21.0,105.0,3
+banda25,2022-23,META,Swing v3,8,0,4,10341.5,141,26.658,98.9437,24.0,120.0,4
+banda25,2022-23,META,Swing v3.1,8,0,3,10968.5,141,22.984,98.9909,21.0,105.0,3
+banda25,2022-23,META,Ancla primer cierre,8,2,2,12421.0,2868,33.359,95.2537,15.5,77.5,6
+banda25,2022-23,META,Ancla confirmada,8,2,2,12421.0,2868,33.359,95.2537,15.5,77.5,6
+banda25,2022-23,META,Ancla reserva,8,0,4,9993.5,3056,33.359,70.8305,5.5,27.5,6
+banda25,2022-23,META,Ancla escalonada,8,2,2,12421.0,2868,33.359,92.9816,20.0,100.0,6
+banda25,2022-23,NFLX,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,4
+banda25,2022-23,NFLX,Banco,8,1,4,13402.5,105,52.9,99.0766,1.0,5.0,0
+banda25,2022-23,NFLX,Ancla,8,0,4,9811.5,2221,35.055,97.6248,11.0,55.0,3
+banda25,2022-23,NFLX,Swing v2,8,0,4,9833.5,5617,23.647,57.1826,47.0,235.0,4
+banda25,2022-23,NFLX,Swing v2.1,8,0,3,10138.0,6176,22.846,57.1826,34.0,170.0,4
+banda25,2022-23,NFLX,Swing v3,8,0,4,9833.5,5617,23.647,57.1826,43.0,215.0,4
+banda25,2022-23,NFLX,Swing v3.1,8,0,3,10138.0,6176,22.733,57.1826,34.0,170.0,4
+banda25,2022-23,NFLX,Ancla primer cierre,8,1,3,11478.5,2877,35.055,74.2868,11.0,55.0,3
+banda25,2022-23,NFLX,Ancla confirmada,8,1,3,11478.5,2877,35.055,74.2868,11.0,55.0,3
+banda25,2022-23,NFLX,Ancla reserva,8,0,4,9811.5,3067,35.055,72.2815,3.5,17.5,3
+banda25,2022-23,NFLX,Ancla escalonada,8,1,3,11478.5,2877,35.055,74.2868,11.0,55.0,3
+banda25,posterior,TOTAL,No operar,30,0,0,10000.0,10000,0.0,0,0.0,0.0,11
+banda25,posterior,TOTAL,Banco,30,1,11,11355.5,2183,57.078,98.8435,1.0,5.0,0
+banda25,posterior,TOTAL,Ancla,30,1,7,11465.5,4824,40.093,98.1254,6.5,32.5,18
+banda25,posterior,TOTAL,Swing v2,30,1,12,10924.0,2832,33.045,96.7791,28.0,140.0,20
+banda25,posterior,TOTAL,Swing v2.1,30,1,11,10222.0,2810,32.127,96.4354,18.0,90.0,18
+banda25,posterior,TOTAL,Swing v3,30,1,11,10601.0,2832,33.045,96.7791,28.0,140.0,19
+banda25,posterior,TOTAL,Swing v3.1,30,1,11,10340.0,2810,32.127,96.4354,18.0,90.0,18
+banda25,posterior,TOTAL,Ancla primer cierre,30,1,7,11465.5,4824,40.093,94.4444,6.5,32.5,18
+banda25,posterior,TOTAL,Ancla confirmada,30,1,7,11465.5,4824,40.093,94.4444,6.5,32.5,18
+banda25,posterior,TOTAL,Ancla reserva,30,0,8,11377.0,4824,40.093,74.8483,6.5,32.5,18
+banda25,posterior,TOTAL,Ancla escalonada,30,1,7,11465.5,4824,40.093,94.4394,6.5,32.5,18
+banda25,posterior,AAPL,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,2
+banda25,posterior,AAPL,Banco,8,0,2,11585.0,7565,41.779,59.6992,1.0,5.0,0
+banda25,posterior,AAPL,Ancla,8,0,1,11073.0,9327,27.012,44.6588,5.5,27.5,4
+banda25,posterior,AAPL,Swing v2,8,0,4,10071.5,8260,14.445,58.7545,21.0,105.0,4
+banda25,posterior,AAPL,Swing v2.1,8,0,3,10125.0,9319,14.486,58.7545,16.0,80.0,4
+banda25,posterior,AAPL,Swing v3,8,0,3,10185.5,7530,12.022,58.7545,21.0,105.0,3
+banda25,posterior,AAPL,Swing v3.1,8,0,3,10419.0,9319,12.09,58.7545,18.0,90.0,4
+banda25,posterior,AAPL,Ancla primer cierre,8,0,1,11073.0,9327,27.012,44.6588,5.5,27.5,4
+banda25,posterior,AAPL,Ancla confirmada,8,0,1,11073.0,9327,27.012,44.6588,5.5,27.5,4
+banda25,posterior,AAPL,Ancla reserva,8,0,1,11073.0,9327,27.012,44.6588,5.5,27.5,4
+banda25,posterior,AAPL,Ancla escalonada,8,0,1,11073.0,9327,27.012,44.6588,5.5,27.5,4
+banda25,posterior,AMD,No operar,11,0,0,10000,10000,0,0,0,0,6
+banda25,posterior,AMD,Banco,11,0,6,9257,2183,70.343,98.8435,1,5,0
+banda25,posterior,AMD,Ancla,11,1,4,11310,4824,45.462,98.1254,14,70,8
+banda25,posterior,AMD,Swing v2,11,1,5,12459,2832,45.521,96.7791,29,145,8
+banda25,posterior,AMD,Swing v2.1,11,1,4,10187,2810,45.496,96.4354,26,130,7
+banda25,posterior,AMD,Swing v3,11,1,5,12459,2832,45.521,96.7791,29,145,8
+banda25,posterior,AMD,Swing v3.1,11,1,4,10187,2810,45.496,96.4354,26,130,7
+banda25,posterior,AMD,Ancla primer cierre,11,1,4,11310,4824,45.462,94.4444,14,70,8
+banda25,posterior,AMD,Ancla confirmada,11,1,4,11310,4824,45.462,94.4444,14,70,8
+banda25,posterior,AMD,Ancla reserva,11,0,5,10369,4824,45.462,74.8483,14,70,8
+banda25,posterior,AMD,Ancla escalonada,11,1,4,11310,4824,45.462,94.4394,14,70,8
+banda25,posterior,META,No operar,6,0,0,10000.0,10000,0.0,0,0.0,0.0,3
+banda25,posterior,META,Banco,6,0,3,8372.5,3755,73.095,80.6523,1.0,5.0,0
+banda25,posterior,META,Ancla,6,0,2,11095.5,5942,50.904,57.4018,6.0,30.0,5
+banda25,posterior,META,Swing v2,6,0,2,11262.0,6107,47.543,67.3073,33.0,165.0,6
+banda25,posterior,META,Swing v2.1,6,0,3,9728.5,6108,49.015,67.3073,20.0,100.0,5
+banda25,posterior,META,Swing v3,6,0,2,11262.0,6107,47.77,67.3073,33.0,165.0,6
+banda25,posterior,META,Swing v3.1,6,0,3,9728.5,6108,47.689,67.3073,20.0,100.0,5
+banda25,posterior,META,Ancla primer cierre,6,0,2,11095.5,5942,50.904,57.4018,6.0,30.0,5
+banda25,posterior,META,Ancla confirmada,6,0,2,11095.5,5942,50.904,57.4018,6.0,30.0,5
+banda25,posterior,META,Ancla reserva,6,0,2,11095.5,5942,50.904,57.4018,6.0,30.0,5
+banda25,posterior,META,Ancla escalonada,6,0,2,11095.5,5942,50.904,57.4018,6.0,30.0,5
+banda25,posterior,NFLX,No operar,5,0,0,10000,10000,0,0,0,0,0
+banda25,posterior,NFLX,Banco,5,1,0,17156,10820,51.159,57.0342,1,5,0
+banda25,posterior,NFLX,Ancla,5,0,0,11514,11172,28.094,40.9186,4,20,1
+banda25,posterior,NFLX,Swing v2,5,0,1,14772,7411,29.875,33.6286,28,140,2
+banda25,posterior,NFLX,Swing v2.1,5,0,1,11443,7379,29.174,32.4733,16,80,2
+banda25,posterior,NFLX,Swing v3,5,0,1,14772,7411,29.875,33.6286,28,140,2
+banda25,posterior,NFLX,Swing v3.1,5,0,1,11443,7379,29.174,32.4733,16,80,2
+banda25,posterior,NFLX,Ancla primer cierre,5,0,0,11514,11172,28.094,40.9186,4,20,1
+banda25,posterior,NFLX,Ancla confirmada,5,0,0,11514,11172,28.094,40.9186,4,20,1
+banda25,posterior,NFLX,Ancla reserva,5,0,0,11514,11172,28.094,40.9186,4,20,1
+banda25,posterior,NFLX,Ancla escalonada,5,0,0,11514,11172,28.094,40.9186,4,20,1
+banda25,reserva,TOTAL,No operar,5,0,0,10000,10000,0,0,0,0,3
+banda25,reserva,TOTAL,Banco,5,0,3,9302,5795,63.946,98.6805,1,5,0
+banda25,reserva,TOTAL,Ancla,5,2,0,17585,10672,45.221,97.6934,23,115,5
+banda25,reserva,TOTAL,Swing v2,5,1,3,9707,5068,60.83,98.9074,20,100,2
+banda25,reserva,TOTAL,Swing v2.1,5,1,1,12819,5758,57.209,98.9074,20,100,2
+banda25,reserva,TOTAL,Swing v3,5,1,3,9707,5477,57.321,98.9074,20,100,2
+banda25,reserva,TOTAL,Swing v3.1,5,1,1,12819,6505,52.357,98.9074,20,100,3
+banda25,reserva,TOTAL,Ancla primer cierre,5,1,0,17585,10672,45.221,95.6102,29,145,5
+banda25,reserva,TOTAL,Ancla confirmada,5,2,0,17585,10672,45.221,95.6102,29,145,5
+banda25,reserva,TOTAL,Ancla reserva,5,0,1,12282,8029,45.221,70.4266,17,85,5
+banda25,reserva,TOTAL,Ancla escalonada,5,2,0,17585,10672,45.221,93.5531,42,210,5
+banda25,reserva,META,No operar,3,0,0,10000,10000,0,0,0,0,2
+banda25,reserva,META,Banco,3,0,2,9302,5795,63.946,98.6304,1,5,0
+banda25,reserva,META,Ancla,3,1,0,15258,10672,45.221,97.6934,17,85,3
+banda25,reserva,META,Swing v2,3,0,2,9642,5068,60.83,98.9074,20,100,1
+banda25,reserva,META,Swing v2.1,3,0,1,10247,5758,57.209,98.9074,20,100,1
+banda25,reserva,META,Swing v3,3,0,2,9642,5477,57.321,98.9074,20,100,1
+banda25,reserva,META,Swing v3.1,3,0,1,10247,6505,52.357,98.9074,20,100,2
+banda25,reserva,META,Ancla primer cierre,3,0,0,15258,10672,45.221,95.6102,17,85,3
+banda25,reserva,META,Ancla confirmada,3,1,0,15258,10672,45.221,95.6102,17,85,3
+banda25,reserva,META,Ancla reserva,3,0,0,12282,10672,45.221,70.374,17,85,3
+banda25,reserva,META,Ancla escalonada,3,1,0,15258,10672,45.221,93.5531,17,85,3
+banda25,reserva,TSLA,No operar,2,0,0,10000.0,10000,0.0,0,0.0,0.0,1
+banda25,reserva,TSLA,Banco,2,0,1,9993.5,6838,75.985,98.6805,1.0,5.0,0
+banda25,reserva,TSLA,Ancla,2,1,0,24377.5,17585,58.994,95.579,32.5,162.5,2
+banda25,reserva,TSLA,Swing v2,2,1,1,16967.0,9707,51.877,62.0731,37.0,185.0,1
+banda25,reserva,TSLA,Swing v2.1,2,1,0,18523.0,12819,47.99,62.0731,35.0,175.0,1
+banda25,reserva,TSLA,Swing v3,2,1,1,17027.0,9707,51.358,61.0357,37.0,185.0,1
+banda25,reserva,TSLA,Swing v3.1,2,1,0,18583.0,12819,47.471,61.0357,35.0,175.0,1
+banda25,reserva,TSLA,Ancla primer cierre,2,1,0,20580.5,17585,58.994,95.579,35.5,177.5,2
+banda25,reserva,TSLA,Ancla confirmada,2,1,0,20580.5,17585,58.994,95.579,35.5,177.5,2
+banda25,reserva,TSLA,Ancla reserva,2,0,1,12807.0,8029,46.418,70.4266,23.0,115.0,2
+banda25,reserva,TSLA,Ancla escalonada,2,1,0,20870.5,17585,57.021,91.632,47.5,237.5,2
+banda25,max5pct,TOTAL,No operar,41,0,0,10000,10000,0,0,0,0,21
+banda25,max5pct,TOTAL,Banco,41,0,21,9257,419,57.122,98.0119,1,5,0
+banda25,max5pct,TOTAL,Ancla,41,0,16,10672,2389,40.919,96.8013,7,35,31
+banda25,max5pct,TOTAL,Swing v2,41,1,18,10320,1303,35.603,93.4065,38,190,28
+banda25,max5pct,TOTAL,Swing v2.1,41,2,15,10247,1303,33.907,93.4065,29,145,26
+banda25,max5pct,TOTAL,Swing v3,41,1,18,10207,1303,35.603,93.4065,38,190,27
+banda25,max5pct,TOTAL,Swing v3.1,41,2,16,10257,1303,33.907,93.4065,32,160,27
+banda25,max5pct,TOTAL,Ancla primer cierre,41,0,16,10672,2389,40.919,96.8013,7,35,31
+banda25,max5pct,TOTAL,Ancla confirmada,41,0,16,10672,2389,40.919,96.8013,7,35,31
+banda25,max5pct,TOTAL,Ancla reserva,41,0,16,10672,3209,40.919,70.7898,7,35,31
+banda25,max5pct,TOTAL,Ancla escalonada,41,0,16,10672,2663,40.919,95.1344,7,35,31
+banda25,max5pct,AAPL,No operar,14,0,0,10000.0,10000,0.0,0,0.0,0.0,6
+banda25,max5pct,AAPL,Banco,14,0,6,10369.5,419,46.912,98.0119,1.0,5.0,0
+banda25,max5pct,AAPL,Ancla,14,0,5,10166.5,2389,33.008,96.8013,5.0,25.0,9
+banda25,max5pct,AAPL,Swing v2,14,0,6,10361.5,1303,31.351,93.4065,22.0,110.0,8
+banda25,max5pct,AAPL,Swing v2.1,14,0,6,10143.0,1303,23.796,93.4065,20.0,100.0,7
+banda25,max5pct,AAPL,Swing v3,14,0,6,10185.5,1303,32.45,93.4065,22.0,110.0,7
+banda25,max5pct,AAPL,Swing v3.1,14,0,7,10255.5,1303,24.25,93.4065,20.0,100.0,7
+banda25,max5pct,AAPL,Ancla primer cierre,14,0,5,10166.5,2389,33.008,96.8013,5.0,25.0,9
+banda25,max5pct,AAPL,Ancla confirmada,14,0,5,10166.5,2389,33.008,96.8013,5.0,25.0,9
+banda25,max5pct,AAPL,Ancla reserva,14,0,5,10166.5,3209,33.008,69.6098,5.0,25.0,9
+banda25,max5pct,AAPL,Ancla escalonada,14,0,5,10166.5,2663,33.008,95.1344,5.0,25.0,9
+banda25,max5pct,AMD,No operar,9,0,0,10000,10000,0,0,0,0,7
+banda25,max5pct,AMD,Banco,9,0,7,6563,2183,73.49,92.4598,1,5,0
+banda25,max5pct,AMD,Ancla,9,0,6,9005,4824,50.453,70.7898,18,90,9
+banda25,max5pct,AMD,Swing v2,9,1,4,15095,2832,54.693,88.309,63,315,8
+banda25,max5pct,AMD,Swing v2.1,9,2,3,10187,2810,54.584,87.5902,57,285,8
+banda25,max5pct,AMD,Swing v3,9,1,4,16051,2832,54.693,88.309,63,315,8
+banda25,max5pct,AMD,Swing v3.1,9,2,3,10187,2810,54.584,87.5902,57,285,8
+banda25,max5pct,AMD,Ancla primer cierre,9,0,6,9005,4824,50.453,70.7898,18,90,9
+banda25,max5pct,AMD,Ancla confirmada,9,0,6,9005,4824,50.453,70.7898,18,90,9
+banda25,max5pct,AMD,Ancla reserva,9,0,6,9005,4824,50.453,70.7898,18,90,9
+banda25,max5pct,AMD,Ancla escalonada,9,0,6,9005,4824,50.453,70.7898,18,90,9
+banda25,max5pct,META,No operar,11,0,0,10000,10000,0,0,0,0,6
+banda25,max5pct,META,Banco,11,0,6,8571,3755,60.838,80.6523,1,5,0
+banda25,max5pct,META,Ancla,11,0,3,10704,5942,43.761,57.4018,8,40,10
+banda25,max5pct,META,Swing v2,11,0,5,10090,5068,35.603,67.3073,33,165,8
+banda25,max5pct,META,Swing v2.1,11,0,4,10247,5758,37.324,67.3073,24,120,7
+banda25,max5pct,META,Swing v3,11,0,5,10090,5477,35.603,67.3073,37,185,8
+banda25,max5pct,META,Swing v3.1,11,0,4,10247,6108,37.324,67.3073,24,120,8
+banda25,max5pct,META,Ancla primer cierre,11,0,3,10704,5942,43.761,57.4018,8,40,10
+banda25,max5pct,META,Ancla confirmada,11,0,3,10704,5942,43.761,57.4018,8,40,10
+banda25,max5pct,META,Ancla reserva,11,0,3,10704,5942,43.761,57.4018,8,40,10
+banda25,max5pct,META,Ancla escalonada,11,0,3,10704,5942,43.761,57.4018,8,40,10
+banda25,max5pct,NFLX,No operar,6,0,0,10000.0,10000,0.0,0,0.0,0.0,2
+banda25,max5pct,NFLX,Banco,6,0,2,12580.5,4091,55.812,69.0254,1.0,5.0,0
+banda25,max5pct,NFLX,Ancla,6,0,2,11479.0,6316,40.093,46.0091,5.5,27.5,2
+banda25,max5pct,NFLX,Swing v2,6,0,2,13778.5,5617,31.724,48.8132,45.0,225.0,4
+banda25,max5pct,NFLX,Swing v2.1,6,0,2,13876.0,6176,30.757,45.6107,36.0,180.0,4
+banda25,max5pct,NFLX,Swing v3,6,0,2,13778.5,5617,31.294,48.8132,45.0,225.0,4
+banda25,max5pct,NFLX,Swing v3.1,6,0,2,13876.0,6176,30.757,45.6107,36.0,180.0,4
+banda25,max5pct,NFLX,Ancla primer cierre,6,0,2,11479.0,6316,40.093,46.0091,5.5,27.5,2
+banda25,max5pct,NFLX,Ancla confirmada,6,0,2,11479.0,6316,40.093,46.0091,5.5,27.5,2
+banda25,max5pct,NFLX,Ancla reserva,6,0,2,11479.0,6316,40.093,46.0091,5.5,27.5,2
+banda25,max5pct,NFLX,Ancla escalonada,6,0,2,11479.0,6316,40.093,46.0091,5.5,27.5,2
+banda25,max5pct,TSLA,No operar,1,0,0,10000,10000,0,0,0,0,0
+banda25,max5pct,TSLA,Banco,1,0,0,13149,13149,53.289,53.289,1,5,0
+banda25,max5pct,TSLA,Ancla,1,0,0,17585,17585,22.41,22.4096,42,210,1
+banda25,max5pct,TSLA,Swing v2,1,0,1,9707,9707,41.681,41.6813,54,270,0
+banda25,max5pct,TSLA,Swing v2.1,1,0,0,12819,12819,33.907,33.9067,50,250,0
+banda25,max5pct,TSLA,Swing v3,1,0,1,9707,9707,41.681,41.6813,54,270,0
+banda25,max5pct,TSLA,Swing v3.1,1,0,0,12819,12819,33.907,33.9067,50,250,0
+banda25,max5pct,TSLA,Ancla primer cierre,1,0,0,17585,17585,22.41,22.4096,42,210,1
+banda25,max5pct,TSLA,Ancla confirmada,1,0,0,17585,17585,22.41,22.4096,42,210,1
+banda25,max5pct,TSLA,Ancla reserva,1,0,0,17585,17585,22.41,22.4096,42,210,1
+banda25,max5pct,TSLA,Ancla escalonada,1,0,0,17585,17585,22.41,22.4096,42,210,1
+banda50,todas,TOTAL,No operar,67,0,0,10000,10000,0,0,0,0,33
+banda50,todas,TOTAL,Banco,67,0,33,10253,842,31.291,98.1772,1,5,0
+banda50,todas,TOTAL,Ancla,67,0,27,10466,3694,19.733,95.9046,2,10,40
+banda50,todas,TOTAL,Swing v2,67,0,32,10000,6169,7.798,77.9795,10,50,34
+banda50,todas,TOTAL,Swing v2.1,67,0,30,10000,6345,6.791,78.1862,6,30,34
+banda50,todas,TOTAL,Swing v3,67,0,33,10000,6169,7.798,77.9795,10,50,34
+banda50,todas,TOTAL,Swing v3.1,67,0,30,10000,6345,6.791,78.1862,6,30,34
+banda50,todas,TOTAL,Ancla primer cierre,67,0,27,10466,3694,19.733,95.9046,2,10,40
+banda50,todas,TOTAL,Ancla confirmada,67,0,27,10466,3694,19.733,95.9046,2,10,40
+banda50,todas,TOTAL,Ancla reserva,67,0,27,10466,3497,19.733,69.9179,2,10,40
+banda50,todas,TOTAL,Ancla escalonada,67,0,27,10466,4938,19.733,95.4482,2,10,40
+banda50,todas,AAPL,No operar,16,0,0,10000.0,10000,0.0,0,0.0,0.0,7
+banda50,todas,AAPL,Banco,16,0,7,10466.0,4970,25.253,52.1351,1.0,5.0,0
+banda50,todas,AAPL,Ancla,16,0,6,11178.5,6497,14.018,36.09,1.5,7.5,10
+banda50,todas,AAPL,Swing v2,16,0,7,10000.0,7886,3.19,32.5395,4.0,20.0,8
+banda50,todas,AAPL,Swing v2.1,16,0,5,10000.0,8730,2.637,31.5407,2.0,10.0,8
+banda50,todas,AAPL,Swing v3,16,0,7,10000.0,7886,3.19,32.5395,4.0,20.0,8
+banda50,todas,AAPL,Swing v3.1,16,0,5,10000.0,8730,2.637,31.5407,2.0,10.0,8
+banda50,todas,AAPL,Ancla primer cierre,16,0,6,11178.5,6497,14.018,36.09,1.5,7.5,10
+banda50,todas,AAPL,Ancla confirmada,16,0,6,11178.5,6497,14.018,36.09,1.5,7.5,10
+banda50,todas,AAPL,Ancla reserva,16,0,6,11178.5,6497,14.018,36.09,1.5,7.5,10
+banda50,todas,AAPL,Ancla escalonada,16,0,6,11178.5,6497,14.018,36.09,1.5,7.5,10
+banda50,todas,AMD,No operar,19,0,0,10000,10000,0,0,0,0,10
+banda50,todas,AMD,Banco,19,0,10,9675,5171,38.542,66.4544,1,5,0
+banda50,todas,AMD,Ancla,19,0,8,10279,6692,23.715,44.7433,4,20,11
+banda50,todas,AMD,Swing v2,19,0,9,10236,6879,16.794,49.8024,26,130,10
+banda50,todas,AMD,Swing v2.1,19,0,9,10164,7048,13.43,49.8024,20,100,10
+banda50,todas,AMD,Swing v3,19,0,9,10236,6879,16.794,49.8024,26,130,10
+banda50,todas,AMD,Swing v3.1,19,0,9,10164,7048,13.43,49.8024,18,90,10
+banda50,todas,AMD,Ancla primer cierre,19,0,8,10279,6692,23.715,44.7433,4,20,11
+banda50,todas,AMD,Ancla confirmada,19,0,8,10279,6692,23.715,44.7433,4,20,11
+banda50,todas,AMD,Ancla reserva,19,0,8,10279,6692,23.715,44.7433,4,20,11
+banda50,todas,AMD,Ancla escalonada,19,0,8,10279,6692,23.715,44.7433,4,20,11
+banda50,todas,META,No operar,17,0,0,10000,10000,0,0,0,0,11
+banda50,todas,META,Banco,17,0,11,9331,2795,38.349,89.1905,1,5,0
+banda50,todas,META,Ancla,17,0,9,9775,4938,26.807,63.3917,2,10,12
+banda50,todas,META,Swing v2,17,0,10,9844,6169,6.176,77.9795,8,40,11
+banda50,todas,META,Swing v2.1,17,0,9,9917,6345,6.07,78.1862,6,30,11
+banda50,todas,META,Swing v3,17,0,10,9844,6169,6.176,77.9795,8,40,11
+banda50,todas,META,Swing v3.1,17,0,9,9917,6345,6.07,78.1862,6,30,11
+banda50,todas,META,Ancla primer cierre,17,0,9,9775,4938,26.807,63.3917,2,10,12
+banda50,todas,META,Ancla confirmada,17,0,9,9775,4938,26.807,63.3917,2,10,12
+banda50,todas,META,Ancla reserva,17,0,9,9775,4938,26.807,63.3917,2,10,12
+banda50,todas,META,Ancla escalonada,17,0,9,9775,4938,26.807,63.3917,2,10,12
+banda50,todas,NFLX,No operar,13,0,0,10000,10000,0,0,0,0,4
+banda50,todas,NFLX,Banco,13,0,4,13310,842,28.258,98.1772,1,5,0
+banda50,todas,NFLX,Ancla,13,0,3,10523,3694,12.451,95.9046,2,10,5
+banda50,todas,NFLX,Swing v2,13,0,5,10000,7664,4.016,67.3338,7,35,4
+banda50,todas,NFLX,Swing v2.1,13,0,6,10000,7664,4.016,67.3338,4,20,4
+banda50,todas,NFLX,Swing v3,13,0,6,10000,7664,4.016,67.3338,7,35,4
+banda50,todas,NFLX,Swing v3.1,13,0,6,10000,7664,4.016,67.3338,4,20,4
+banda50,todas,NFLX,Ancla primer cierre,13,0,3,10523,3694,12.451,95.9046,2,10,5
+banda50,todas,NFLX,Ancla confirmada,13,0,3,10523,3694,12.451,95.9046,2,10,5
+banda50,todas,NFLX,Ancla reserva,13,0,3,10523,3497,12.451,69.9179,2,10,5
+banda50,todas,NFLX,Ancla escalonada,13,0,3,10523,5873,12.451,95.4482,2,10,5
+banda50,todas,TSLA,No operar,2,0,0,10000.0,10000,0.0,0,0.0,0.0,1
+banda50,todas,TSLA,Banco,2,0,1,9946.5,8378,44.612,56.4737,1.0,5.0,0
+banda50,todas,TSLA,Ancla,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,todas,TSLA,Swing v2,2,0,1,11727.0,9598,19.381,26.9132,10.0,50.0,1
+banda50,todas,TSLA,Swing v2.1,2,0,1,11480.0,9104,19.357,26.9132,9.0,45.0,1
+banda50,todas,TSLA,Swing v3,2,0,1,11727.0,9598,19.381,26.9132,10.0,50.0,1
+banda50,todas,TSLA,Swing v3.1,2,0,1,11480.0,9104,19.357,26.9132,9.0,45.0,1
+banda50,todas,TSLA,Ancla primer cierre,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,todas,TSLA,Ancla confirmada,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,todas,TSLA,Ancla reserva,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,todas,TSLA,Ancla escalonada,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,2022-23,TOTAL,No operar,32,0,0,10000.0,10000,0.0,0,0.0,0.0,17
+banda50,2022-23,TOTAL,Banco,32,0,17,9455.0,842,28.817,98.1772,1.0,5.0,0
+banda50,2022-23,TOTAL,Ancla,32,0,15,10460.0,3694,18.885,95.9046,2.0,10.0,18
+banda50,2022-23,TOTAL,Swing v2,32,0,16,9980.5,6169,9.704,77.9795,9.0,45.0,16
+banda50,2022-23,TOTAL,Swing v2.1,32,0,16,9945.0,6345,7.867,78.1862,6.0,30.0,16
+banda50,2022-23,TOTAL,Swing v3,32,0,17,9876.0,6169,9.704,77.9795,9.0,45.0,16
+banda50,2022-23,TOTAL,Swing v3.1,32,0,16,9945.0,6345,7.867,78.1862,6.0,30.0,16
+banda50,2022-23,TOTAL,Ancla primer cierre,32,0,15,10460.0,3694,18.885,95.9046,2.0,10.0,18
+banda50,2022-23,TOTAL,Ancla confirmada,32,0,15,10460.0,3694,18.885,95.9046,2.0,10.0,18
+banda50,2022-23,TOTAL,Ancla reserva,32,0,15,10460.0,3497,18.885,69.9179,2.0,10.0,18
+banda50,2022-23,TOTAL,Ancla escalonada,32,0,15,10460.0,4938,18.885,95.4482,2.0,10.0,18
+banda50,2022-23,AAPL,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,4
+banda50,2022-23,AAPL,Banco,8,0,4,10025.0,4970,25.253,52.1351,1.0,5.0,0
+banda50,2022-23,AAPL,Ancla,8,0,4,10379.5,6497,13.958,36.09,1.5,7.5,5
+banda50,2022-23,AAPL,Swing v2,8,0,4,9980.5,7886,3.19,32.5395,4.0,20.0,4
+banda50,2022-23,AAPL,Swing v2.1,8,0,3,10000.0,8730,1.595,31.5407,1.0,5.0,4
+banda50,2022-23,AAPL,Swing v3,8,0,4,9980.5,7886,3.19,32.5395,4.0,20.0,4
+banda50,2022-23,AAPL,Swing v3.1,8,0,3,10000.0,8730,1.595,31.5407,1.0,5.0,4
+banda50,2022-23,AAPL,Ancla primer cierre,8,0,4,10379.5,6497,13.958,36.09,1.5,7.5,5
+banda50,2022-23,AAPL,Ancla confirmada,8,0,4,10379.5,6497,13.958,36.09,1.5,7.5,5
+banda50,2022-23,AAPL,Ancla reserva,8,0,4,10379.5,6497,13.958,36.09,1.5,7.5,5
+banda50,2022-23,AAPL,Ancla escalonada,8,0,4,10379.5,6497,13.958,36.09,1.5,7.5,5
+banda50,2022-23,AMD,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,4
+banda50,2022-23,AMD,Banco,8,0,4,10425.0,5171,35.834,65.1172,1.0,5.0,0
+banda50,2022-23,AMD,Ancla,8,0,4,10391.0,6692,21.401,44.52,4.5,22.5,4
+banda50,2022-23,AMD,Swing v2,8,0,4,10208.0,6879,11.307,49.8024,28.0,140.0,3
+banda50,2022-23,AMD,Swing v2.1,8,0,5,9688.5,7048,9.935,49.8024,18.0,90.0,3
+banda50,2022-23,AMD,Swing v3,8,0,4,10208.0,6879,11.307,49.8024,27.0,135.0,3
+banda50,2022-23,AMD,Swing v3.1,8,0,5,9688.5,7048,8.994,49.8024,18.0,90.0,3
+banda50,2022-23,AMD,Ancla primer cierre,8,0,4,10391.0,6692,21.401,44.52,4.5,22.5,4
+banda50,2022-23,AMD,Ancla confirmada,8,0,4,10391.0,6692,21.401,44.52,4.5,22.5,4
+banda50,2022-23,AMD,Ancla reserva,8,0,4,10391.0,6692,21.401,44.52,4.5,22.5,4
+banda50,2022-23,AMD,Ancla escalonada,8,0,4,10391.0,6692,21.401,44.52,4.5,22.5,4
+banda50,2022-23,META,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,5
+banda50,2022-23,META,Banco,8,0,5,9213.0,2795,30.931,89.1905,1.0,5.0,0
+banda50,2022-23,META,Ancla,8,0,4,10203.0,4938,20.529,63.3917,2.0,10.0,5
+banda50,2022-23,META,Swing v2,8,0,5,9613.0,6169,10.729,77.9795,9.0,45.0,5
+banda50,2022-23,META,Swing v2.1,8,0,4,9963.5,6345,8.101,78.1862,6.0,30.0,5
+banda50,2022-23,META,Swing v3,8,0,5,9613.0,6169,10.729,77.9795,9.0,45.0,5
+banda50,2022-23,META,Swing v3.1,8,0,4,9963.5,6345,8.101,78.1862,6.0,30.0,5
+banda50,2022-23,META,Ancla primer cierre,8,0,4,10203.0,4938,20.529,63.3917,2.0,10.0,5
+banda50,2022-23,META,Ancla confirmada,8,0,4,10203.0,4938,20.529,63.3917,2.0,10.0,5
+banda50,2022-23,META,Ancla reserva,8,0,4,10203.0,4938,20.529,63.3917,2.0,10.0,5
+banda50,2022-23,META,Ancla escalonada,8,0,4,10203.0,4938,20.529,63.3917,2.0,10.0,5
+banda50,2022-23,NFLX,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,4
+banda50,2022-23,NFLX,Banco,8,0,4,11692.0,842,33.933,98.1772,1.0,5.0,0
+banda50,2022-23,NFLX,Ancla,8,0,3,10460.0,3694,15.806,95.9046,3.0,15.0,4
+banda50,2022-23,NFLX,Swing v2,8,0,3,10000.0,7664,11.052,67.3338,8.5,42.5,4
+banda50,2022-23,NFLX,Swing v2.1,8,0,4,9945.0,7664,8.935,67.3338,3.0,15.0,4
+banda50,2022-23,NFLX,Swing v3,8,0,4,9853.5,7664,10.633,67.3338,8.5,42.5,4
+banda50,2022-23,NFLX,Swing v3.1,8,0,4,9945.0,7664,9.37,67.3338,3.0,15.0,4
+banda50,2022-23,NFLX,Ancla primer cierre,8,0,3,10460.0,3694,15.806,95.9046,3.0,15.0,4
+banda50,2022-23,NFLX,Ancla confirmada,8,0,3,10460.0,3694,15.806,95.9046,3.0,15.0,4
+banda50,2022-23,NFLX,Ancla reserva,8,0,3,10460.0,3497,15.806,69.9179,2.0,10.0,4
+banda50,2022-23,NFLX,Ancla escalonada,8,0,3,10460.0,5873,15.806,95.4482,3.0,15.0,4
+banda50,posterior,TOTAL,No operar,30,0,0,10000.0,10000,0.0,0,0.0,0.0,13
+banda50,posterior,TOTAL,Banco,30,0,13,10691.0,6269,30.774,66.4544,1.0,5.0,0
+banda50,posterior,TOTAL,Ancla,30,0,9,10745.5,7430,19.901,44.7433,2.0,10.0,18
+banda50,posterior,TOTAL,Swing v2,30,0,13,10000.0,8342,6.12,48.6138,9.0,45.0,15
+banda50,posterior,TOTAL,Swing v2.1,30,0,12,10000.0,8378,5.043,47.3049,7.0,35.0,15
+banda50,posterior,TOTAL,Swing v3,30,0,13,10000.0,8342,6.12,48.6138,9.0,45.0,15
+banda50,posterior,TOTAL,Swing v3.1,30,0,12,10000.0,8378,5.043,47.3049,7.0,35.0,15
+banda50,posterior,TOTAL,Ancla primer cierre,30,0,9,10745.5,7430,19.901,44.7433,2.0,10.0,18
+banda50,posterior,TOTAL,Ancla confirmada,30,0,9,10745.5,7430,19.901,44.7433,2.0,10.0,18
+banda50,posterior,TOTAL,Ancla reserva,30,0,9,10745.5,7430,19.901,44.7433,2.0,10.0,18
+banda50,posterior,TOTAL,Ancla escalonada,30,0,9,10745.5,7430,19.901,44.7433,2.0,10.0,18
+banda50,posterior,AAPL,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,3
+banda50,posterior,AAPL,Banco,8,0,3,10763.0,8731,24.284,31.2905,1.0,5.0,0
+banda50,posterior,AAPL,Ancla,8,0,2,11368.5,9211,14.6,22.823,1.5,7.5,5
+banda50,posterior,AAPL,Swing v2,8,0,3,10000.0,9684,3.386,12.1613,4.0,20.0,4
+banda50,posterior,AAPL,Swing v2.1,8,0,2,10000.0,9822,2.637,4.5161,3.0,15.0,4
+banda50,posterior,AAPL,Swing v3,8,0,3,10000.0,9684,3.386,12.1613,4.0,20.0,4
+banda50,posterior,AAPL,Swing v3.1,8,0,2,10000.0,9822,2.637,4.5161,3.0,15.0,4
+banda50,posterior,AAPL,Ancla primer cierre,8,0,2,11368.5,9211,14.6,22.823,1.5,7.5,5
+banda50,posterior,AAPL,Ancla confirmada,8,0,2,11368.5,9211,14.6,22.823,1.5,7.5,5
+banda50,posterior,AAPL,Ancla reserva,8,0,2,11368.5,9211,14.6,22.823,1.5,7.5,5
+banda50,posterior,AAPL,Ancla escalonada,8,0,2,11368.5,9211,14.6,22.823,1.5,7.5,5
+banda50,posterior,AMD,No operar,11,0,0,10000,10000,0,0,0,0,6
+banda50,posterior,AMD,Banco,11,0,6,9675,6269,43.632,66.4544,1,5,0
+banda50,posterior,AMD,Ancla,11,0,4,10279,7430,23.715,44.7433,4,20,7
+banda50,posterior,AMD,Swing v2,11,0,5,10236,8378,17.962,48.6138,26,130,7
+banda50,posterior,AMD,Swing v2.1,11,0,4,11047,8378,15.941,47.3049,24,120,7
+banda50,posterior,AMD,Swing v3,11,0,5,10236,8378,17.962,48.6138,26,130,7
+banda50,posterior,AMD,Swing v3.1,11,0,4,11047,8378,15.941,47.3049,24,120,7
+banda50,posterior,AMD,Ancla primer cierre,11,0,4,10279,7430,23.715,44.7433,4,20,7
+banda50,posterior,AMD,Ancla confirmada,11,0,4,10279,7430,23.715,44.7433,4,20,7
+banda50,posterior,AMD,Ancla reserva,11,0,4,10279,7430,23.715,44.7433,4,20,7
+banda50,posterior,AMD,Ancla escalonada,11,0,4,10279,7430,23.715,44.7433,4,20,7
+banda50,posterior,META,No operar,6,0,0,10000.0,10000,0.0,0,0.0,0.0,4
+banda50,posterior,META,Banco,6,0,4,9176.0,6899,41.266,46.7638,1.0,5.0,0
+banda50,posterior,META,Ancla,6,0,3,9453.5,7845,27.957,31.155,1.5,7.5,5
+banda50,posterior,META,Swing v2,6,0,3,9958.5,9342,5.793,8.0456,8.0,40.0,4
+banda50,posterior,META,Swing v2.1,6,0,4,9891.0,9713,5.414,6.7913,4.0,20.0,4
+banda50,posterior,META,Swing v3,6,0,3,9958.5,9342,5.793,8.0456,8.0,40.0,4
+banda50,posterior,META,Swing v3.1,6,0,4,9891.0,9713,5.414,6.7913,4.0,20.0,4
+banda50,posterior,META,Ancla primer cierre,6,0,3,9453.5,7845,27.957,31.155,1.5,7.5,5
+banda50,posterior,META,Ancla confirmada,6,0,3,9453.5,7845,27.957,31.155,1.5,7.5,5
+banda50,posterior,META,Ancla reserva,6,0,3,9453.5,7845,27.957,31.155,1.5,7.5,5
+banda50,posterior,META,Ancla escalonada,6,0,3,9453.5,7845,27.957,31.155,1.5,7.5,5
+banda50,posterior,NFLX,No operar,5,0,0,10000,10000,0,0,0,0,0
+banda50,posterior,NFLX,Banco,5,0,0,13310,10451,28.258,33.2265,1,5,0
+banda50,posterior,NFLX,Ancla,5,0,0,11388,10373,6.861,21.1537,2,10,1
+banda50,posterior,NFLX,Swing v2,5,0,2,10000,8342,3.799,17.4795,4,20,0
+banda50,posterior,NFLX,Swing v2.1,5,0,2,10000,8957,3.796,12.9966,4,20,0
+banda50,posterior,NFLX,Swing v3,5,0,2,10000,8342,3.799,17.4795,4,20,0
+banda50,posterior,NFLX,Swing v3.1,5,0,2,10000,8957,3.796,12.9966,4,20,0
+banda50,posterior,NFLX,Ancla primer cierre,5,0,0,11388,10373,6.861,21.1537,2,10,1
+banda50,posterior,NFLX,Ancla confirmada,5,0,0,11388,10373,6.861,21.1537,2,10,1
+banda50,posterior,NFLX,Ancla reserva,5,0,0,11388,10373,6.861,21.1537,2,10,1
+banda50,posterior,NFLX,Ancla escalonada,5,0,0,11388,10373,6.861,21.1537,2,10,1
+banda50,reserva,TOTAL,No operar,5,0,0,10000,10000,0,0,0,0,3
+banda50,reserva,TOTAL,Banco,5,0,3,9610,7775,38.349,56.4737,1,5,0
+banda50,reserva,TOTAL,Ancla,5,0,3,9775,8617,28.165,39.9502,2,10,4
+banda50,reserva,TOTAL,Swing v2,5,0,3,9844,9476,11.848,41.7353,10,50,3
+banda50,reserva,TOTAL,Swing v2.1,5,0,2,10242,9104,11.8,41.7353,8,40,3
+banda50,reserva,TOTAL,Swing v3,5,0,3,9844,9476,11.848,41.7353,10,50,3
+banda50,reserva,TOTAL,Swing v3.1,5,0,2,10242,9104,11.8,41.7353,8,40,3
+banda50,reserva,TOTAL,Ancla primer cierre,5,0,3,9775,8617,28.165,39.9502,2,10,4
+banda50,reserva,TOTAL,Ancla confirmada,5,0,3,9775,8617,28.165,39.9502,2,10,4
+banda50,reserva,TOTAL,Ancla reserva,5,0,3,9775,8617,28.165,39.9502,2,10,4
+banda50,reserva,TOTAL,Ancla escalonada,5,0,3,9775,8617,28.165,39.9502,2,10,4
+banda50,reserva,META,No operar,3,0,0,10000,10000,0,0,0,0,2
+banda50,reserva,META,Banco,3,0,2,9610,7775,38.349,56.26,1,5,0
+banda50,reserva,META,Ancla,3,0,2,9775,8617,28.165,39.9502,1,5,2
+banda50,reserva,META,Swing v2,3,0,2,9844,9476,6.989,41.7353,6,30,2
+banda50,reserva,META,Swing v2.1,3,0,1,10242,9476,6.989,41.7353,4,20,2
+banda50,reserva,META,Swing v3,3,0,2,9844,9476,6.989,41.7353,6,30,2
+banda50,reserva,META,Swing v3.1,3,0,1,10242,9476,6.989,41.7353,4,20,2
+banda50,reserva,META,Ancla primer cierre,3,0,2,9775,8617,28.165,39.9502,1,5,2
+banda50,reserva,META,Ancla confirmada,3,0,2,9775,8617,28.165,39.9502,1,5,2
+banda50,reserva,META,Ancla reserva,3,0,2,9775,8617,28.165,39.9502,1,5,2
+banda50,reserva,META,Ancla escalonada,3,0,2,9775,8617,28.165,39.9502,1,5,2
+banda50,reserva,TSLA,No operar,2,0,0,10000.0,10000,0.0,0,0.0,0.0,1
+banda50,reserva,TSLA,Banco,2,0,1,9946.5,8378,44.612,56.4737,1.0,5.0,0
+banda50,reserva,TSLA,Ancla,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,reserva,TSLA,Swing v2,2,0,1,11727.0,9598,19.381,26.9132,10.0,50.0,1
+banda50,reserva,TSLA,Swing v2.1,2,0,1,11480.0,9104,19.357,26.9132,9.0,45.0,1
+banda50,reserva,TSLA,Swing v3,2,0,1,11727.0,9598,19.381,26.9132,10.0,50.0,1
+banda50,reserva,TSLA,Swing v3.1,2,0,1,11480.0,9104,19.357,26.9132,9.0,45.0,1
+banda50,reserva,TSLA,Ancla primer cierre,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,reserva,TSLA,Ancla confirmada,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,reserva,TSLA,Ancla reserva,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,reserva,TSLA,Ancla escalonada,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,max5pct,TOTAL,No operar,61,0,0,10000,10000,0,0,0,0,32
+banda50,max5pct,TOTAL,Banco,61,0,32,9995,2795,32.75,89.1905,1,5,0
+banda50,max5pct,TOTAL,Ancla,61,0,26,10373,4938,20.467,63.3917,2,10,39
+banda50,max5pct,TOTAL,Swing v2,61,0,28,10000,6169,6.549,77.9795,8,40,33
+banda50,max5pct,TOTAL,Swing v2.1,61,0,28,10000,6345,6.07,78.1862,6,30,33
+banda50,max5pct,TOTAL,Swing v3,61,0,29,10000,6169,6.549,77.9795,8,40,33
+banda50,max5pct,TOTAL,Swing v3.1,61,0,28,10000,6345,6.07,78.1862,6,30,33
+banda50,max5pct,TOTAL,Ancla primer cierre,61,0,26,10373,4938,20.467,63.3917,2,10,39
+banda50,max5pct,TOTAL,Ancla confirmada,61,0,26,10373,4938,20.467,63.3917,2,10,39
+banda50,max5pct,TOTAL,Ancla reserva,61,0,26,10373,4938,20.467,63.3917,2,10,39
+banda50,max5pct,TOTAL,Ancla escalonada,61,0,26,10373,4938,20.467,63.3917,2,10,39
+banda50,max5pct,AAPL,No operar,16,0,0,10000.0,10000,0.0,0,0.0,0.0,7
+banda50,max5pct,AAPL,Banco,16,0,7,10466.0,4970,25.253,52.1351,1.0,5.0,0
+banda50,max5pct,AAPL,Ancla,16,0,6,11178.5,6497,14.018,36.09,1.5,7.5,10
+banda50,max5pct,AAPL,Swing v2,16,0,7,10000.0,7886,3.19,32.5395,4.0,20.0,8
+banda50,max5pct,AAPL,Swing v2.1,16,0,5,10000.0,8730,2.637,31.5407,2.0,10.0,8
+banda50,max5pct,AAPL,Swing v3,16,0,7,10000.0,7886,3.19,32.5395,4.0,20.0,8
+banda50,max5pct,AAPL,Swing v3.1,16,0,5,10000.0,8730,2.637,31.5407,2.0,10.0,8
+banda50,max5pct,AAPL,Ancla primer cierre,16,0,6,11178.5,6497,14.018,36.09,1.5,7.5,10
+banda50,max5pct,AAPL,Ancla confirmada,16,0,6,11178.5,6497,14.018,36.09,1.5,7.5,10
+banda50,max5pct,AAPL,Ancla reserva,16,0,6,11178.5,6497,14.018,36.09,1.5,7.5,10
+banda50,max5pct,AAPL,Ancla escalonada,16,0,6,11178.5,6497,14.018,36.09,1.5,7.5,10
+banda50,max5pct,AMD,No operar,15,0,0,10000,10000,0,0,0,0,10
+banda50,max5pct,AMD,Banco,15,0,10,8219,5171,47.464,66.4544,1,5,0
+banda50,max5pct,AMD,Ancla,15,0,8,9616,6692,24.833,44.7433,4,20,11
+banda50,max5pct,AMD,Swing v2,15,0,7,10236,6879,18.249,49.8024,26,130,10
+banda50,max5pct,AMD,Swing v2.1,15,0,8,9759,7048,16.794,49.8024,22,110,10
+banda50,max5pct,AMD,Swing v3,15,0,7,10236,6879,18.249,49.8024,26,130,10
+banda50,max5pct,AMD,Swing v3.1,15,0,8,9759,7048,16.794,49.8024,22,110,10
+banda50,max5pct,AMD,Ancla primer cierre,15,0,8,9616,6692,24.833,44.7433,4,20,11
+banda50,max5pct,AMD,Ancla confirmada,15,0,8,9616,6692,24.833,44.7433,4,20,11
+banda50,max5pct,AMD,Ancla reserva,15,0,8,9616,6692,24.833,44.7433,4,20,11
+banda50,max5pct,AMD,Ancla escalonada,15,0,8,9616,6692,24.833,44.7433,4,20,11
+banda50,max5pct,META,No operar,16,0,0,10000.0,10000,0.0,0,0.0,0.0,11
+banda50,max5pct,META,Banco,16,0,11,9213.0,2795,38.734,89.1905,1.0,5.0,0
+banda50,max5pct,META,Ancla,16,0,9,9627.5,4938,27.486,63.3917,2.0,10.0,12
+banda50,max5pct,META,Swing v2,16,0,9,9880.5,6169,6.172,77.9795,7.0,35.0,11
+banda50,max5pct,META,Swing v2.1,16,0,9,9891.0,6345,5.793,78.1862,5.0,25.0,11
+banda50,max5pct,META,Swing v3,16,0,9,9880.5,6169,6.172,77.9795,7.0,35.0,11
+banda50,max5pct,META,Swing v3.1,16,0,9,9891.0,6345,5.793,78.1862,5.0,25.0,11
+banda50,max5pct,META,Ancla primer cierre,16,0,9,9627.5,4938,27.486,63.3917,2.0,10.0,12
+banda50,max5pct,META,Ancla confirmada,16,0,9,9627.5,4938,27.486,63.3917,2.0,10.0,12
+banda50,max5pct,META,Ancla reserva,16,0,9,9627.5,4938,27.486,63.3917,2.0,10.0,12
+banda50,max5pct,META,Ancla escalonada,16,0,9,9627.5,4938,27.486,63.3917,2.0,10.0,12
+banda50,max5pct,NFLX,No operar,12,0,0,10000.0,10000,0.0,0,0.0,0.0,3
+banda50,max5pct,NFLX,Banco,12,0,3,13577.5,4082,27.835,76.69,1.0,5.0,0
+banda50,max5pct,NFLX,Ancla,12,0,2,10751.5,5873,12.081,54.1537,2.0,10.0,4
+banda50,max5pct,NFLX,Swing v2,12,0,4,10000.0,7710,3.908,67.3338,8.5,42.5,3
+banda50,max5pct,NFLX,Swing v2.1,12,0,5,10000.0,7710,3.906,67.3338,4.0,20.0,3
+banda50,max5pct,NFLX,Swing v3,12,0,5,10000.0,7710,3.908,67.3338,8.5,42.5,3
+banda50,max5pct,NFLX,Swing v3.1,12,0,5,10000.0,7710,3.906,67.3338,4.0,20.0,3
+banda50,max5pct,NFLX,Ancla primer cierre,12,0,2,10751.5,5873,12.081,54.1537,2.0,10.0,4
+banda50,max5pct,NFLX,Ancla confirmada,12,0,2,10751.5,5873,12.081,54.1537,2.0,10.0,4
+banda50,max5pct,NFLX,Ancla reserva,12,0,2,10751.5,5873,12.081,54.1537,2.0,10.0,4
+banda50,max5pct,NFLX,Ancla escalonada,12,0,2,10751.5,5873,12.081,54.1537,2.0,10.0,4
+banda50,max5pct,TSLA,No operar,2,0,0,10000.0,10000,0.0,0,0.0,0.0,1
+banda50,max5pct,TSLA,Banco,2,0,1,9946.5,8378,44.612,56.4737,1.0,5.0,0
+banda50,max5pct,TSLA,Ancla,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,max5pct,TSLA,Swing v2,2,0,1,11727.0,9598,19.381,26.9132,10.0,50.0,1
+banda50,max5pct,TSLA,Swing v2.1,2,0,1,11480.0,9104,19.357,26.9132,9.0,45.0,1
+banda50,max5pct,TSLA,Swing v3,2,0,1,11727.0,9598,19.381,26.9132,10.0,50.0,1
+banda50,max5pct,TSLA,Swing v3.1,2,0,1,11480.0,9104,19.357,26.9132,9.0,45.0,1
+banda50,max5pct,TSLA,Ancla primer cierre,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,max5pct,TSLA,Ancla confirmada,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,max5pct,TSLA,Ancla reserva,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+banda50,max5pct,TSLA,Ancla escalonada,2,0,1,10658.0,9094,27.412,38.5903,3.0,15.0,2
+extremos100,todas,TOTAL,No operar,67,0,0,10000,10000,0,0,0,0,31
+extremos100,todas,TOTAL,Banco,67,5,31,10481,4301,59.243,60.7623,1,5,0
+extremos100,todas,TOTAL,Ancla,67,0,26,10797,5963,35.94,46.1087,8,40,38
+extremos100,todas,TOTAL,Swing v2,67,0,33,10010,4760,24.22,62.0861,44,220,31
+extremos100,todas,TOTAL,Swing v2.1,67,0,33,10116,4831,20.98,63.594,32,160,29
+extremos100,todas,TOTAL,Swing v3,67,0,33,10010,4693,24.073,64.4145,45,225,32
+extremos100,todas,TOTAL,Swing v3.1,67,0,35,9925,4610,20.448,65.3521,32,160,28
+extremos100,todas,TOTAL,Ancla primer cierre,67,0,26,10797,5963,35.94,46.1087,8,40,38
+extremos100,todas,TOTAL,Ancla confirmada,67,0,26,10797,5963,35.94,46.1087,8,40,38
+extremos100,todas,TOTAL,Ancla reserva,67,0,26,10797,5963,35.94,46.1087,8,40,38
+extremos100,todas,TOTAL,Ancla escalonada,67,0,26,10797,5963,35.94,46.1087,8,40,38
+extremos100,todas,AAPL,No operar,16,0,0,10000.0,10000,0.0,0,0.0,0.0,6
+extremos100,todas,AAPL,Banco,16,1,6,11234.0,4301,54.344,60.7623,1.0,5.0,0
+extremos100,todas,AAPL,Ancla,16,0,5,11051.5,5963,34.079,46.1087,10.0,50.0,7
+extremos100,todas,AAPL,Swing v2,16,0,8,10040.0,5009,25.985,62.0861,50.0,250.0,6
+extremos100,todas,AAPL,Swing v2.1,16,0,9,9881.5,4831,25.171,63.594,35.0,175.0,6
+extremos100,todas,AAPL,Swing v3,16,0,7,10217.0,4693,24.006,64.4145,51.0,255.0,6
+extremos100,todas,AAPL,Swing v3.1,16,0,9,9838.5,4610,24.726,65.3521,35.0,175.0,6
+extremos100,todas,AAPL,Ancla primer cierre,16,0,5,11051.5,5963,34.079,46.1087,10.0,50.0,7
+extremos100,todas,AAPL,Ancla confirmada,16,0,5,11051.5,5963,34.079,46.1087,10.0,50.0,7
+extremos100,todas,AAPL,Ancla reserva,16,0,5,11051.5,5963,34.079,46.1087,10.0,50.0,7
+extremos100,todas,AAPL,Ancla escalonada,16,0,5,11051.5,5963,34.079,46.1087,10.0,50.0,7
+extremos100,todas,AMD,No operar,19,0,0,10000,10000,0,0,0,0,10
+extremos100,todas,AMD,Banco,19,2,10,9491,5487,59.243,60.525,1,5,0
+extremos100,todas,AMD,Ancla,19,0,7,10454,7216,27.288,42.7106,11,55,13
+extremos100,todas,AMD,Swing v2,19,0,11,9794,4760,20.61,61.0104,45,225,8
+extremos100,todas,AMD,Swing v2.1,19,0,8,10541,6955,18.436,43.9717,38,190,10
+extremos100,todas,AMD,Swing v3,19,0,11,9832,4760,19.65,61.0104,46,230,9
+extremos100,todas,AMD,Swing v3.1,19,0,8,10174,6955,18.436,43.9717,40,200,9
+extremos100,todas,AMD,Ancla primer cierre,19,0,7,10454,7216,27.288,42.7106,11,55,13
+extremos100,todas,AMD,Ancla confirmada,19,0,7,10454,7216,27.288,42.7106,11,55,13
+extremos100,todas,AMD,Ancla reserva,19,0,7,10454,7216,27.288,42.7106,11,55,13
+extremos100,todas,AMD,Ancla escalonada,19,0,7,10454,7216,27.288,42.7106,11,55,13
+extremos100,todas,META,No operar,17,0,0,10000,10000,0,0,0,0,10
+extremos100,todas,META,Banco,17,1,10,8270,4355,60.245,60.7578,1,5,0
+extremos100,todas,META,Ancla,17,0,9,9824,6065,39.452,43.9745,7,35,13
+extremos100,todas,META,Swing v2,17,0,6,10639,7960,24.533,42.5048,44,220,12
+extremos100,todas,META,Swing v2.1,17,0,8,10389,7355,22.07,50.3932,32,160,8
+extremos100,todas,META,Swing v3,17,0,7,10639,7960,24.533,42.5048,42,210,12
+extremos100,todas,META,Swing v3.1,17,0,10,9421,7355,25.07,50.3932,32,160,8
+extremos100,todas,META,Ancla primer cierre,17,0,9,9824,6065,39.452,43.9745,7,35,13
+extremos100,todas,META,Ancla confirmada,17,0,9,9824,6065,39.452,43.9745,7,35,13
+extremos100,todas,META,Ancla reserva,17,0,9,9824,6065,39.452,43.9745,7,35,13
+extremos100,todas,META,Ancla escalonada,17,0,9,9824,6065,39.452,43.9745,7,35,13
+extremos100,todas,NFLX,No operar,13,0,0,10000,10000,0,0,0,0,4
+extremos100,todas,NFLX,Banco,13,1,4,17645,4995,48.537,60.464,1,5,0
+extremos100,todas,NFLX,Ancla,13,0,4,10817,6467,29.43,42.5515,4,20,4
+extremos100,todas,NFLX,Swing v2,13,0,8,9697,7125,24.639,51.4582,38,190,4
+extremos100,todas,NFLX,Swing v2.1,13,0,7,9845,7140,12.93,41.717,23,115,4
+extremos100,todas,NFLX,Swing v3,13,0,8,9697,7125,24.073,50.8384,40,200,4
+extremos100,todas,NFLX,Swing v3.1,13,0,7,9845,7140,12.93,41.1641,23,115,4
+extremos100,todas,NFLX,Ancla primer cierre,13,0,4,10817,6467,29.43,42.5515,4,20,4
+extremos100,todas,NFLX,Ancla confirmada,13,0,4,10817,6467,29.43,42.5515,4,20,4
+extremos100,todas,NFLX,Ancla reserva,13,0,4,10817,6467,29.43,42.5515,4,20,4
+extremos100,todas,NFLX,Ancla escalonada,13,0,4,10817,6467,29.43,42.5515,4,20,4
+extremos100,todas,TSLA,No operar,2,0,0,10000.0,10000,0.0,0,0.0,0.0,1
+extremos100,todas,TSLA,Banco,2,0,1,11007.0,8275,59.374,60.3406,1.0,5.0,0
+extremos100,todas,TSLA,Ancla,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,todas,TSLA,Swing v2,2,0,0,11295.0,10307,21.68,32.3284,57.5,287.5,1
+extremos100,todas,TSLA,Swing v2.1,2,0,1,10873.5,9925,24.051,37.0705,52.5,262.5,1
+extremos100,todas,TSLA,Swing v3,2,0,0,11295.0,10307,21.68,32.3284,57.5,287.5,1
+extremos100,todas,TSLA,Swing v3.1,2,0,1,10549.5,9925,24.051,37.0705,51.5,257.5,1
+extremos100,todas,TSLA,Ancla primer cierre,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,todas,TSLA,Ancla confirmada,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,todas,TSLA,Ancla reserva,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,todas,TSLA,Ancla escalonada,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,2022-23,TOTAL,No operar,32,0,0,10000.0,10000,0.0,0,0.0,0.0,17
+extremos100,2022-23,TOTAL,Banco,32,2,17,8973.5,4301,59.483,60.5765,1.0,5.0,0
+extremos100,2022-23,TOTAL,Ancla,32,0,16,9962.0,5963,34.538,46.1087,6.0,30.0,16
+extremos100,2022-23,TOTAL,Swing v2,32,0,15,10073.5,5009,24.606,62.0861,42.0,210.0,17
+extremos100,2022-23,TOTAL,Swing v2.1,32,0,16,9997.5,4831,21.37,63.594,28.0,140.0,15
+extremos100,2022-23,TOTAL,Swing v3,32,0,16,10040.0,4693,24.323,64.4145,41.0,205.0,17
+extremos100,2022-23,TOTAL,Swing v3.1,32,0,17,9892.5,4610,20.714,65.3521,29.0,145.0,14
+extremos100,2022-23,TOTAL,Ancla primer cierre,32,0,16,9962.0,5963,34.538,46.1087,6.0,30.0,16
+extremos100,2022-23,TOTAL,Ancla confirmada,32,0,16,9962.0,5963,34.538,46.1087,6.0,30.0,16
+extremos100,2022-23,TOTAL,Ancla reserva,32,0,16,9962.0,5963,34.538,46.1087,6.0,30.0,16
+extremos100,2022-23,TOTAL,Ancla escalonada,32,0,16,9962.0,5963,34.538,46.1087,6.0,30.0,16
+extremos100,2022-23,AAPL,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,4
+extremos100,2022-23,AAPL,Banco,8,1,4,10340.0,4301,54.344,60.5525,1.0,5.0,0
+extremos100,2022-23,AAPL,Ancla,8,0,4,10147.0,5963,33.88,46.1087,6.0,30.0,3
+extremos100,2022-23,AAPL,Swing v2,8,0,4,9170.0,5009,32.257,62.0861,49.0,245.0,4
+extremos100,2022-23,AAPL,Swing v2.1,8,0,6,9160.0,4831,29.462,63.594,29.0,145.0,3
+extremos100,2022-23,AAPL,Swing v3,8,0,4,9340.5,4693,32.257,64.4145,49.0,245.0,4
+extremos100,2022-23,AAPL,Swing v3.1,8,0,5,9160.0,4610,29.824,65.3521,30.0,150.0,3
+extremos100,2022-23,AAPL,Ancla primer cierre,8,0,4,10147.0,5963,33.88,46.1087,6.0,30.0,3
+extremos100,2022-23,AAPL,Ancla confirmada,8,0,4,10147.0,5963,33.88,46.1087,6.0,30.0,3
+extremos100,2022-23,AAPL,Ancla reserva,8,0,4,10147.0,5963,33.88,46.1087,6.0,30.0,3
+extremos100,2022-23,AAPL,Ancla escalonada,8,0,4,10147.0,5963,33.88,46.1087,6.0,30.0,3
+extremos100,2022-23,AMD,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,4
+extremos100,2022-23,AMD,Banco,8,0,4,10289.0,5513,50.794,60.525,1.0,5.0,0
+extremos100,2022-23,AMD,Ancla,8,0,3,10605.5,7216,24.735,41.3449,9.5,47.5,5
+extremos100,2022-23,AMD,Swing v2,8,0,5,9414.5,6190,24.44,41.6094,45.0,225.0,4
+extremos100,2022-23,AMD,Swing v2.1,8,0,3,10871.0,8481,22.376,28.08,34.0,170.0,5
+extremos100,2022-23,AMD,Swing v3,8,0,5,9614.5,6322,24.26,40.3517,47.0,235.0,4
+extremos100,2022-23,AMD,Swing v3.1,8,0,3,10957.5,8756,19.964,28.08,36.0,180.0,4
+extremos100,2022-23,AMD,Ancla primer cierre,8,0,3,10605.5,7216,24.735,41.3449,9.5,47.5,5
+extremos100,2022-23,AMD,Ancla confirmada,8,0,3,10605.5,7216,24.735,41.3449,9.5,47.5,5
+extremos100,2022-23,AMD,Ancla reserva,8,0,3,10605.5,7216,24.735,41.3449,9.5,47.5,5
+extremos100,2022-23,AMD,Ancla escalonada,8,0,3,10605.5,7216,24.735,41.3449,9.5,47.5,5
+extremos100,2022-23,META,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,5
+extremos100,2022-23,META,Banco,8,1,5,8097.5,4355,60.502,60.5765,1.0,5.0,0
+extremos100,2022-23,META,Ancla,8,0,5,9177.0,6065,40.939,42.8418,4.0,20.0,5
+extremos100,2022-23,META,Swing v2,8,0,1,10778.0,8113,20.489,32.1451,41.0,205.0,5
+extremos100,2022-23,META,Swing v2.1,8,0,2,10877.0,7355,18.891,50.3932,30.0,150.0,3
+extremos100,2022-23,META,Swing v3,8,0,2,10778.0,9076,20.489,35.9076,40.0,200.0,5
+extremos100,2022-23,META,Swing v3.1,8,0,4,10350.5,7355,21.019,50.3932,30.0,150.0,3
+extremos100,2022-23,META,Ancla primer cierre,8,0,5,9177.0,6065,40.939,42.8418,4.0,20.0,5
+extremos100,2022-23,META,Ancla confirmada,8,0,5,9177.0,6065,40.939,42.8418,4.0,20.0,5
+extremos100,2022-23,META,Ancla reserva,8,0,5,9177.0,6065,40.939,42.8418,4.0,20.0,5
+extremos100,2022-23,META,Ancla escalonada,8,0,5,9177.0,6065,40.939,42.8418,4.0,20.0,5
+extremos100,2022-23,NFLX,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,4
+extremos100,2022-23,NFLX,Banco,8,0,4,13953.5,4995,52.172,60.464,1.0,5.0,0
+extremos100,2022-23,NFLX,Ancla,8,0,4,9878.5,6467,28.315,42.5515,3.0,15.0,3
+extremos100,2022-23,NFLX,Swing v2,8,0,5,9833.0,7460,24.429,44.6106,36.0,180.0,4
+extremos100,2022-23,NFLX,Swing v2.1,8,0,5,9721.5,8092,15.569,38.932,22.0,110.0,4
+extremos100,2022-23,NFLX,Swing v3,8,0,5,9833.0,7745,23.71,44.6106,37.0,185.0,4
+extremos100,2022-23,NFLX,Swing v3.1,8,0,5,9721.5,8397,15.569,38.932,22.0,110.0,4
+extremos100,2022-23,NFLX,Ancla primer cierre,8,0,4,9878.5,6467,28.315,42.5515,3.0,15.0,3
+extremos100,2022-23,NFLX,Ancla confirmada,8,0,4,9878.5,6467,28.315,42.5515,3.0,15.0,3
+extremos100,2022-23,NFLX,Ancla reserva,8,0,4,9878.5,6467,28.315,42.5515,3.0,15.0,3
+extremos100,2022-23,NFLX,Ancla escalonada,8,0,4,9878.5,6467,28.315,42.5515,3.0,15.0,3
+extremos100,posterior,TOTAL,No operar,30,0,0,10000.0,10000,0.0,0,0.0,0.0,11
+extremos100,posterior,TOTAL,Banco,30,3,11,12249.0,5000,55.213,60.7623,1.0,5.0,0
+extremos100,posterior,TOTAL,Ancla,30,0,7,11325.5,7255,34.809,45.9017,10.0,50.0,18
+extremos100,posterior,TOTAL,Swing v2,30,0,16,9963.0,4760,22.62,61.0104,43.5,217.5,11
+extremos100,posterior,TOTAL,Swing v2.1,30,0,14,10151.5,5937,18.84,57.5622,33.5,167.5,12
+extremos100,posterior,TOTAL,Swing v3,30,0,15,9972.0,4760,22.62,61.0104,43.5,217.5,12
+extremos100,posterior,TOTAL,Swing v3.1,30,0,15,10007.5,6932,18.84,57.5622,35.5,177.5,12
+extremos100,posterior,TOTAL,Ancla primer cierre,30,0,7,11325.5,7255,34.809,45.9017,10.0,50.0,18
+extremos100,posterior,TOTAL,Ancla confirmada,30,0,7,11325.5,7255,34.809,45.9017,10.0,50.0,18
+extremos100,posterior,TOTAL,Ancla reserva,30,0,7,11325.5,7255,34.809,45.9017,10.0,50.0,18
+extremos100,posterior,TOTAL,Ancla escalonada,30,0,7,11325.5,7255,34.809,45.9017,10.0,50.0,18
+extremos100,posterior,AAPL,No operar,8,0,0,10000.0,10000,0.0,0,0.0,0.0,2
+extremos100,posterior,AAPL,Banco,8,0,2,13241.0,6539,52.65,60.7623,1.0,5.0,0
+extremos100,posterior,AAPL,Ancla,8,0,1,12059.0,7965,34.079,45.9017,13.0,65.0,4
+extremos100,posterior,AAPL,Swing v2,8,0,4,10102.0,6981,23.411,57.5477,50.0,250.0,2
+extremos100,posterior,AAPL,Swing v2.1,8,0,3,10234.0,5937,21.75,57.5622,41.0,205.0,3
+extremos100,posterior,AAPL,Swing v3,8,0,3,10395.5,7403,23.411,57.5477,51.0,255.0,2
+extremos100,posterior,AAPL,Swing v3.1,8,0,4,10090.0,6932,21.75,57.5622,41.0,205.0,3
+extremos100,posterior,AAPL,Ancla primer cierre,8,0,1,12059.0,7965,34.079,45.9017,13.0,65.0,4
+extremos100,posterior,AAPL,Ancla confirmada,8,0,1,12059.0,7965,34.079,45.9017,13.0,65.0,4
+extremos100,posterior,AAPL,Ancla reserva,8,0,1,12059.0,7965,34.079,45.9017,13.0,65.0,4
+extremos100,posterior,AAPL,Ancla escalonada,8,0,1,12059.0,7965,34.079,45.9017,13.0,65.0,4
+extremos100,posterior,AMD,No operar,11,0,0,10000,10000,0,0,0,0,6
+extremos100,posterior,AMD,Banco,11,2,6,9491,5487,59.243,60.4089,1,5,0
+extremos100,posterior,AMD,Ancla,11,0,4,10454,7255,29.755,42.7106,11,55,8
+extremos100,posterior,AMD,Swing v2,11,0,6,9813,4760,18.445,61.0104,45,225,4
+extremos100,posterior,AMD,Swing v2.1,11,0,5,10116,6955,18.392,43.9717,38,190,5
+extremos100,posterior,AMD,Swing v3,11,0,6,9934,4760,16.418,61.0104,45,225,5
+extremos100,posterior,AMD,Swing v3.1,11,0,5,10116,6955,18.392,43.9717,40,200,5
+extremos100,posterior,AMD,Ancla primer cierre,11,0,4,10454,7255,29.755,42.7106,11,55,8
+extremos100,posterior,AMD,Ancla confirmada,11,0,4,10454,7255,29.755,42.7106,11,55,8
+extremos100,posterior,AMD,Ancla reserva,11,0,4,10454,7255,29.755,42.7106,11,55,8
+extremos100,posterior,AMD,Ancla escalonada,11,0,4,10454,7255,29.755,42.7106,11,55,8
+extremos100,posterior,META,No operar,6,0,0,10000.0,10000,0.0,0,0.0,0.0,3
+extremos100,posterior,META,Banco,6,0,3,8801.0,5000,59.911,60.7578,1.0,5.0,0
+extremos100,posterior,META,Ancla,6,0,2,11021.5,7955,36.962,42.4257,6.0,30.0,5
+extremos100,posterior,META,Swing v2,6,0,3,10679.0,8323,22.498,34.9308,41.0,205.0,5
+extremos100,posterior,META,Swing v2.1,6,0,4,9007.0,7973,20.805,45.6408,31.0,155.0,4
+extremos100,posterior,META,Swing v3,6,0,3,10720.0,8323,22.288,34.9308,41.0,205.0,5
+extremos100,posterior,META,Swing v3.1,6,0,4,9047.5,7666,20.806,45.6408,30.0,150.0,4
+extremos100,posterior,META,Ancla primer cierre,6,0,2,11021.5,7955,36.962,42.4257,6.0,30.0,5
+extremos100,posterior,META,Ancla confirmada,6,0,2,11021.5,7955,36.962,42.4257,6.0,30.0,5
+extremos100,posterior,META,Ancla reserva,6,0,2,11021.5,7955,36.962,42.4257,6.0,30.0,5
+extremos100,posterior,META,Ancla escalonada,6,0,2,11021.5,7955,36.962,42.4257,6.0,30.0,5
+extremos100,posterior,NFLX,No operar,5,0,0,10000,10000,0,0,0,0,0
+extremos100,posterior,NFLX,Banco,5,1,0,17645,10831,48.537,57.7022,1,5,0
+extremos100,posterior,NFLX,Ancla,5,0,0,12877,10500,29.43,36.7304,5,25,1
+extremos100,posterior,NFLX,Swing v2,5,0,3,7867,7125,35.087,51.4582,41,205,0
+extremos100,posterior,NFLX,Swing v2.1,5,0,2,10489,7140,8.423,41.717,23,115,0
+extremos100,posterior,NFLX,Swing v3,5,0,3,7867,7125,35.087,50.8384,41,205,0
+extremos100,posterior,NFLX,Swing v3.1,5,0,2,10489,7140,8.423,41.1641,23,115,0
+extremos100,posterior,NFLX,Ancla primer cierre,5,0,0,12877,10500,29.43,36.7304,5,25,1
+extremos100,posterior,NFLX,Ancla confirmada,5,0,0,12877,10500,29.43,36.7304,5,25,1
+extremos100,posterior,NFLX,Ancla reserva,5,0,0,12877,10500,29.43,36.7304,5,25,1
+extremos100,posterior,NFLX,Ancla escalonada,5,0,0,12877,10500,29.43,36.7304,5,25,1
+extremos100,reserva,TOTAL,No operar,5,0,0,10000,10000,0,0,0,0,3
+extremos100,reserva,TOTAL,Banco,5,0,3,9605,6068,60.245,60.5515,1,5,0
+extremos100,reserva,TOTAL,Ancla,5,0,3,9653,8829,40.654,43.9745,18,90,4
+extremos100,reserva,TOTAL,Swing v2,5,0,2,10307,7960,32.328,42.5048,48,240,3
+extremos100,reserva,TOTAL,Swing v2.1,5,0,3,9925,8605,33.801,37.0705,44,220,2
+extremos100,reserva,TOTAL,Swing v3,5,0,2,10307,7960,32.328,42.5048,48,240,3
+extremos100,reserva,TOTAL,Swing v3.1,5,0,3,9925,8605,33.801,37.0705,44,220,2
+extremos100,reserva,TOTAL,Ancla primer cierre,5,0,3,9653,8829,40.654,43.9745,18,90,4
+extremos100,reserva,TOTAL,Ancla confirmada,5,0,3,9653,8829,40.654,43.9745,18,90,4
+extremos100,reserva,TOTAL,Ancla reserva,5,0,3,9653,8829,40.654,43.9745,18,90,4
+extremos100,reserva,TOTAL,Ancla escalonada,5,0,3,9653,8829,40.654,43.9745,18,90,4
+extremos100,reserva,META,No operar,3,0,0,10000,10000,0,0,0,0,2
+extremos100,reserva,META,Banco,3,0,2,9605,6068,60.245,60.5515,1,5,0
+extremos100,reserva,META,Ancla,3,0,2,9653,9581,40.654,43.9745,18,90,3
+extremos100,reserva,META,Swing v2,3,0,2,8454,7960,35.061,42.5048,48,240,2
+extremos100,reserva,META,Swing v2.1,3,0,2,9388,8605,33.801,34.61,42,210,1
+extremos100,reserva,META,Swing v3,3,0,2,8454,7960,35.061,42.5048,48,240,2
+extremos100,reserva,META,Swing v3.1,3,0,2,9388,8605,33.801,34.61,42,210,1
+extremos100,reserva,META,Ancla primer cierre,3,0,2,9653,9581,40.654,43.9745,18,90,3
+extremos100,reserva,META,Ancla confirmada,3,0,2,9653,9581,40.654,43.9745,18,90,3
+extremos100,reserva,META,Ancla reserva,3,0,2,9653,9581,40.654,43.9745,18,90,3
+extremos100,reserva,META,Ancla escalonada,3,0,2,9653,9581,40.654,43.9745,18,90,3
+extremos100,reserva,TSLA,No operar,2,0,0,10000.0,10000,0.0,0,0.0,0.0,1
+extremos100,reserva,TSLA,Banco,2,0,1,11007.0,8275,59.374,60.3406,1.0,5.0,0
+extremos100,reserva,TSLA,Ancla,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,reserva,TSLA,Swing v2,2,0,0,11295.0,10307,21.68,32.3284,57.5,287.5,1
+extremos100,reserva,TSLA,Swing v2.1,2,0,1,10873.5,9925,24.051,37.0705,52.5,262.5,1
+extremos100,reserva,TSLA,Swing v3,2,0,0,11295.0,10307,21.68,32.3284,57.5,287.5,1
+extremos100,reserva,TSLA,Swing v3.1,2,0,1,10549.5,9925,24.051,37.0705,51.5,257.5,1
+extremos100,reserva,TSLA,Ancla primer cierre,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,reserva,TSLA,Ancla confirmada,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,reserva,TSLA,Ancla reserva,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,reserva,TSLA,Ancla escalonada,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,max5pct,TOTAL,No operar,67,0,0,10000,10000,0,0,0,0,31
+extremos100,max5pct,TOTAL,Banco,67,5,31,10481,4301,59.243,60.7623,1,5,0
+extremos100,max5pct,TOTAL,Ancla,67,0,26,10797,5963,35.94,46.1087,8,40,38
+extremos100,max5pct,TOTAL,Swing v2,67,0,33,10010,4760,24.22,62.0861,44,220,31
+extremos100,max5pct,TOTAL,Swing v2.1,67,0,33,10116,4831,20.98,63.594,32,160,29
+extremos100,max5pct,TOTAL,Swing v3,67,0,33,10010,4693,24.073,64.4145,45,225,32
+extremos100,max5pct,TOTAL,Swing v3.1,67,0,35,9925,4610,20.448,65.3521,32,160,28
+extremos100,max5pct,TOTAL,Ancla primer cierre,67,0,26,10797,5963,35.94,46.1087,8,40,38
+extremos100,max5pct,TOTAL,Ancla confirmada,67,0,26,10797,5963,35.94,46.1087,8,40,38
+extremos100,max5pct,TOTAL,Ancla reserva,67,0,26,10797,5963,35.94,46.1087,8,40,38
+extremos100,max5pct,TOTAL,Ancla escalonada,67,0,26,10797,5963,35.94,46.1087,8,40,38
+extremos100,max5pct,AAPL,No operar,16,0,0,10000.0,10000,0.0,0,0.0,0.0,6
+extremos100,max5pct,AAPL,Banco,16,1,6,11234.0,4301,54.344,60.7623,1.0,5.0,0
+extremos100,max5pct,AAPL,Ancla,16,0,5,11051.5,5963,34.079,46.1087,10.0,50.0,7
+extremos100,max5pct,AAPL,Swing v2,16,0,8,10040.0,5009,25.985,62.0861,50.0,250.0,6
+extremos100,max5pct,AAPL,Swing v2.1,16,0,9,9881.5,4831,25.171,63.594,35.0,175.0,6
+extremos100,max5pct,AAPL,Swing v3,16,0,7,10217.0,4693,24.006,64.4145,51.0,255.0,6
+extremos100,max5pct,AAPL,Swing v3.1,16,0,9,9838.5,4610,24.726,65.3521,35.0,175.0,6
+extremos100,max5pct,AAPL,Ancla primer cierre,16,0,5,11051.5,5963,34.079,46.1087,10.0,50.0,7
+extremos100,max5pct,AAPL,Ancla confirmada,16,0,5,11051.5,5963,34.079,46.1087,10.0,50.0,7
+extremos100,max5pct,AAPL,Ancla reserva,16,0,5,11051.5,5963,34.079,46.1087,10.0,50.0,7
+extremos100,max5pct,AAPL,Ancla escalonada,16,0,5,11051.5,5963,34.079,46.1087,10.0,50.0,7
+extremos100,max5pct,AMD,No operar,19,0,0,10000,10000,0,0,0,0,10
+extremos100,max5pct,AMD,Banco,19,2,10,9491,5487,59.243,60.525,1,5,0
+extremos100,max5pct,AMD,Ancla,19,0,7,10454,7216,27.288,42.7106,11,55,13
+extremos100,max5pct,AMD,Swing v2,19,0,11,9794,4760,20.61,61.0104,45,225,8
+extremos100,max5pct,AMD,Swing v2.1,19,0,8,10541,6955,18.436,43.9717,38,190,10
+extremos100,max5pct,AMD,Swing v3,19,0,11,9832,4760,19.65,61.0104,46,230,9
+extremos100,max5pct,AMD,Swing v3.1,19,0,8,10174,6955,18.436,43.9717,40,200,9
+extremos100,max5pct,AMD,Ancla primer cierre,19,0,7,10454,7216,27.288,42.7106,11,55,13
+extremos100,max5pct,AMD,Ancla confirmada,19,0,7,10454,7216,27.288,42.7106,11,55,13
+extremos100,max5pct,AMD,Ancla reserva,19,0,7,10454,7216,27.288,42.7106,11,55,13
+extremos100,max5pct,AMD,Ancla escalonada,19,0,7,10454,7216,27.288,42.7106,11,55,13
+extremos100,max5pct,META,No operar,17,0,0,10000,10000,0,0,0,0,10
+extremos100,max5pct,META,Banco,17,1,10,8270,4355,60.245,60.7578,1,5,0
+extremos100,max5pct,META,Ancla,17,0,9,9824,6065,39.452,43.9745,7,35,13
+extremos100,max5pct,META,Swing v2,17,0,6,10639,7960,24.533,42.5048,44,220,12
+extremos100,max5pct,META,Swing v2.1,17,0,8,10389,7355,22.07,50.3932,32,160,8
+extremos100,max5pct,META,Swing v3,17,0,7,10639,7960,24.533,42.5048,42,210,12
+extremos100,max5pct,META,Swing v3.1,17,0,10,9421,7355,25.07,50.3932,32,160,8
+extremos100,max5pct,META,Ancla primer cierre,17,0,9,9824,6065,39.452,43.9745,7,35,13
+extremos100,max5pct,META,Ancla confirmada,17,0,9,9824,6065,39.452,43.9745,7,35,13
+extremos100,max5pct,META,Ancla reserva,17,0,9,9824,6065,39.452,43.9745,7,35,13
+extremos100,max5pct,META,Ancla escalonada,17,0,9,9824,6065,39.452,43.9745,7,35,13
+extremos100,max5pct,NFLX,No operar,13,0,0,10000,10000,0,0,0,0,4
+extremos100,max5pct,NFLX,Banco,13,1,4,17645,4995,48.537,60.464,1,5,0
+extremos100,max5pct,NFLX,Ancla,13,0,4,10817,6467,29.43,42.5515,4,20,4
+extremos100,max5pct,NFLX,Swing v2,13,0,8,9697,7125,24.639,51.4582,38,190,4
+extremos100,max5pct,NFLX,Swing v2.1,13,0,7,9845,7140,12.93,41.717,23,115,4
+extremos100,max5pct,NFLX,Swing v3,13,0,8,9697,7125,24.073,50.8384,40,200,4
+extremos100,max5pct,NFLX,Swing v3.1,13,0,7,9845,7140,12.93,41.1641,23,115,4
+extremos100,max5pct,NFLX,Ancla primer cierre,13,0,4,10817,6467,29.43,42.5515,4,20,4
+extremos100,max5pct,NFLX,Ancla confirmada,13,0,4,10817,6467,29.43,42.5515,4,20,4
+extremos100,max5pct,NFLX,Ancla reserva,13,0,4,10817,6467,29.43,42.5515,4,20,4
+extremos100,max5pct,NFLX,Ancla escalonada,13,0,4,10817,6467,29.43,42.5515,4,20,4
+extremos100,max5pct,TSLA,No operar,2,0,0,10000.0,10000,0.0,0,0.0,0.0,1
+extremos100,max5pct,TSLA,Banco,2,0,1,11007.0,8275,59.374,60.3406,1.0,5.0,0
+extremos100,max5pct,TSLA,Ancla,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,max5pct,TSLA,Swing v2,2,0,0,11295.0,10307,21.68,32.3284,57.5,287.5,1
+extremos100,max5pct,TSLA,Swing v2.1,2,0,1,10873.5,9925,24.051,37.0705,52.5,262.5,1
+extremos100,max5pct,TSLA,Swing v3,2,0,0,11295.0,10307,21.68,32.3284,57.5,287.5,1
+extremos100,max5pct,TSLA,Swing v3.1,2,0,1,10549.5,9925,24.051,37.0705,51.5,257.5,1
+extremos100,max5pct,TSLA,Ancla primer cierre,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,max5pct,TSLA,Ancla confirmada,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,max5pct,TSLA,Ancla reserva,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1
+extremos100,max5pct,TSLA,Ancla escalonada,2,0,1,10592.5,8829,39.614,41.3512,18.0,90.0,1

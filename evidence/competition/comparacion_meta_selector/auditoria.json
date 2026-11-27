@@ -1,0 +1,68 @@
+{
+  "input_sha256": {
+    "tb/practica_meta.csv": "fed122e0a9861276d76b1396b264fd34077c280c80fe6b356b6971d55242da3f",
+    "tb/practica.csv": "9db90594ce790c7d046f4045a0affcefdb04012a7f2e2ab989ba45d15794ec7f"
+  },
+  "firmware_selector_sha256": "7f19a480dd1ebddecfd44c3638d3ecb8a4a5af51b019edb14c46799777256cee",
+  "bitstream_selector_sha256": "7fdca2f76efc828fc2d49bbbf0e73fd3810ae7f34dcae17a12ff0e7352f6c934",
+  "capital_inicial": 10000,
+  "comision_por_orden": 5,
+  "pruebas": [
+    {
+      "archivo": "selector/comparacion_meta_ancla",
+      "selector": 1,
+      "ticks": 20000,
+      "latencia_max_ciclos": 294,
+      "decisiones_sha256": "7298947887832478ad0554dbf0291260bc1b1ab6c07ff262fb3a1bceaade26e9",
+      "emulador_verificado": true
+    },
+    {
+      "archivo": "selector/comparacion_meta_swing",
+      "selector": 2,
+      "ticks": 20000,
+      "latencia_max_ciclos": 432,
+      "decisiones_sha256": "5124a054d0841a27cb7f8536f8c28436009b63b2905d1d1df679f588297d0fcd",
+      "emulador_verificado": true
+    },
+    {
+      "archivo": "swing30/comparacion_meta",
+      "selector": null,
+      "ticks": 20000,
+      "latencia_max_ciclos": 1179,
+      "decisiones_sha256": "90adc7f44229b8dd72aa8a284de39c194874fa307dd611551524e070d6bb7910",
+      "emulador_verificado": false
+    },
+    {
+      "archivo": "swing30_v2/comparacion_meta",
+      "selector": null,
+      "ticks": 20000,
+      "latencia_max_ciclos": 433,
+      "decisiones_sha256": "ea6161c0ddc9690e8839f41026b9f329d8596e982d74024902fe0cb9c789fa7e",
+      "emulador_verificado": false
+    },
+    {
+      "archivo": "selector/comparacion_practica_ancla",
+      "selector": 1,
+      "ticks": 20000,
+      "latencia_max_ciclos": 413,
+      "decisiones_sha256": "86fd3dfd90394c2c27386eb602d735748c2376cafa8213b83b166db402682416",
+      "emulador_verificado": false
+    },
+    {
+      "archivo": "selector/comparacion_practica_swing",
+      "selector": 2,
+      "ticks": 20000,
+      "latencia_max_ciclos": 426,
+      "decisiones_sha256": "a7789bf511ba89bc2432d101dac8506be95db49810b9e0ee7a1ce1ddce83b262",
+      "emulador_verificado": false
+    },
+    {
+      "archivo": "swing30_v2/comparacion_practica",
+      "selector": null,
+      "ticks": 20000,
+      "latencia_max_ciclos": 429,
+      "decisiones_sha256": "fa8fc693e3585aa5cdf48ad1b5e035695a3ac5bcc5aaa0344d7569a87dd40334",
+      "emulador_verificado": false
+    }
+  ]
+}

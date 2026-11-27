@@ -1,0 +1,80 @@
+{
+  "primera": {
+    "semilla": "2026112501",
+    "desde": "2024-01-05",
+    "hasta": "2026-10-14",
+    "rondas_con_fechas_conocidas": 22,
+    "sesiones_ya_en_investigacion": 930,
+    "pareadas": {
+      "SW1": [
+        0,
+        25,
+        0
+      ],
+      "nucleo": [
+        6,
+        3,
+        16
+      ],
+      "reserva_profunda": [
+        11,
+        0,
+        14
+      ],
+      "rango256_coste": [
+        7,
+        0,
+        18
+      ]
+    }
+  },
+  "segunda": {
+    "semilla": "2026112502",
+    "desde": "2022-01-05",
+    "hasta": "2026-10-06",
+    "rondas_con_fechas_conocidas": 21,
+    "sesiones_ya_en_investigacion": 883,
+    "pareadas": {
+      "SW1": [
+        0,
+        25,
+        0
+      ],
+      "nucleo": [
+        11,
+        6,
+        8
+      ],
+      "reserva_profunda": [
+        12,
+        0,
+        13
+      ],
+      "rango256_coste": [
+        9,
+        0,
+        16
+      ]
+    }
+  },
+  "apple": {
+    "SW1": {
+      "cierre": 11383,
+      "ticks_sin_acciones": 15804,
+      "ordenes": 11,
+      "acciones_en_primer_maximo": 0
+    },
+    "nucleo": {
+      "cierre": 11402,
+      "ticks_sin_acciones": 3858,
+      "ordenes": 14,
+      "acciones_en_primer_maximo": 18
+    },
+    "reserva_profunda": {
+      "cierre": 9516,
+      "ticks_sin_acciones": 8020,
+      "ordenes": 13,
+      "acciones_en_primer_maximo": 0
+    }
+  }
+}

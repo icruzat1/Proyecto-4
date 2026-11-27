@@ -1,0 +1,109 @@
+{
+  "practica_sha256": "9db90594ce790c7d046f4045a0affcefdb04012a7f2e2ab989ba45d15794ec7f",
+  "simulaciones_completas": [
+    {
+      "estrategia": "Ancla",
+      "rtl": "selector3_display/sw1_practica",
+      "patrimonio": 11917,
+      "latencia_max": 417
+    },
+    {
+      "estrategia": "Swing v2",
+      "rtl": "selector3_display/sw2_practica",
+      "patrimonio": 33794,
+      "latencia_max": 430
+    },
+    {
+      "estrategia": "Swing v2.1",
+      "rtl": "swing30_v2_1/practica_completa",
+      "patrimonio": 34690,
+      "latencia_max": 429
+    },
+    {
+      "estrategia": "Swing v3",
+      "rtl": "selector3_display/sw3_practica",
+      "patrimonio": 36339,
+      "latencia_max": 434
+    },
+    {
+      "estrategia": "Swing v3.1",
+      "rtl": "swing30_v3_1/practica_completa",
+      "patrimonio": 37899,
+      "latencia_max": 427
+    },
+    {
+      "estrategia": "Ancla reserva 2000",
+      "rtl": "ancla_r2000_exp/practica_completa",
+      "patrimonio": 12113,
+      "latencia_max": 464
+    },
+    {
+      "estrategia": "Ancla periodo 160",
+      "rtl": "ancla_p160/practica_completa",
+      "patrimonio": 12654,
+      "latencia_max": 439
+    },
+    {
+      "estrategia": "Swing v2.1 espera 384",
+      "rtl": "swing30_v2_1_t384/practica_completa",
+      "patrimonio": 39497,
+      "latencia_max": 429
+    },
+    {
+      "estrategia": "Swing v3.1 espera 384",
+      "rtl": "swing30_v3_1_t384/practica_completa",
+      "patrimonio": 43743,
+      "latencia_max": 427
+    }
+  ],
+  "mitades_reiniciadas": 8,
+  "pines_experimentales": [
+    {
+      "version": "swing30_v2_1",
+      "ticks": 400,
+      "origen_inicio": 1408,
+      "origen_fin": 1807,
+      "primer_tick_decision_distinta": 76,
+      "diferencias": 4,
+      "patrimonio": 10000,
+      "vector_sha256": "66b18f61a2f8b57a57980a1f88595f497baa2ac8b58f763796577addc2cd4747",
+      "bitstream_sha256": "95fca4178bec0b9d74267ba1fd3743f0b39c3dd309260d5dc38f6d4958a34371"
+    },
+    {
+      "version": "swing30_v3_1",
+      "ticks": 400,
+      "origen_inicio": 1408,
+      "origen_fin": 1807,
+      "primer_tick_decision_distinta": 76,
+      "diferencias": 4,
+      "patrimonio": 10000,
+      "vector_sha256": "66b18f61a2f8b57a57980a1f88595f497baa2ac8b58f763796577addc2cd4747",
+      "bitstream_sha256": "b900773a316d2ecccfc1bc0a1f16ac2465a305f6ee1334a57985b96f40f671b6"
+    },
+    {
+      "version": "swing30_v2_1_t384",
+      "ticks": 400,
+      "origen_inicio": 224,
+      "origen_fin": 623,
+      "primer_tick_decision_distinta": 327,
+      "diferencias": 1,
+      "patrimonio": 9428,
+      "vector_sha256": "cd4768ec68ba064728bbc09e6fb2b76303702d1adf5374e973dc1741e2deeff6",
+      "bitstream_sha256": "46ef48988ae61a6893dba05c62fc1b8e6dc9a7155413237751af7df338ebe588"
+    },
+    {
+      "version": "swing30_v3_1_t384",
+      "ticks": 400,
+      "origen_inicio": 224,
+      "origen_fin": 623,
+      "primer_tick_decision_distinta": 327,
+      "diferencias": 1,
+      "patrimonio": 9428,
+      "vector_sha256": "cd4768ec68ba064728bbc09e6fb2b76303702d1adf5374e973dc1741e2deeff6",
+      "bitstream_sha256": "083459b1ce1dcc6518c788cda174ee524b524a48ffb904938eed4333dea33b58"
+    }
+  ],
+  "protocolo": "118 precios de practica.csv; 486 tramas",
+  "imagen_fisica_sha256": "5205cbf0dcff998d01bcfa2d8813ff0f59d6a8d3a0c36a26a6f9cfc79ec35ac7",
+  "comunicacion_maestra_fisica": false
+}

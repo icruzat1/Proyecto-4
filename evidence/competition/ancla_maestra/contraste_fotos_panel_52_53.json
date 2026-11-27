@@ -1,0 +1,27 @@
+{
+  "carteras_ambas_exactas": 0,
+  "carteras_corte_exactas": 0,
+  "carteras_finales_exactas": 0,
+  "fuente": "SabineRiffel/Project-Trading",
+  "fuente_sha256": "9b60b62251d48fa7202910a945e06bbcffb7d24ecab5e882279962e89f79dd93",
+  "inicios_distintos_compatibles": 7,
+  "inicios_por_sesiones": {
+    "52": 5620,
+    "53": 2180
+  },
+  "precio_inicial_apple": 112,
+  "precio_inicial_tesla": 212,
+  "pruebas": {
+    "hora_bursatil": {
+      "abren_en_112": 221,
+      "coincidencias_de_precios": 0,
+      "con_minuto": 221
+    },
+    "reloj_desde_inicio": {
+      "abren_en_112": 221,
+      "coincidencias_de_precios": 7,
+      "con_minuto": 221
+    }
+  },
+  "revision": "d363f1d2e4fb3fc43880cc88609911199b142bf1"
+}

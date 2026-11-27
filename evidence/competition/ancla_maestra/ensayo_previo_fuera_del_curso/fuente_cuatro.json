@@ -1,0 +1,30 @@
+{
+  "archivo_origen": "panel.parquet",
+  "fuente": "SabineRiffel/Project-Trading",
+  "omitidos": [
+    {
+      "fin": "2025-02-12",
+      "inicio": "2024-11-26",
+      "mercado": "AMZN"
+    },
+    {
+      "fin": "2025-02-12",
+      "inicio": "2024-11-26",
+      "mercado": "MSFT"
+    },
+    {
+      "fin": "2025-02-12",
+      "inicio": "2024-11-26",
+      "mercado": "NVDA"
+    },
+    {
+      "fin": "2025-02-12",
+      "inicio": "2024-11-26",
+      "mercado": "PYPL"
+    }
+  ],
+  "revision": "d363f1d2e4fb3fc43880cc88609911199b142bf1",
+  "semilla": 20261125,
+  "sha256": "9b60b62251d48fa7202910a945e06bbcffb7d24ecab5e882279962e89f79dd93",
+  "zona": "America/New_York"
+}

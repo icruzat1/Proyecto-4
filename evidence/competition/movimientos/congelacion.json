@@ -1,0 +1,41 @@
+{
+  "panel": "D",
+  "principal": "parada",
+  "familias": {
+    "corredor": {
+      "familia": "corredor",
+      "args": [
+        3000,
+        4,
+        16
+      ]
+    },
+    "libros": {
+      "familia": "libros",
+      "args": [
+        16,
+        4,
+        4,
+        1
+      ]
+    },
+    "parada": {
+      "familia": "parada",
+      "args": [
+        0.12,
+        4,
+        0.08,
+        1
+      ]
+    }
+  },
+  "valor_desarrollo": {
+    "corredor": 902.52,
+    "libros": 2123.78,
+    "parada": 37622.34
+  },
+  "modelo": "d51f7e2d24ba10f693679a7a81b531a58320837a1452947185151be08d3b6183",
+  "motor": "e2af82c9e0050ef808763fb13ef0766acb43c3a89c57f378739c096c01412a52",
+  "ensayo": "9ef0e989fc67757a6b685f354b8a23b780548a93b8994e72e5569a46e6853248",
+  "manifiesto": "1bc641242bbd6d0f4a3d6b2c31053e38550be1b4c6782d356399ec0c777adabf"
+}

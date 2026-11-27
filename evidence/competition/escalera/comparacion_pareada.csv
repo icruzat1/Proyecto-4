@@ -1,0 +1,13 @@
+escala,control,grupo,n,media_base,media_nueva,dif_media,dif_mediana,a_favor,empates,en_contra,meta15_base,meta15_nueva,meta23_base,meta23_nueva,perdidas_base,perdidas_nueva
+banda25,amplitud,todos,25,18964.84,24362.68,5397.84,26,13,3,9,7,9,3,5,7,7
+banda25,amplitud,sin_piso,21,15437.9,13462.05,-1975.86,0,9,3,9,5,6,2,2,6,6
+banda25,amplitud,sin_mayor_cierre,24,14856.96,15619.42,762.46,13.0,12,3,9,6,8,2,4,7,7
+banda25,SW1,todos,25,13991.72,24362.68,10370.96,800,16,0,9,4,9,2,5,5,7
+banda25,SW1,sin_piso,21,13850.05,13462.05,-388,627,12,0,9,3,6,1,2,3,6
+banda25,SW1,sin_mayor_cierre,24,12975.83,15619.42,2643.58,787.0,15,0,9,3,8,1,4,5,7
+banda50,amplitud,todos,25,11883.76,11574.76,-309,0,9,6,10,3,2,0,0,9,9
+banda50,amplitud,sin_piso,25,11883.76,11574.76,-309,0,9,6,10,3,2,0,0,9,9
+banda50,amplitud,sin_mayor_cierre,24,11552.58,11170.79,-381.79,0.0,8,6,10,2,1,0,0,9,9
+banda50,SW1,todos,25,10589.32,11574.76,985.44,110,13,0,12,0,2,0,0,8,9
+banda50,SW1,sin_piso,25,10589.32,11574.76,985.44,110,13,0,12,0,2,0,0,8,9
+banda50,SW1,sin_mayor_cierre,24,10518.12,11170.79,652.67,-35.5,12,0,12,0,1,0,0,8,9

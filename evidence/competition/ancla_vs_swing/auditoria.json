@@ -1,0 +1,66 @@
+{
+  "archivo_de_practica": 1,
+  "historicos_por_empresa": 60,
+  "conocidos_excluida_practica_meta": 58,
+  "reserva": 26,
+  "precio_siguiente": true,
+  "comision": 5,
+  "caja_inicial": 10000,
+  "orden_max": 63,
+  "simulaciones_rtl_de_20000": 5,
+  "velocidades_simuladas": [
+    {
+      "periodo_ns": 10000000,
+      "ticks": 288,
+      "patrimonio": 10410,
+      "latencia_max_ciclos": 309,
+      "controles": "5/5"
+    },
+    {
+      "periodo_ns": 1000000,
+      "ticks": 288,
+      "patrimonio": 10410,
+      "latencia_max_ciclos": 309,
+      "controles": "5/5"
+    },
+    {
+      "periodo_ns": 100000,
+      "ticks": 288,
+      "patrimonio": 10410,
+      "latencia_max_ciclos": 309,
+      "controles": "5/5"
+    }
+  ],
+  "physical_test": false,
+  "fuentes_sha256": {
+    "tb/practica.csv": "9db90594ce790c7d046f4045a0affcefdb04012a7f2e2ab989ba45d15794ec7f",
+    "strategy/ancla.py": "ed3bd6f762afe89682c4f787990f17ad65087dd111f7f8aa2fa177a6d0e1f2ef",
+    "strategy/swing30.py": "181233a1a7d36cf6293852554a2f25045fcdbbbc10c27e41bee6c74b39b8bfe9",
+    "strategy/swing30_v2.py": "78af160dcd15cd806b0f7608d95cab5aabde470175b9e3a278f64bf428fbf49d",
+    "strategy/swing30_v3.py": "81d89c1a7862e86586bb58cb079dab8990e59e7baa213ec4bb7f3bbbfcb8053e",
+    "strategy/filtered.py": "12fbef2120437129e1a3e547e24aaef31ad2f27c48639cfc5f7ec592e8249193",
+    "strategy/swing.py": "75ced0f4bf1a79c663374cf3485950e435146bb04fdfec0daf033e737792fb6e",
+    "strategy/reference.py": "faf5b4a3be3f954e93a807fd0b05d20e8a3964d08ba57741bc30d72e994d64ba",
+    "strategy/compare.py": "cd0e4aa415ed4d82d6a7a471ffd3ca622dd5eeeb3352eabe59d131f226cfc684",
+    "strategy/evaluar_feedback23.py": "ebc00345f07b0d6e97c9ec7885fbf493c4ab9cd9a6e84040913199ac754932df",
+    "tools/comparar_ancla_swing.py": "9ffea7a6eaa80f4e9717f91b632427b5f4759c28f7c45de200a0291bf333a6ae",
+    "tools/medir_swing_por_mercado.py": "3ac8cf97c743cc9479c9e030630ddeb1ec4a530d5219120fe15de18809ebaca3",
+    "tools/project.py": "c8f2ab890606249131d3271358c77c92d0854912248802b4821aa1640196d41e",
+    "tools/build_swing_selftest.py": "6f0a08a04f671626b77d4c4e4061e88b23a0736567d26d5544ac6d2f1a9b3b1c",
+    "tools/diagnostico_flash_mac.py": "2fe10c7d0e922840f5c6a436a270660fbc4c626d8ac953d3eb1cb99e1b6cbcf4",
+    "sw/trade_ancla.s": "73709445e25eed5e3b8a98ee23c60f2376a55de6cbcdb507aaccdeb7bf14045b",
+    "evidence/synthesis/ancla/candidata/trade.bin": "b8bafe8dbf929026102c55185cb4c453fb9550ec895fe555fafb4d5de444d464",
+    "evidence/selftest/ancla_practica/test.bin": "203c01208ae07ee99cd3766310af98a99c3e9d97086dc102e4289d4a47acb4f1",
+    "evidence/competition/feedback_23k/bloques_nuevos.csv": "04b30dce1b3ee741be8c0eef797ce098fc135ce3be97074881b1f24556c74c69",
+    "evidence/competition/feedback_23k/insumos_nuevos.npz": "c03d50803e4a7ce4ef1b40c785defaa602e8701ce7f2dbc29a76fdbc1c336e73",
+    "evidence/competition/contraste_maestra23/reserva_fechas.csv": "38b9373061d04ba363c647704f311c98a9b06ed5bacce86935d519cff292ac59",
+    "evidence/competition/contraste_maestra23/reserva_precios.npz": "5ef48517af3b59618e1d7bdd96ece89e3cd052495a1607ac90ebb6b6ccbdcac1"
+  },
+  "evidencia_sha256": {
+    "resumen.csv": "cae686c9c8b326a03a30954b1fc9a5028965fa01139f466168b60fa1aae8f400",
+    "rondas.csv": "89893a2ba541dbc3b663677a6bec35bb7be34e70f05c0a9e6af4c96c9865c905",
+    "ancla_frente_a_swing.csv": "fe6912644fa2c48e9ef6abc0c38abc79bcee6c7b3c7fa110f9639fc9aef59f7c",
+    "comprobacion_ancla_rtl.csv": "7b62645c8339894e9610fd25ee4802d8fd9c47ce3ca43aa314fb43505b5df0f7",
+    "periodos.csv": "a5673467a9a96af5a0ce46239636eaa63ec1246b83b66a1831884dfe5d2c1829"
+  }
+}

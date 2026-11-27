@@ -1,0 +1,9 @@
+escala,nombre,media,mediana,meta15,meta23,perdidas
+banda25,amplitud,18964.84,12059,7,3,7
+banda25,ar_base_ruptura_base,18994.48,11886,8,3,7
+banda25,ar_base_base_reservar,24431.64,12576,8,5,7
+banda25,ar_base_ruptura_reservar,24362.68,12576,9,5,7
+banda50,amplitud,11883.76,10928,3,0,9
+banda50,ar_base_ruptura_base,11989.88,10953,3,0,9
+banda50,ar_base_base_reservar,11468.64,10928,2,0,9
+banda50,ar_base_ruptura_reservar,11574.76,10953,2,0,9

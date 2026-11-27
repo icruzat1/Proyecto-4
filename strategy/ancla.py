@@ -3,8 +3,8 @@ from reference import Account, COMMISSION
 
 
 class AnclaTrader:
-    def __init__(self):
-        self.account = Account()
+    def __init__(self, commission=COMMISSION):
+        self.account = Account(commission=commission)
         self.pending = 0
         self.opening = None
         self.anchor = self.residual = 0
@@ -32,7 +32,7 @@ class AnclaTrader:
         shares, cash = self.account.shares, self.account.cash
         if price <= 8:
             self.accumulating, self.exiting = True, False
-            return 127 if cash >= price + COMMISSION else 0
+            return 127 if cash >= price + self.account.commission else 0
         if self.accumulating and price >= 24:
             self.accumulating, self.exiting = False, True
         if self.exiting:
@@ -47,7 +47,7 @@ class AnclaTrader:
         drift = max(-24, min(24, self.anchor - self.opening))
         distance = 2*(price - self.anchor) + drift
         if distance <= -4:
-            quantity = min(63, max(0, cash - 3000 - COMMISSION) // price)
+            quantity = min(63, max(0, cash - 3000 - self.account.commission) // price)
             return 64 | quantity if quantity else 0
         if distance >= 32 and shares:
             return 128 | min(63, shares)

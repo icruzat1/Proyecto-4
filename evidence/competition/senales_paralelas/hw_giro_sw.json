@@ -1,0 +1,35 @@
+{
+  "instrucciones": 104,
+  "sintesis": {
+    "ruta_completa": true,
+    "celdas": 1060,
+    "capacidad": 1280,
+    "lut4": 882,
+    "bram": 12,
+    "fmax_mhz": 47.21
+  },
+  "simulaciones": [
+    {
+      "estrategia": "Giro32",
+      "serie": "practica",
+      "ticks": 20000,
+      "controles": "5/5",
+      "cierre": 11209,
+      "ordenes": 48,
+      "peor_ciclos": 903,
+      "plazo_ciclos": 2262,
+      "sha_ordenes": "ab286b31d01b0c46f085243c3af199fce4adb4ac72009a2f4df12a020b958987"
+    },
+    {
+      "estrategia": "Giro32",
+      "serie": "AMZN_2022-03-10_1050",
+      "ticks": 20000,
+      "controles": "5/5",
+      "cierre": 10643,
+      "ordenes": 10,
+      "peor_ciclos": 901,
+      "plazo_ciclos": 2262,
+      "sha_ordenes": "0efb6d76b3da9ffc061f531a17799139667810ffceb45014ce4756d04c0def13"
+    }
+  ]
+}

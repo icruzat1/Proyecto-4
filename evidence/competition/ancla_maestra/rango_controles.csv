@@ -1,0 +1,10 @@
+etapa,clave,mercado,escala,inicio,fin,extremos,regla,patrimonio,parcial,caja,acciones,comprar_mantener,compras,ventas,compras_menores_8,comision_compras,comision_total,ganancia_en_alzas,perdida_en_bajas,ticks_con_acciones,caida_pct
+control,practica,Práctica oficial,price,,,0,SW1,11917,,2999,91,6497,15,10,4,75,125,292605,-290563,16931,47.53
+control,practica,Práctica oficial,price,,,0,rebote,10900,,3060,80,6497,11,7,2,55,90,251888,-250898,16281,42.35
+control,practica,Práctica oficial,price,,,0,tramos_rango,11104,,1500,98,6497,10,6,1,50,80,252541,-251357,16965,43.97
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,SW1,13086,,3,1869,557,192,154,6,960,1730,4125492,-4120676,19481,98.55
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,rebote,13974,,2,1996,557,204,159,10,1020,1815,4348519,-4342730,19058,98.53
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,tramos_rango,7663,,5,1094,557,118,89,6,590,1035,2741850,-2743152,19526,98.65
+control,practica_meta,Práctica histórica META,price,,,1,SW1,10774,,3094,48,9695,8,6,1,40,70,90195,-89351,8099,36.08
+control,practica_meta,Práctica histórica META,price,,,1,rebote,11330,,2850,53,9695,8,6,1,40,70,77049,-75649,6691,32.14
+control,practica_meta,Práctica histórica META,price,,,1,tramos_rango,12394,,6634,36,9695,9,4,2,45,65,131470,-129011,11891,41.06

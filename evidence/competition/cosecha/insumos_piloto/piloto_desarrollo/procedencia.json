@@ -1,0 +1,68 @@
+[
+  {
+    "archivo": "TSLA.parquet",
+    "origen": "https://huggingface.co/datasets/syncster-data/historical-market-data/blob/eff0dac55d843b3b83caec819efa213021a3e3e5/data/stocks/1m/T/TSLA.parquet",
+    "sha256": "c1dbed2c65cf508b9c5790391b35f5948725c8f2a937f0d73d4f06ddf6e87394",
+    "bytes": 26955203,
+    "filas": 2051071,
+    "esquema": {
+      "ts": "timestamp[us, tz=UTC]",
+      "symbol": "large_string",
+      "open": "double",
+      "high": "double",
+      "low": "double",
+      "close": "double",
+      "volume": "double"
+    }
+  },
+  {
+    "archivo": "hf_AMD.parquet",
+    "origen": "https://huggingface.co/datasets/syncster-data/historical-market-data/blob/eff0dac55d843b3b83caec819efa213021a3e3e5/data/stocks/1m/A/AMD.parquet",
+    "sha256": "3b0ffd18282dc4d6b69ff4f0195408d008ea89753570a7c8987a00dc310ebc60",
+    "bytes": 27246420,
+    "filas": 2096253,
+    "esquema": {
+      "ts": "timestamp[us, tz=UTC]",
+      "symbol": "large_string",
+      "open": "double",
+      "high": "double",
+      "low": "double",
+      "close": "double",
+      "volume": "double"
+    }
+  },
+  {
+    "archivo": "hf_META.parquet",
+    "origen": "https://huggingface.co/datasets/syncster-data/historical-market-data/blob/eff0dac55d843b3b83caec819efa213021a3e3e5/data/stocks/1m/M/META.parquet",
+    "sha256": "52906b63cf817d7565cd7df9887abd7608acd2d7da2d931d28d38684a9fed4c0",
+    "bytes": 27445728,
+    "filas": 1916385,
+    "esquema": {
+      "ts": "timestamp[us, tz=UTC]",
+      "symbol": "large_string",
+      "open": "double",
+      "high": "double",
+      "low": "double",
+      "close": "double",
+      "volume": "double"
+    }
+  },
+  {
+    "archivo": "panel.parquet",
+    "origen": "https://github.com/SabineRiffel/Project-Trading/blob/d363f1d2e4fb3fc43880cc88609911199b142bf1/data/stock_data.parquet",
+    "sha256": "9b60b62251d48fa7202910a945e06bbcffb7d24ecab5e882279962e89f79dd93",
+    "bytes": 53853973,
+    "filas": 2037471,
+    "esquema": {
+      "symbol": "string",
+      "timestamp": "timestamp[ns, tz=UTC]",
+      "open": "double",
+      "high": "double",
+      "low": "double",
+      "close": "double",
+      "volume": "double",
+      "trade_count": "double",
+      "vwap": "double"
+    }
+  }
+]

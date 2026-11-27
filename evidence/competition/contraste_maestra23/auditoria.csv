@@ -1,0 +1,9 @@
+serie,modelo,ticks,saldo,comisiones,tick_mayor_salto,tick_inicio_cierre,acciones_a_liquidar,patrimonio_disparo,tick_en_caja,precio_anterior,precio_nuevo,acciones_antes_salto,efecto_bruto_salto,icarus
+anterior,Swing30,20000,31739,480,3259,-1,,,,114,100,0,0,PASS
+anterior,Swing30_cierre,20000,24017,150,3259,5193,173,23765,5196,114,100,0,0,PASS
+anterior,revertir_Y16,20000,9903,1000,3259,-1,,,,114,100,70,-980,PASS
+meta,Swing30,20000,32968,540,17200,-1,,,,108,184,163,12388,PASS
+meta,Swing30_cierre,20000,28968,370,17200,17200,163,30068,17203,108,184,163,12388,PASS
+meta,revertir_Y16,20000,8952,1075,17200,-1,,,,108,184,0,0,PASS
+AMD_2016-01-04,revertir_Y16,20000,12429,845,19623,5479,2322,24386,5516,97,123,0,0,PASS
+AMD_2021-12-30,revertir_Y16,20000,20641,1970,8830,8440,1474,29101,8464,21,60,0,0,PASS

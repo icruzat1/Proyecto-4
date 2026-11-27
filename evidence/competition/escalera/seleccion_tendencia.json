@@ -1,0 +1,22 @@
+{
+  "perfiles": [
+    {
+      "objetivo": "equilibrada",
+      "nombre": "ar_base_ruptura_reservar",
+      "equilibrada": 1032.2825,
+      "ofensiva": 0.4682955
+    },
+    {
+      "objetivo": "ofensiva",
+      "nombre": "ar_base_ruptura_reservar",
+      "equilibrada": 1032.2825,
+      "ofensiva": 0.4682955
+    }
+  ],
+  "sha256": {
+    "tendencia.py": "7bf6c36e337e64082763e1b49b7b2382629ab016f5620f1b8cfe93c072e9d0f0",
+    "protocolo_tendencia.md": "d526822491069b18c67bb2ea5d3e3da228ec8c6b52bed4f1014d6faacb586d92",
+    "protocolo_cierres.md": "6b5248dea51d4052897e159991252ad45373904cfabecdd045a8432a04bb99bf",
+    "cierres.py": "684b17edf4d7f846cd38de6da02c5a3681f869d00fe8e0c39e27ae5a02853f90"
+  }
+}

@@ -1,0 +1,496 @@
+grupo,mercado,base,comparada,rondas,gana,empata,pierde,delta_pareada,delta_peor,delta_mejor,delta_caida_pareada,menor_caida
+practica,TOTAL,Ancla,Ancla + filtro,1,0,0,1,-1028,-1028,-1028,-3.2162,1
+practica,TOTAL,Ancla,Giro32,1,0,0,1,-708,-708,-708,-19.0787,1
+practica,TOTAL,Ancla,Brújula,1,0,0,1,-4552,-4552,-4552,2.7693,0
+practica,TOTAL,Swing v2,Swing v2 + filtro,1,0,0,1,-349,-349,-349,0.5236,0
+practica,TOTAL,Swing v2,Giro32,1,0,0,1,-22585,-22585,-22585,2.1828,0
+practica,TOTAL,Swing v2,Brújula,1,0,0,1,-26429,-26429,-26429,24.0308,0
+practica,TOTAL,Swing v2.1,Swing v2.1 + filtro,1,0,0,1,-291,-291,-291,0.3895,0
+practica,TOTAL,Swing v2.1,Giro32,1,0,0,1,-23481,-23481,-23481,-1.0776,1
+practica,TOTAL,Swing v2.1,Brújula,1,0,0,1,-27325,-27325,-27325,20.7704,0
+practica,TOTAL,Swing v3,Swing v3 + filtro,1,0,0,1,-358,-358,-358,-0.0402,1
+practica,TOTAL,Swing v3,Giro32,1,0,0,1,-25130,-25130,-25130,3.946,0
+practica,TOTAL,Swing v3,Brújula,1,0,0,1,-28974,-28974,-28974,25.794,0
+practica,TOTAL,Swing v3.1,Swing v3.1 + filtro,1,0,0,1,-358,-358,-358,0.0621,0
+practica,TOTAL,Swing v3.1,Giro32,1,0,0,1,-26690,-26690,-26690,4.2496,0
+practica,TOTAL,Swing v3.1,Brújula,1,0,0,1,-30534,-30534,-30534,26.0976,0
+practica,curso,Ancla,Ancla + filtro,1,0,0,1,-1028,-1028,-1028,-3.2162,1
+practica,curso,Ancla,Giro32,1,0,0,1,-708,-708,-708,-19.0787,1
+practica,curso,Ancla,Brújula,1,0,0,1,-4552,-4552,-4552,2.7693,0
+practica,curso,Swing v2,Swing v2 + filtro,1,0,0,1,-349,-349,-349,0.5236,0
+practica,curso,Swing v2,Giro32,1,0,0,1,-22585,-22585,-22585,2.1828,0
+practica,curso,Swing v2,Brújula,1,0,0,1,-26429,-26429,-26429,24.0308,0
+practica,curso,Swing v2.1,Swing v2.1 + filtro,1,0,0,1,-291,-291,-291,0.3895,0
+practica,curso,Swing v2.1,Giro32,1,0,0,1,-23481,-23481,-23481,-1.0776,1
+practica,curso,Swing v2.1,Brújula,1,0,0,1,-27325,-27325,-27325,20.7704,0
+practica,curso,Swing v3,Swing v3 + filtro,1,0,0,1,-358,-358,-358,-0.0402,1
+practica,curso,Swing v3,Giro32,1,0,0,1,-25130,-25130,-25130,3.946,0
+practica,curso,Swing v3,Brújula,1,0,0,1,-28974,-28974,-28974,25.794,0
+practica,curso,Swing v3.1,Swing v3.1 + filtro,1,0,0,1,-358,-358,-358,0.0621,0
+practica,curso,Swing v3.1,Giro32,1,0,0,1,-26690,-26690,-26690,4.2496,0
+practica,curso,Swing v3.1,Brújula,1,0,0,1,-30534,-30534,-30534,26.0976,0
+reinicio,TOTAL,Ancla,Ancla + filtro,1,0,1,0,0,0,0,0.0,0
+reinicio,TOTAL,Ancla,Giro32,1,1,0,0,1667,1667,1667,-17.2143,1
+reinicio,TOTAL,Ancla,Brújula,1,0,0,1,-837,-837,-837,-3.9958,1
+reinicio,TOTAL,Swing v2,Swing v2 + filtro,1,0,1,0,0,0,0,0.0,0
+reinicio,TOTAL,Swing v2,Giro32,1,0,0,1,-2095,-2095,-2095,4.262,0
+reinicio,TOTAL,Swing v2,Brújula,1,0,0,1,-4599,-4599,-4599,17.4805,0
+reinicio,TOTAL,Swing v2.1,Swing v2.1 + filtro,1,0,1,0,0,0,0,0.0,0
+reinicio,TOTAL,Swing v2.1,Giro32,1,0,0,1,-1708,-1708,-1708,3.9551,0
+reinicio,TOTAL,Swing v2.1,Brújula,1,0,0,1,-4212,-4212,-4212,17.1736,0
+reinicio,TOTAL,Swing v3,Swing v3 + filtro,1,0,1,0,0,0,0,0.0,0
+reinicio,TOTAL,Swing v3,Giro32,1,0,0,1,-2095,-2095,-2095,4.262,0
+reinicio,TOTAL,Swing v3,Brújula,1,0,0,1,-4599,-4599,-4599,17.4805,0
+reinicio,TOTAL,Swing v3.1,Swing v3.1 + filtro,1,0,1,0,0,0,0,0.0,0
+reinicio,TOTAL,Swing v3.1,Giro32,1,0,0,1,-1708,-1708,-1708,3.9551,0
+reinicio,TOTAL,Swing v3.1,Brújula,1,0,0,1,-4212,-4212,-4212,17.1736,0
+reinicio,curso,Ancla,Ancla + filtro,1,0,1,0,0,0,0,0.0,0
+reinicio,curso,Ancla,Giro32,1,1,0,0,1667,1667,1667,-17.2143,1
+reinicio,curso,Ancla,Brújula,1,0,0,1,-837,-837,-837,-3.9958,1
+reinicio,curso,Swing v2,Swing v2 + filtro,1,0,1,0,0,0,0,0.0,0
+reinicio,curso,Swing v2,Giro32,1,0,0,1,-2095,-2095,-2095,4.262,0
+reinicio,curso,Swing v2,Brújula,1,0,0,1,-4599,-4599,-4599,17.4805,0
+reinicio,curso,Swing v2.1,Swing v2.1 + filtro,1,0,1,0,0,0,0,0.0,0
+reinicio,curso,Swing v2.1,Giro32,1,0,0,1,-1708,-1708,-1708,3.9551,0
+reinicio,curso,Swing v2.1,Brújula,1,0,0,1,-4212,-4212,-4212,17.1736,0
+reinicio,curso,Swing v3,Swing v3 + filtro,1,0,1,0,0,0,0,0.0,0
+reinicio,curso,Swing v3,Giro32,1,0,0,1,-2095,-2095,-2095,4.262,0
+reinicio,curso,Swing v3,Brújula,1,0,0,1,-4599,-4599,-4599,17.4805,0
+reinicio,curso,Swing v3.1,Swing v3.1 + filtro,1,0,1,0,0,0,0,0.0,0
+reinicio,curso,Swing v3.1,Giro32,1,0,0,1,-1708,-1708,-1708,3.9551,0
+reinicio,curso,Swing v3.1,Brújula,1,0,0,1,-4212,-4212,-4212,17.1736,0
+historicos_60,TOTAL,Ancla,Ancla + filtro,60,19,32,9,0.0,-30006,14349,0.0,13
+historicos_60,TOTAL,Ancla,Giro32,60,27,0,33,-441.5,-447505,7810,-4.3593,38
+historicos_60,TOTAL,Ancla,Brújula,60,24,0,36,-398.5,-446771,5870,-0.2166,30
+historicos_60,TOTAL,Swing v2,Swing v2 + filtro,60,8,39,13,0.0,-3616,4461,0.0,9
+historicos_60,TOTAL,Swing v2,Giro32,60,33,0,27,254.5,-15470,9721,-3.6129,37
+historicos_60,TOTAL,Swing v2,Brújula,60,31,0,29,289.0,-19051,8646,0.9125,29
+historicos_60,TOTAL,Swing v2.1,Swing v2.1 + filtro,60,7,39,14,0.0,-6985,4228,0.0,9
+historicos_60,TOTAL,Swing v2.1,Giro32,60,34,0,26,720.0,-13852,9683,-1.4138,33
+historicos_60,TOTAL,Swing v2.1,Brújula,60,34,0,26,374.5,-17433,8489,4.362,27
+historicos_60,TOTAL,Swing v3,Swing v3 + filtro,60,8,39,13,0.0,-3616,1704,0.0,9
+historicos_60,TOTAL,Swing v3,Giro32,60,33,0,27,254.5,-23041,9721,-3.5643,37
+historicos_60,TOTAL,Swing v3,Brújula,60,31,0,29,298.5,-26622,8646,0.8088,29
+historicos_60,TOTAL,Swing v3.1,Swing v3.1 + filtro,60,7,39,14,0.0,-6985,1540,0.0,9
+historicos_60,TOTAL,Swing v3.1,Giro32,60,34,0,26,720.0,-13852,9683,-1.1049,32
+historicos_60,TOTAL,Swing v3.1,Brújula,60,33,0,27,374.5,-17433,8489,4.362,27
+historicos_60,AAPL,Ancla,Ancla + filtro,15,1,14,0,0,0,328,0.0,1
+historicos_60,AAPL,Ancla,Giro32,15,9,0,6,509,-22072,6053,-1.7981,10
+historicos_60,AAPL,Ancla,Brújula,15,8,0,7,245,-23404,4759,0.7215,7
+historicos_60,AAPL,Swing v2,Swing v2 + filtro,15,2,7,6,0,-3616,4461,0.0,2
+historicos_60,AAPL,Swing v2,Giro32,15,8,0,7,174,-8001,7492,-6.9819,10
+historicos_60,AAPL,Swing v2,Brújula,15,9,0,6,937,-10916,8646,0.2171,7
+historicos_60,AAPL,Swing v2.1,Swing v2.1 + filtro,15,2,7,6,0,-6985,4228,0.0,3
+historicos_60,AAPL,Swing v2.1,Giro32,15,8,0,7,174,-10005,7492,-6.4873,10
+historicos_60,AAPL,Swing v2.1,Brújula,15,8,0,7,954,-11109,8489,5.4826,6
+historicos_60,AAPL,Swing v3,Swing v3 + filtro,15,2,7,6,0,-3616,1704,0.0,2
+historicos_60,AAPL,Swing v3,Giro32,15,8,0,7,174,-8001,7492,-6.9819,10
+historicos_60,AAPL,Swing v3,Brújula,15,9,0,6,937,-10916,8646,0.0096,7
+historicos_60,AAPL,Swing v3.1,Swing v3.1 + filtro,15,2,7,6,0,-6985,1540,0.0,3
+historicos_60,AAPL,Swing v3.1,Giro32,15,8,0,7,174,-10005,7492,-6.4873,10
+historicos_60,AAPL,Swing v3.1,Brújula,15,8,0,7,954,-11109,8489,5.4826,6
+historicos_60,AMD,Ancla,Ancla + filtro,15,8,5,2,3,-30006,14349,0.0,5
+historicos_60,AMD,Ancla,Giro32,15,5,0,10,-2320,-118246,3296,-0.781,8
+historicos_60,AMD,Ancla,Brújula,15,5,0,10,-1072,-115434,5436,-2.1609,9
+historicos_60,AMD,Swing v2,Swing v2 + filtro,15,2,11,2,0,-1764,138,0.0,2
+historicos_60,AMD,Swing v2,Giro32,15,7,0,8,-1292,-9886,8229,0.048,7
+historicos_60,AMD,Swing v2,Brújula,15,6,0,9,-273,-9787,7404,-4.481,9
+historicos_60,AMD,Swing v2.1,Swing v2.1 + filtro,15,3,10,2,0,-765,58,0.0,2
+historicos_60,AMD,Swing v2.1,Giro32,15,6,0,9,-852,-7485,9683,-0.1497,8
+historicos_60,AMD,Swing v2.1,Brújula,15,8,0,7,325,-7169,7404,-4.3443,9
+historicos_60,AMD,Swing v3,Swing v3 + filtro,15,2,11,2,0,-1764,138,0.0,2
+historicos_60,AMD,Swing v3,Giro32,15,6,0,9,-1292,-9886,8612,0.048,7
+historicos_60,AMD,Swing v3,Brújula,15,6,0,9,-1007,-9787,7404,-4.4249,9
+historicos_60,AMD,Swing v3.1,Swing v3.1 + filtro,15,3,10,2,0,-765,58,0.0,2
+historicos_60,AMD,Swing v3.1,Giro32,15,6,0,9,-852,-7485,9683,-0.1497,8
+historicos_60,AMD,Swing v3.1,Brújula,15,8,0,7,325,-7169,7404,-4.3443,9
+historicos_60,META,Ancla,Ancla + filtro,15,6,6,3,0,-5643,642,0.0,5
+historicos_60,META,Ancla,Giro32,15,9,0,6,1649,-447505,7810,-4.3718,10
+historicos_60,META,Ancla,Brújula,15,4,0,11,-1508,-446771,2328,4.0733,5
+historicos_60,META,Swing v2,Swing v2 + filtro,15,2,11,2,0,-56,28,0.0,2
+historicos_60,META,Swing v2,Giro32,15,12,0,3,3840,-15470,9721,-3.1634,10
+historicos_60,META,Swing v2,Brújula,15,8,0,7,175,-19051,6709,1.9342,6
+historicos_60,META,Swing v2.1,Swing v2.1 + filtro,15,1,12,2,0,-119,25,0.0,2
+historicos_60,META,Swing v2.1,Giro32,15,12,0,3,3041,-13852,9542,2.9261,6
+historicos_60,META,Swing v2.1,Brújula,15,8,0,7,47,-17433,6709,7.5569,6
+historicos_60,META,Swing v3,Swing v3 + filtro,15,2,11,2,0,-56,28,0.0,2
+historicos_60,META,Swing v3,Giro32,15,12,0,3,3840,-23041,9721,-3.1634,10
+historicos_60,META,Swing v3,Brújula,15,8,0,7,194,-26622,6709,1.9342,6
+historicos_60,META,Swing v3.1,Swing v3.1 + filtro,15,1,12,2,0,-119,25,0.0,2
+historicos_60,META,Swing v3.1,Giro32,15,12,0,3,3041,-13852,9542,2.9261,5
+historicos_60,META,Swing v3.1,Brújula,15,7,0,8,-371,-17433,6709,7.5569,6
+historicos_60,NFLX,Ancla,Ancla + filtro,15,4,7,4,0,-4690,325,0.0,2
+historicos_60,NFLX,Ancla,Giro32,15,4,0,11,-1143,-36936,4469,-6.9272,10
+historicos_60,NFLX,Ancla,Brújula,15,7,0,8,-219,-39262,5870,-6.9904,9
+historicos_60,NFLX,Swing v2,Swing v2 + filtro,15,2,10,3,0,-142,542,0.0,3
+historicos_60,NFLX,Swing v2,Giro32,15,6,0,9,-526,-5297,8553,-3.4317,10
+historicos_60,NFLX,Swing v2,Brújula,15,8,0,7,475,-6199,7904,3.0568,7
+historicos_60,NFLX,Swing v2.1,Swing v2.1 + filtro,15,1,10,4,0,-378,153,0.0,2
+historicos_60,NFLX,Swing v2.1,Giro32,15,8,0,7,827,-6702,7807,-1.6145,9
+historicos_60,NFLX,Swing v2.1,Brújula,15,10,0,5,1363,-6798,7812,4.7339,6
+historicos_60,NFLX,Swing v3,Swing v3 + filtro,15,2,10,3,0,-142,479,0.0,3
+historicos_60,NFLX,Swing v3,Giro32,15,7,0,8,-526,-6059,8553,-3.4317,10
+historicos_60,NFLX,Swing v3,Brújula,15,8,0,7,633,-5690,7904,3.0568,7
+historicos_60,NFLX,Swing v3.1,Swing v3.1 + filtro,15,1,10,4,0,-378,153,0.0,2
+historicos_60,NFLX,Swing v3.1,Giro32,15,8,0,7,827,-7908,7807,-1.6145,9
+historicos_60,NFLX,Swing v3.1,Brújula,15,10,0,5,1363,-6289,7812,4.7339,6
+reserva_26,TOTAL,Ancla,Ancla + filtro,26,4,11,11,0.0,-28611,377,0.0,3
+reserva_26,TOTAL,Ancla,Giro32,26,11,0,15,-1685.5,-351652,3324,-0.5192,14
+reserva_26,TOTAL,Ancla,Brújula,26,15,0,11,77.5,-341490,5689,1.3897,12
+reserva_26,TOTAL,Swing v2,Swing v2 + filtro,26,2,19,5,0.0,-76,302,0.0,3
+reserva_26,TOTAL,Swing v2,Giro32,26,14,0,12,543.5,-11544,10584,-0.9612,14
+reserva_26,TOTAL,Swing v2,Brújula,26,16,0,10,1156.5,-13370,10831,0.8938,12
+reserva_26,TOTAL,Swing v2.1,Swing v2.1 + filtro,26,3,17,6,0.0,-1997,302,0.0,3
+reserva_26,TOTAL,Swing v2.1,Giro32,26,15,0,11,666.0,-8323,9026,-0.3666,14
+reserva_26,TOTAL,Swing v2.1,Brújula,26,16,0,10,1079.0,-8181,9273,1.0032,9
+reserva_26,TOTAL,Swing v3,Swing v3 + filtro,26,2,19,5,0.0,-76,302,0.0,3
+reserva_26,TOTAL,Swing v3,Giro32,26,14,0,12,519.5,-10343,10584,-0.9612,14
+reserva_26,TOTAL,Swing v3,Brújula,26,16,0,10,1156.5,-10854,10831,0.8938,12
+reserva_26,TOTAL,Swing v3.1,Swing v3.1 + filtro,26,3,17,6,0.0,-1997,302,0.0,3
+reserva_26,TOTAL,Swing v3.1,Giro32,26,15,0,11,666.0,-8323,9026,-0.3666,14
+reserva_26,TOTAL,Swing v3.1,Brújula,26,16,0,10,994.0,-8300,9273,1.487,9
+reserva_26,AAPL,Ancla,Ancla + filtro,2,0,1,1,-154.0,-308,0,0.0,0
+reserva_26,AAPL,Ancla,Giro32,2,0,0,2,-2013.5,-2325,-1702,-2.7276,2
+reserva_26,AAPL,Ancla,Brújula,2,1,0,1,-342.5,-1551,866,-1.8666,1
+reserva_26,AAPL,Swing v2,Swing v2 + filtro,2,0,2,0,0.0,0,0,-0.2208,1
+reserva_26,AAPL,Swing v2,Giro32,2,1,0,1,469.0,-93,1031,-4.3115,2
+reserva_26,AAPL,Swing v2,Brújula,2,2,0,0,2140.0,1805,2475,-3.4504,1
+reserva_26,AAPL,Swing v2.1,Swing v2.1 + filtro,2,0,2,0,0.0,0,0,0.0,0
+reserva_26,AAPL,Swing v2.1,Giro32,2,1,0,1,-186.5,-1404,1031,1.3982,1
+reserva_26,AAPL,Swing v2.1,Brújula,2,2,0,0,1484.5,1164,1805,2.2593,0
+reserva_26,AAPL,Swing v3,Swing v3 + filtro,2,0,2,0,0.0,0,0,-0.2834,1
+reserva_26,AAPL,Swing v3,Giro32,2,1,0,1,226.0,-579,1031,-2.4116,2
+reserva_26,AAPL,Swing v3,Brújula,2,2,0,0,1897.0,1805,1989,-1.5506,1
+reserva_26,AAPL,Swing v3.1,Swing v3.1 + filtro,2,0,2,0,0.0,0,0,0.0,0
+reserva_26,AAPL,Swing v3.1,Giro32,2,1,0,1,-483.5,-1998,1031,3.7324,1
+reserva_26,AAPL,Swing v3.1,Brújula,2,2,0,0,1187.5,570,1805,4.5934,0
+reserva_26,AMD,Ancla,Ancla + filtro,12,1,3,8,-87.5,-28611,305,0.0,3
+reserva_26,AMD,Ancla,Giro32,12,6,0,6,382.5,-351652,3324,-4.0914,7
+reserva_26,AMD,Ancla,Brújula,12,8,0,4,600.5,-341490,5689,2.6455,6
+reserva_26,AMD,Swing v2,Swing v2 + filtro,12,1,9,2,0.0,-67,302,0.0,1
+reserva_26,AMD,Swing v2,Giro32,12,9,0,3,1495.5,-8204,10584,-8.6705,9
+reserva_26,AMD,Swing v2,Brújula,12,8,0,4,2155.5,-6769,10831,-3.0941,7
+reserva_26,AMD,Swing v2.1,Swing v2.1 + filtro,12,1,7,4,0.0,-98,302,0.0,2
+reserva_26,AMD,Swing v2.1,Giro32,12,9,0,3,1628.0,-8323,9026,-5.6395,9
+reserva_26,AMD,Swing v2.1,Brújula,12,7,0,5,2355.5,-3940,9273,-1.5095,6
+reserva_26,AMD,Swing v3,Swing v3 + filtro,12,1,9,2,0.0,-67,302,0.0,1
+reserva_26,AMD,Swing v3,Giro32,12,9,0,3,1495.5,-8204,10584,-8.6705,9
+reserva_26,AMD,Swing v3,Brújula,12,8,0,4,2131.5,-6769,10831,-3.0941,7
+reserva_26,AMD,Swing v3.1,Swing v3.1 + filtro,12,1,7,4,0.0,-98,302,0.0,2
+reserva_26,AMD,Swing v3.1,Giro32,12,9,0,3,1628.0,-8323,9026,-5.6395,9
+reserva_26,AMD,Swing v3.1,Brújula,12,7,0,5,2355.5,-3940,9273,-1.5095,6
+reserva_26,META,Ancla,Ancla + filtro,12,3,7,2,0.0,-589,377,0.0,0
+reserva_26,META,Ancla,Giro32,12,5,0,7,-1868.5,-3538,2111,2.3333,5
+reserva_26,META,Ancla,Brújula,12,6,0,6,-672.0,-4126,3578,1.3897,5
+reserva_26,META,Swing v2,Swing v2 + filtro,12,1,8,3,0.0,-76,6,0.0,1
+reserva_26,META,Swing v2,Giro32,12,4,0,8,-1236.5,-11544,4873,4.5913,3
+reserva_26,META,Swing v2,Brújula,12,6,0,6,-259.0,-13370,5444,1.4403,4
+reserva_26,META,Swing v2.1,Swing v2.1 + filtro,12,2,8,2,0.0,-1997,51,0.0,1
+reserva_26,META,Swing v2.1,Giro32,12,5,0,7,-711.5,-6355,4409,4.8527,4
+reserva_26,META,Swing v2.1,Brújula,12,7,0,5,621.5,-8181,4980,1.487,3
+reserva_26,META,Swing v3,Swing v3 + filtro,12,1,8,3,0.0,-76,6,0.0,1
+reserva_26,META,Swing v3,Giro32,12,4,0,8,-1268.0,-10343,4873,4.5913,3
+reserva_26,META,Swing v3,Brújula,12,6,0,6,-290.5,-10854,5444,1.4403,4
+reserva_26,META,Swing v3.1,Swing v3.1 + filtro,12,2,8,2,0.0,-1997,51,0.0,1
+reserva_26,META,Swing v3.1,Giro32,12,5,0,7,-711.5,-6474,4409,4.8527,4
+reserva_26,META,Swing v3.1,Brújula,12,7,0,5,590.0,-8300,4980,1.487,3
+azar_A_movil,TOTAL,Ancla,Ancla + filtro,24,7,11,6,0.0,-5497,18920,0.0,9
+azar_A_movil,TOTAL,Ancla,Giro32,24,11,0,13,-529.0,-128660,10163,-11.4247,17
+azar_A_movil,TOTAL,Ancla,Brújula,24,11,0,13,-1519.5,-124620,7440,-10.3757,13
+azar_A_movil,TOTAL,Swing v2,Swing v2 + filtro,24,4,14,6,0.0,-872,1158,0.0,5
+azar_A_movil,TOTAL,Swing v2,Giro32,24,14,0,10,236.0,-25958,10419,-12.0258,18
+azar_A_movil,TOTAL,Swing v2,Brújula,24,11,0,13,-456.5,-23866,7696,-8.5329,14
+azar_A_movil,TOTAL,Swing v2.1,Swing v2.1 + filtro,24,6,14,4,0.0,-1063,1633,0.0,5
+azar_A_movil,TOTAL,Swing v2.1,Giro32,24,12,0,12,46.5,-24877,10424,-9.9455,18
+azar_A_movil,TOTAL,Swing v2.1,Brújula,24,9,0,15,-815.0,-22785,7701,-7.5758,13
+azar_A_movil,TOTAL,Swing v3,Swing v3 + filtro,24,4,14,6,0.0,-872,1158,0.0,5
+azar_A_movil,TOTAL,Swing v3,Giro32,24,14,0,10,236.0,-25958,10419,-12.0258,18
+azar_A_movil,TOTAL,Swing v3,Brújula,24,11,0,13,-456.5,-23866,7696,-9.9083,14
+azar_A_movil,TOTAL,Swing v3.1,Swing v3.1 + filtro,24,6,14,4,0.0,-1063,1633,0.0,5
+azar_A_movil,TOTAL,Swing v3.1,Giro32,24,12,0,12,46.5,-24877,10424,-9.9455,18
+azar_A_movil,TOTAL,Swing v3.1,Brújula,24,10,0,14,-815.0,-22785,7701,-9.9083,13
+azar_A_movil,AMZN,Ancla,Ancla + filtro,6,1,3,2,0.0,-5,88,0.0,1
+azar_A_movil,AMZN,Ancla,Giro32,6,3,0,3,742.5,-4482,10163,-14.0923,4
+azar_A_movil,AMZN,Ancla,Brújula,6,3,0,3,-863.5,-4171,7440,-12.4745,4
+azar_A_movil,AMZN,Swing v2,Swing v2 + filtro,6,1,4,1,0.0,-31,52,0.0,0
+azar_A_movil,AMZN,Swing v2,Giro32,6,4,0,2,920.0,-4620,10419,-18.3833,3
+azar_A_movil,AMZN,Swing v2,Brújula,6,4,0,2,848.0,-8346,7696,-15.3658,4
+azar_A_movil,AMZN,Swing v2.1,Swing v2.1 + filtro,6,1,4,1,0.0,-24,63,0.0,0
+azar_A_movil,AMZN,Swing v2.1,Giro32,6,3,0,3,-433.0,-6756,10424,-20.7987,4
+azar_A_movil,AMZN,Swing v2.1,Brújula,6,3,0,3,-505.0,-10482,7701,-10.4094,3
+azar_A_movil,AMZN,Swing v3,Swing v3 + filtro,6,1,4,1,0.0,-31,52,0.0,0
+azar_A_movil,AMZN,Swing v3,Giro32,6,4,0,2,920.0,-4620,10419,-18.3833,3
+azar_A_movil,AMZN,Swing v3,Brújula,6,4,0,2,848.0,-8346,7696,-15.3658,4
+azar_A_movil,AMZN,Swing v3.1,Swing v3.1 + filtro,6,1,4,1,0.0,-24,63,0.0,0
+azar_A_movil,AMZN,Swing v3.1,Giro32,6,3,0,3,-433.0,-6756,10424,-20.7987,4
+azar_A_movil,AMZN,Swing v3.1,Brújula,6,3,0,3,-505.0,-10482,7701,-10.4094,3
+azar_A_movil,MSFT,Ancla,Ancla + filtro,6,2,3,1,0.0,-314,76,0.0,1
+azar_A_movil,MSFT,Ancla,Giro32,6,3,0,3,-164.0,-2502,7456,-5.9591,3
+azar_A_movil,MSFT,Ancla,Brújula,6,2,0,4,-1667.0,-5577,742,4.9472,1
+azar_A_movil,MSFT,Swing v2,Swing v2 + filtro,6,1,4,1,0.0,-31,1158,0.0,2
+azar_A_movil,MSFT,Swing v2,Giro32,6,4,0,2,1062.5,-3414,5115,-4.2971,4
+azar_A_movil,MSFT,Swing v2,Brújula,6,2,0,4,-456.5,-9292,2601,9.4372,1
+azar_A_movil,MSFT,Swing v2.1,Swing v2.1 + filtro,6,2,4,0,0.0,0,1633,0.0,2
+azar_A_movil,MSFT,Swing v2.1,Giro32,6,3,0,3,721.5,-4051,5606,-4.0355,4
+azar_A_movil,MSFT,Swing v2.1,Brújula,6,2,0,4,-727.5,-9929,2802,8.0367,1
+azar_A_movil,MSFT,Swing v3,Swing v3 + filtro,6,1,4,1,0.0,-31,1158,0.0,2
+azar_A_movil,MSFT,Swing v3,Giro32,6,4,0,2,1062.5,-3414,5115,-4.2971,4
+azar_A_movil,MSFT,Swing v3,Brújula,6,2,0,4,-456.5,-9292,2601,9.4372,1
+azar_A_movil,MSFT,Swing v3.1,Swing v3.1 + filtro,6,2,4,0,0.0,0,1633,0.0,2
+azar_A_movil,MSFT,Swing v3.1,Giro32,6,3,0,3,721.5,-4051,5606,-4.0355,4
+azar_A_movil,MSFT,Swing v3.1,Brújula,6,2,0,4,-727.5,-9929,2802,8.0367,1
+azar_A_movil,NVDA,Ancla,Ancla + filtro,6,2,3,1,0.0,-317,18920,-0.0005,3
+azar_A_movil,NVDA,Ancla,Giro32,6,1,0,5,-2037.0,-128660,4612,-14.0736,4
+azar_A_movil,NVDA,Ancla,Brújula,6,4,0,2,286.5,-124620,1702,-5.0568,3
+azar_A_movil,NVDA,Swing v2,Swing v2 + filtro,6,1,4,1,0.0,-143,5,0.0,2
+azar_A_movil,NVDA,Swing v2,Giro32,6,3,0,3,-610.5,-11830,9024,-12.7868,5
+azar_A_movil,NVDA,Swing v2,Brújula,6,3,0,3,-30.5,-9533,4796,-7.5758,4
+azar_A_movil,NVDA,Swing v2.1,Swing v2.1 + filtro,6,1,4,1,0.0,-15,5,0.0,2
+azar_A_movil,NVDA,Swing v2.1,Giro32,6,3,0,3,-1242.0,-9520,9641,-12.8983,5
+azar_A_movil,NVDA,Swing v2.1,Brújula,6,2,0,4,-662.0,-7223,5413,-7.5758,4
+azar_A_movil,NVDA,Swing v3,Swing v3 + filtro,6,1,4,1,0.0,-143,5,0.0,2
+azar_A_movil,NVDA,Swing v3,Giro32,6,3,0,3,-305.0,-11955,9024,-12.9697,5
+azar_A_movil,NVDA,Swing v3,Brújula,6,3,0,3,275.0,-9658,4796,-9.9083,4
+azar_A_movil,NVDA,Swing v3.1,Swing v3.1 + filtro,6,1,4,1,0.0,-15,5,0.0,2
+azar_A_movil,NVDA,Swing v3.1,Giro32,6,3,0,3,-979.0,-9707,9641,-12.9697,5
+azar_A_movil,NVDA,Swing v3.1,Brújula,6,3,0,3,-399.0,-7410,5413,-9.9083,4
+azar_A_movil,PYPL,Ancla,Ancla + filtro,6,2,2,2,0.0,-5497,288,-0.0316,4
+azar_A_movil,PYPL,Ancla,Giro32,6,4,0,2,249.0,-13307,3265,-19.6075,6
+azar_A_movil,PYPL,Ancla,Brújula,6,2,0,4,-3417.5,-11215,3947,-22.3973,5
+azar_A_movil,PYPL,Swing v2,Swing v2 + filtro,6,1,2,3,-17.0,-872,18,0.0,1
+azar_A_movil,PYPL,Swing v2,Giro32,6,3,0,3,1612.0,-25958,5107,-35.7483,6
+azar_A_movil,PYPL,Swing v2,Brújula,6,2,0,4,-1786.0,-23866,5789,-39.0941,5
+azar_A_movil,PYPL,Swing v2.1,Swing v2.1 + filtro,6,2,2,2,0.0,-1063,15,0.0,1
+azar_A_movil,PYPL,Swing v2.1,Giro32,6,3,0,3,868.0,-24877,5166,-35.9076,5
+azar_A_movil,PYPL,Swing v2.1,Brújula,6,2,0,4,-2473.0,-22785,5848,-39.0941,5
+azar_A_movil,PYPL,Swing v3,Swing v3 + filtro,6,1,2,3,-17.0,-872,18,0.0,1
+azar_A_movil,PYPL,Swing v3,Giro32,6,3,0,3,1612.0,-25958,5107,-35.7483,6
+azar_A_movil,PYPL,Swing v3,Brújula,6,2,0,4,-1786.0,-23866,5789,-39.0941,5
+azar_A_movil,PYPL,Swing v3.1,Swing v3.1 + filtro,6,2,2,2,0.0,-1063,15,0.0,1
+azar_A_movil,PYPL,Swing v3.1,Giro32,6,3,0,3,826.0,-24877,5166,-35.9076,5
+azar_A_movil,PYPL,Swing v3.1,Brújula,6,2,0,4,-2515.0,-22785,5848,-39.0941,5
+azar_A_centrada,TOTAL,Ancla,Ancla + filtro,24,7,11,6,0.0,-42581,838,0.0,5
+azar_A_centrada,TOTAL,Ancla,Giro32,24,10,0,14,-643.0,-79130,9168,-10.2746,15
+azar_A_centrada,TOTAL,Ancla,Brújula,24,11,0,13,-993.0,-80815,4156,2.8572,10
+azar_A_centrada,TOTAL,Swing v2,Swing v2 + filtro,24,2,13,9,0.0,-4698,1339,0.0,5
+azar_A_centrada,TOTAL,Swing v2,Giro32,24,14,0,10,932.5,-23074,8351,-7.312,17
+azar_A_centrada,TOTAL,Swing v2,Brújula,24,12,0,12,591.5,-18636,5571,1.5457,10
+azar_A_centrada,TOTAL,Swing v2.1,Swing v2.1 + filtro,24,3,14,7,0.0,-1207,1732,0.0,4
+azar_A_centrada,TOTAL,Swing v2.1,Giro32,24,16,0,8,918.0,-17953,8208,-7.5952,17
+azar_A_centrada,TOTAL,Swing v2.1,Brújula,24,12,0,12,593.0,-13515,5571,0.9849,10
+azar_A_centrada,TOTAL,Swing v3,Swing v3 + filtro,24,2,13,9,0.0,-4698,1339,0.0,4
+azar_A_centrada,TOTAL,Swing v3,Giro32,24,15,0,9,1149.5,-25363,8140,-7.312,17
+azar_A_centrada,TOTAL,Swing v3,Brújula,24,12,0,12,591.5,-20925,5571,1.9867,10
+azar_A_centrada,TOTAL,Swing v3.1,Swing v3.1 + filtro,24,3,14,7,0.0,-1329,1732,0.0,3
+azar_A_centrada,TOTAL,Swing v3.1,Giro32,24,16,0,8,1025.0,-19093,8037,-7.5952,17
+azar_A_centrada,TOTAL,Swing v3.1,Brújula,24,12,0,12,593.0,-14655,5571,0.9849,9
+azar_A_centrada,AMZN,Ancla,Ancla + filtro,6,2,3,1,0.0,-42581,838,0.0,1
+azar_A_centrada,AMZN,Ancla,Giro32,6,3,0,3,738.0,-79130,9168,-12.6974,4
+azar_A_centrada,AMZN,Ancla,Brújula,6,2,0,4,-1660.5,-80815,3604,2.7229,2
+azar_A_centrada,AMZN,Swing v2,Swing v2 + filtro,6,0,4,2,0.0,-1024,0,0.0,0
+azar_A_centrada,AMZN,Swing v2,Giro32,6,6,0,0,3453.5,626,8351,-11.0736,4
+azar_A_centrada,AMZN,Swing v2,Brújula,6,5,0,1,2439.0,-2270,3125,1.0942,3
+azar_A_centrada,AMZN,Swing v2.1,Swing v2.1 + filtro,6,0,4,2,0.0,-1207,0,0.0,0
+azar_A_centrada,AMZN,Swing v2.1,Giro32,6,6,0,0,4019.5,343,8208,-14.6862,4
+azar_A_centrada,AMZN,Swing v2.1,Brújula,6,5,0,1,1817.5,-138,2953,2.3869,2
+azar_A_centrada,AMZN,Swing v3,Swing v3 + filtro,6,0,4,2,0.0,-1268,0,0.0,0
+azar_A_centrada,AMZN,Swing v3,Giro32,6,6,0,0,3864.0,626,8140,-13.8703,4
+azar_A_centrada,AMZN,Swing v3,Brújula,6,5,0,1,2389.5,-1449,3125,1.0942,3
+azar_A_centrada,AMZN,Swing v3.1,Swing v3.1 + filtro,6,0,4,2,0.0,-1329,0,0.0,0
+azar_A_centrada,AMZN,Swing v3.1,Giro32,6,6,0,0,4019.5,343,8037,-14.6862,4
+azar_A_centrada,AMZN,Swing v3.1,Brújula,6,5,0,1,1817.5,-138,2953,2.3869,2
+azar_A_centrada,MSFT,Ancla,Ancla + filtro,6,2,3,1,0.0,-23,139,0.0,1
+azar_A_centrada,MSFT,Ancla,Giro32,6,2,0,4,-788.5,-1709,4606,-6.0022,4
+azar_A_centrada,MSFT,Ancla,Brújula,6,1,0,5,-1978.5,-5837,1729,5.8499,0
+azar_A_centrada,MSFT,Swing v2,Swing v2 + filtro,6,1,4,1,0.0,-43,1339,0.0,2
+azar_A_centrada,MSFT,Swing v2,Giro32,6,4,0,2,675.0,-2469,1676,-1.6555,4
+azar_A_centrada,MSFT,Swing v2,Brújula,6,2,0,4,-740.5,-7042,3503,14.3809,0
+azar_A_centrada,MSFT,Swing v2.1,Swing v2.1 + filtro,6,2,3,1,0.0,-62,1732,0.0,2
+azar_A_centrada,MSFT,Swing v2.1,Giro32,6,5,0,1,643.5,-7150,1405,-1.7639,4
+azar_A_centrada,MSFT,Swing v2.1,Brújula,6,2,0,4,-1096.5,-11723,3840,13.376,0
+azar_A_centrada,MSFT,Swing v3,Swing v3 + filtro,6,1,4,1,0.0,-43,1339,0.0,2
+azar_A_centrada,MSFT,Swing v3,Giro32,6,5,0,1,1363.5,-2469,1676,-1.7511,4
+azar_A_centrada,MSFT,Swing v3,Brújula,6,2,0,4,-740.5,-7042,3503,14.3809,0
+azar_A_centrada,MSFT,Swing v3.1,Swing v3.1 + filtro,6,2,3,1,0.0,-62,1732,0.0,1
+azar_A_centrada,MSFT,Swing v3.1,Giro32,6,5,0,1,918.0,-7150,1960,-1.7699,4
+azar_A_centrada,MSFT,Swing v3.1,Brújula,6,2,0,4,-1096.5,-11723,3840,13.376,0
+azar_A_centrada,NVDA,Ancla,Ancla + filtro,6,2,2,2,0.0,-614,704,0.0,1
+azar_A_centrada,NVDA,Ancla,Giro32,6,1,0,5,-1267.5,-2967,5177,2.9895,2
+azar_A_centrada,NVDA,Ancla,Brújula,6,5,0,1,1497.0,-1128,3751,-4.138,4
+azar_A_centrada,NVDA,Swing v2,Swing v2 + filtro,6,0,3,3,-12.0,-4698,0,0.0,2
+azar_A_centrada,NVDA,Swing v2,Giro32,6,2,0,4,-5395.5,-23074,6257,-11.042,4
+azar_A_centrada,NVDA,Swing v2,Brújula,6,3,0,3,-2179.0,-18636,5033,-10.7215,4
+azar_A_centrada,NVDA,Swing v2.1,Swing v2.1 + filtro,6,0,3,3,-12.0,-711,0,0.0,1
+azar_A_centrada,NVDA,Swing v2.1,Giro32,6,2,0,4,-4796.0,-17953,6257,-8.9105,4
+azar_A_centrada,NVDA,Swing v2.1,Brújula,6,3,0,3,-2099.0,-13515,5019,-8.59,5
+azar_A_centrada,NVDA,Swing v3,Swing v3 + filtro,6,0,3,3,-12.0,-4698,0,0.0,1
+azar_A_centrada,NVDA,Swing v3,Giro32,6,2,0,4,-5395.5,-25363,6257,-11.042,4
+azar_A_centrada,NVDA,Swing v3,Brújula,6,3,0,3,-2179.0,-20925,4831,-10.7215,4
+azar_A_centrada,NVDA,Swing v3.1,Swing v3.1 + filtro,6,0,3,3,-12.0,-1122,0,0.0,1
+azar_A_centrada,NVDA,Swing v3.1,Giro32,6,2,0,4,-4824.0,-19093,6257,-8.9105,4
+azar_A_centrada,NVDA,Swing v3.1,Brújula,6,3,0,3,-2127.0,-14655,4831,-8.59,4
+azar_A_centrada,PYPL,Ancla,Ancla + filtro,6,1,3,2,0.0,-1215,291,0.0,2
+azar_A_centrada,PYPL,Ancla,Giro32,6,4,0,2,2007.5,-17117,6086,-14.2629,5
+azar_A_centrada,PYPL,Ancla,Brújula,6,3,0,3,-1683.5,-14910,4156,-15.671,4
+azar_A_centrada,PYPL,Swing v2,Swing v2 + filtro,6,1,2,3,-2.0,-23,811,0.005,1
+azar_A_centrada,PYPL,Swing v2,Giro32,6,2,0,4,-588.5,-6018,2677,-12.6353,5
+azar_A_centrada,PYPL,Swing v2,Brújula,6,2,0,4,-4757.5,-6692,5571,-15.472,3
+azar_A_centrada,PYPL,Swing v2.1,Swing v2.1 + filtro,6,1,4,1,0.0,-57,919,0.0,1
+azar_A_centrada,PYPL,Swing v2.1,Giro32,6,3,0,3,421.5,-6018,3428,-11.5703,5
+azar_A_centrada,PYPL,Swing v2.1,Brújula,6,2,0,4,-2926.0,-6692,5571,-15.7033,3
+azar_A_centrada,PYPL,Swing v3,Swing v3 + filtro,6,1,2,3,-2.0,-34,885,0.0,1
+azar_A_centrada,PYPL,Swing v3,Giro32,6,2,0,4,-265.0,-6018,2677,-12.6353,5
+azar_A_centrada,PYPL,Swing v3,Brújula,6,2,0,4,-4434.0,-6692,5571,-15.4006,3
+azar_A_centrada,PYPL,Swing v3.1,Swing v3.1 + filtro,6,1,4,1,0.0,-57,919,0.0,1
+azar_A_centrada,PYPL,Swing v3.1,Giro32,6,3,0,3,421.5,-6018,3428,-11.5703,5
+azar_A_centrada,PYPL,Swing v3.1,Brújula,6,2,0,4,-2926.0,-6692,5571,-15.7033,3
+azar_B_movil,TOTAL,Ancla,Ancla + filtro,16,3,12,1,0.0,-3739,12932,0.0,2
+azar_B_movil,TOTAL,Ancla,Giro32,16,3,0,13,-1652.0,-187501,3455,-3.5616,10
+azar_B_movil,TOTAL,Ancla,Brújula,16,5,0,11,-1124.0,-186858,5390,-0.0499,8
+azar_B_movil,TOTAL,Swing v2,Swing v2 + filtro,16,0,13,3,0.0,-301,0,0.0,0
+azar_B_movil,TOTAL,Swing v2,Giro32,16,6,0,10,-226.5,-10769,6864,-1.0394,8
+azar_B_movil,TOTAL,Swing v2,Brújula,16,7,0,9,-339.0,-10435,6554,-1.7349,8
+azar_B_movil,TOTAL,Swing v2.1,Swing v2.1 + filtro,16,0,13,3,0.0,-357,0,0.0,1
+azar_B_movil,TOTAL,Swing v2.1,Giro32,16,7,0,9,-147.0,-13017,7112,-1.0916,8
+azar_B_movil,TOTAL,Swing v2.1,Brújula,16,8,0,8,-364.0,-12508,6484,1.124,8
+azar_B_movil,TOTAL,Swing v3,Swing v3 + filtro,16,0,13,3,0.0,-301,0,0.0,0
+azar_B_movil,TOTAL,Swing v3,Giro32,16,6,0,10,-226.5,-10769,6864,-1.0394,8
+azar_B_movil,TOTAL,Swing v3,Brújula,16,8,0,8,-144.5,-10435,6554,-1.7349,8
+azar_B_movil,TOTAL,Swing v3.1,Swing v3.1 + filtro,16,0,13,3,0.0,-357,0,0.0,1
+azar_B_movil,TOTAL,Swing v3.1,Giro32,16,7,0,9,-147.0,-13017,7112,-1.0916,8
+azar_B_movil,TOTAL,Swing v3.1,Brújula,16,8,0,8,-230.5,-12508,6484,1.124,8
+azar_B_movil,AMZN,Ancla,Ancla + filtro,4,1,3,0,0.0,0,100,0.0,0
+azar_B_movil,AMZN,Ancla,Giro32,4,1,0,3,-1480.0,-3134,3455,-7.0374,3
+azar_B_movil,AMZN,Ancla,Brújula,4,0,0,4,-2260.5,-4479,-76,11.7998,1
+azar_B_movil,AMZN,Swing v2,Swing v2 + filtro,4,0,3,1,0.0,-301,0,0.0,0
+azar_B_movil,AMZN,Swing v2,Giro32,4,1,0,3,-3733.5,-10466,6864,-3.451,3
+azar_B_movil,AMZN,Swing v2,Brújula,4,2,0,2,-3686.0,-10435,301,10.9715,1
+azar_B_movil,AMZN,Swing v2.1,Swing v2.1 + filtro,4,0,3,1,0.0,-357,0,0.0,1
+azar_B_movil,AMZN,Swing v2.1,Giro32,4,2,0,2,-4442.5,-13017,7112,-4.6583,3
+azar_B_movil,AMZN,Swing v2.1,Brújula,4,2,0,2,-4837.5,-12508,956,10.6361,1
+azar_B_movil,AMZN,Swing v3,Swing v3 + filtro,4,0,3,1,0.0,-301,0,0.0,0
+azar_B_movil,AMZN,Swing v3,Giro32,4,1,0,3,-3733.5,-10466,6864,-3.451,3
+azar_B_movil,AMZN,Swing v3,Brújula,4,2,0,2,-3686.0,-10435,301,10.9715,1
+azar_B_movil,AMZN,Swing v3.1,Swing v3.1 + filtro,4,0,3,1,0.0,-357,0,0.0,1
+azar_B_movil,AMZN,Swing v3.1,Giro32,4,2,0,2,-4442.5,-13017,7112,-4.6583,3
+azar_B_movil,AMZN,Swing v3.1,Brújula,4,2,0,2,-4837.5,-12508,956,10.6361,1
+azar_B_movil,MSFT,Ancla,Ancla + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_movil,MSFT,Ancla,Giro32,4,0,0,4,-1023.5,-2141,-301,-8.8166,3
+azar_B_movil,MSFT,Ancla,Brújula,4,2,0,2,-235.0,-4710,1157,-1.8656,2
+azar_B_movil,MSFT,Swing v2,Swing v2 + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_movil,MSFT,Swing v2,Giro32,4,2,0,2,-127.5,-10769,1484,-0.8582,2
+azar_B_movil,MSFT,Swing v2,Brújula,4,2,0,2,-880.5,-9728,2415,4.5858,1
+azar_B_movil,MSFT,Swing v2.1,Swing v2.1 + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_movil,MSFT,Swing v2.1,Giro32,4,2,0,2,-462.5,-10322,1484,-0.8538,2
+azar_B_movil,MSFT,Swing v2.1,Brújula,4,2,0,2,-1215.5,-9281,2415,8.3994,1
+azar_B_movil,MSFT,Swing v3,Swing v3 + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_movil,MSFT,Swing v3,Giro32,4,2,0,2,100.5,-10769,1484,-0.8582,2
+azar_B_movil,MSFT,Swing v3,Brújula,4,2,0,2,-652.5,-9728,2415,4.5858,1
+azar_B_movil,MSFT,Swing v3.1,Swing v3.1 + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_movil,MSFT,Swing v3.1,Giro32,4,2,0,2,-234.5,-10322,1484,-0.8538,2
+azar_B_movil,MSFT,Swing v3.1,Brújula,4,2,0,2,-987.5,-9281,2415,8.3994,1
+azar_B_movil,NVDA,Ancla,Ancla + filtro,4,1,2,1,0.0,-3739,346,0.0,1
+azar_B_movil,NVDA,Ancla,Giro32,4,2,0,2,-342.0,-27082,2618,-8.0296,3
+azar_B_movil,NVDA,Ancla,Brújula,4,1,0,3,-1102.0,-25388,5390,-15.2762,3
+azar_B_movil,NVDA,Swing v2,Swing v2 + filtro,4,0,3,1,0.0,-52,0,0.0,0
+azar_B_movil,NVDA,Swing v2,Giro32,4,1,0,3,-967.0,-9196,2339,-5.751,2
+azar_B_movil,NVDA,Swing v2,Brújula,4,1,0,3,-1727.0,-6424,4033,-12.9976,3
+azar_B_movil,NVDA,Swing v2.1,Swing v2.1 + filtro,4,0,3,1,0.0,-50,0,0.0,0
+azar_B_movil,NVDA,Swing v2.1,Giro32,4,1,0,3,-782.0,-5365,2339,-5.751,2
+azar_B_movil,NVDA,Swing v2.1,Brújula,4,2,0,2,-1288.0,-3101,4033,-12.9976,3
+azar_B_movil,NVDA,Swing v3,Swing v3 + filtro,4,0,3,1,0.0,-52,0,0.0,0
+azar_B_movil,NVDA,Swing v3,Giro32,4,1,0,3,-379.0,-9196,2339,-5.751,2
+azar_B_movil,NVDA,Swing v3,Brújula,4,2,0,2,-1139.0,-6424,4033,-12.9976,3
+azar_B_movil,NVDA,Swing v3.1,Swing v3.1 + filtro,4,0,3,1,0.0,-50,0,0.0,0
+azar_B_movil,NVDA,Swing v3.1,Giro32,4,1,0,3,-230.0,-5365,2339,-5.751,2
+azar_B_movil,NVDA,Swing v3.1,Brújula,4,2,0,2,-736.0,-3101,4033,-12.9976,3
+azar_B_movil,PYPL,Ancla,Ancla + filtro,4,1,3,0,0.0,0,12932,0.0,1
+azar_B_movil,PYPL,Ancla,Giro32,4,0,0,4,-2851.5,-187501,-907,2.2109,1
+azar_B_movil,PYPL,Ancla,Brújula,4,2,0,2,-106.0,-186858,4122,-3.6133,2
+azar_B_movil,PYPL,Swing v2,Swing v2 + filtro,4,0,3,1,0.0,-32,0,0.0,0
+azar_B_movil,PYPL,Swing v2,Giro32,4,2,0,2,286.0,-2567,928,7.4883,1
+azar_B_movil,PYPL,Swing v2,Brújula,4,2,0,2,2733.0,-1924,6554,-6.6239,3
+azar_B_movil,PYPL,Swing v2.1,Swing v2.1 + filtro,4,0,3,1,0.0,-32,0,0.0,0
+azar_B_movil,PYPL,Swing v2.1,Giro32,4,2,0,2,130.0,-2567,968,7.5998,1
+azar_B_movil,PYPL,Swing v2.1,Brújula,4,2,0,2,2632.0,-1924,6484,-6.2415,3
+azar_B_movil,PYPL,Swing v3,Swing v3 + filtro,4,0,3,1,0.0,-32,0,0.0,0
+azar_B_movil,PYPL,Swing v3,Giro32,4,2,0,2,286.0,-2567,928,7.4883,1
+azar_B_movil,PYPL,Swing v3,Brújula,4,2,0,2,2733.0,-1924,6554,-6.6239,3
+azar_B_movil,PYPL,Swing v3.1,Swing v3.1 + filtro,4,0,3,1,0.0,-32,0,0.0,0
+azar_B_movil,PYPL,Swing v3.1,Giro32,4,2,0,2,130.0,-2567,968,7.5998,1
+azar_B_movil,PYPL,Swing v3.1,Brújula,4,2,0,2,2632.0,-1924,6484,-6.2415,3
+azar_B_centrada,TOTAL,Ancla,Ancla + filtro,16,3,11,2,0.0,-19334,113,0.0,3
+azar_B_centrada,TOTAL,Ancla,Giro32,16,4,0,12,-1461.5,-168610,2890,-5.6323,10
+azar_B_centrada,TOTAL,Ancla,Brújula,16,5,0,11,-2231.0,-169780,5114,-6.8288,9
+azar_B_centrada,TOTAL,Swing v2,Swing v2 + filtro,16,2,11,3,0.0,-286,93,0.0,1
+azar_B_centrada,TOTAL,Swing v2,Giro32,16,9,0,7,347.0,-11471,5439,-3.1108,8
+azar_B_centrada,TOTAL,Swing v2,Brújula,16,7,0,9,-725.0,-11453,5567,-4.9003,9
+azar_B_centrada,TOTAL,Swing v2.1,Swing v2.1 + filtro,16,2,11,3,0.0,-209,106,0.0,0
+azar_B_centrada,TOTAL,Swing v2.1,Giro32,16,10,0,6,470.5,-11414,5817,-0.3172,8
+azar_B_centrada,TOTAL,Swing v2.1,Brújula,16,7,0,9,-222.5,-11453,6946,-4.3762,9
+azar_B_centrada,TOTAL,Swing v3,Swing v3 + filtro,16,2,11,3,0.0,-286,93,0.0,1
+azar_B_centrada,TOTAL,Swing v3,Giro32,16,9,0,7,347.0,-12511,5439,-3.1108,8
+azar_B_centrada,TOTAL,Swing v3,Brújula,16,7,0,9,-725.0,-12550,5567,-4.9003,9
+azar_B_centrada,TOTAL,Swing v3.1,Swing v3.1 + filtro,16,2,11,3,0.0,-209,106,0.0,0
+azar_B_centrada,TOTAL,Swing v3.1,Giro32,16,10,0,6,470.5,-12511,5817,-0.3172,8
+azar_B_centrada,TOTAL,Swing v3.1,Brújula,16,7,0,9,-222.5,-12550,6946,-4.3762,9
+azar_B_centrada,AMZN,Ancla,Ancla + filtro,4,1,3,0,0.0,0,93,0.0,0
+azar_B_centrada,AMZN,Ancla,Giro32,4,1,0,3,-1818.0,-2833,2890,-6.9097,4
+azar_B_centrada,AMZN,Ancla,Brújula,4,0,0,4,-2285.0,-3101,-1903,6.7801,1
+azar_B_centrada,AMZN,Swing v2,Swing v2 + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_centrada,AMZN,Swing v2,Giro32,4,2,0,2,-1606.0,-11414,5237,-1.1762,2
+azar_B_centrada,AMZN,Swing v2,Brújula,4,1,0,3,-2524.5,-11453,1118,12.7189,1
+azar_B_centrada,AMZN,Swing v2.1,Swing v2.1 + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_centrada,AMZN,Swing v2.1,Giro32,4,3,0,1,826.0,-11414,5817,-4.8991,2
+azar_B_centrada,AMZN,Swing v2.1,Brújula,4,2,0,2,96.0,-11453,1321,10.4091,1
+azar_B_centrada,AMZN,Swing v3,Swing v3 + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_centrada,AMZN,Swing v3,Giro32,4,2,0,2,3.0,-12511,5237,-1.1762,2
+azar_B_centrada,AMZN,Swing v3,Brújula,4,1,0,3,-915.5,-12550,1118,12.7189,1
+azar_B_centrada,AMZN,Swing v3.1,Swing v3.1 + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_centrada,AMZN,Swing v3.1,Giro32,4,3,0,1,826.0,-12511,5817,-4.8991,2
+azar_B_centrada,AMZN,Swing v3.1,Brújula,4,2,0,2,96.0,-12550,1321,10.4091,1
+azar_B_centrada,MSFT,Ancla,Ancla + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_centrada,MSFT,Ancla,Giro32,4,2,0,2,-96.0,-672,1292,-0.3298,2
+azar_B_centrada,MSFT,Ancla,Brújula,4,2,0,2,329.5,-4648,1420,3.0109,2
+azar_B_centrada,MSFT,Swing v2,Swing v2 + filtro,4,0,3,1,0.0,-104,0,0.0,0
+azar_B_centrada,MSFT,Swing v2,Giro32,4,3,0,1,1302.0,-3051,5439,-5.8206,2
+azar_B_centrada,MSFT,Swing v2,Brújula,4,2,0,2,-319.0,-2934,5567,-2.4799,2
+azar_B_centrada,MSFT,Swing v2.1,Swing v2.1 + filtro,4,0,3,1,0.0,-104,0,0.0,0
+azar_B_centrada,MSFT,Swing v2.1,Giro32,4,3,0,1,1297.0,-3051,4413,-0.3172,2
+azar_B_centrada,MSFT,Swing v2.1,Brújula,4,2,0,2,-319.0,-2944,4541,3.0234,2
+azar_B_centrada,MSFT,Swing v3,Swing v3 + filtro,4,0,3,1,0.0,-104,0,0.0,0
+azar_B_centrada,MSFT,Swing v3,Giro32,4,3,0,1,1561.5,-3051,5439,-5.8206,2
+azar_B_centrada,MSFT,Swing v3,Brújula,4,2,0,2,-319.0,-2415,5567,-2.4799,2
+azar_B_centrada,MSFT,Swing v3.1,Swing v3.1 + filtro,4,0,3,1,0.0,-104,0,0.0,0
+azar_B_centrada,MSFT,Swing v3.1,Giro32,4,3,0,1,1556.5,-3051,4413,-0.3172,2
+azar_B_centrada,MSFT,Swing v3.1,Brújula,4,2,0,2,-319.0,-2425,4541,3.0234,2
+azar_B_centrada,NVDA,Ancla,Ancla + filtro,4,2,0,2,-1059.5,-19334,113,-0.1523,3
+azar_B_centrada,NVDA,Ancla,Giro32,4,1,0,3,-14709.5,-168610,341,-23.4018,3
+azar_B_centrada,NVDA,Ancla,Brújula,4,1,0,3,-12682.0,-169780,2864,-32.5208,4
+azar_B_centrada,NVDA,Swing v2,Swing v2 + filtro,4,1,3,0,0.0,0,93,0.0,0
+azar_B_centrada,NVDA,Swing v2,Giro32,4,2,0,2,-1363.0,-3660,1572,-25.6694,3
+azar_B_centrada,NVDA,Swing v2,Brújula,4,2,0,2,-367.5,-3369,4698,-38.2501,4
+azar_B_centrada,NVDA,Swing v2.1,Swing v2.1 + filtro,4,1,3,0,0.0,0,106,0.0,0
+azar_B_centrada,NVDA,Swing v2.1,Giro32,4,1,0,3,-1793.5,-4383,915,-25.6694,3
+azar_B_centrada,NVDA,Swing v2.1,Brújula,4,1,0,3,-1117.0,-4111,4698,-37.8501,4
+azar_B_centrada,NVDA,Swing v3,Swing v3 + filtro,4,1,3,0,0.0,0,93,0.0,0
+azar_B_centrada,NVDA,Swing v3,Giro32,4,2,0,2,-1363.0,-3660,1277,-25.6694,3
+azar_B_centrada,NVDA,Swing v3,Brújula,4,2,0,2,-515.0,-3369,4698,-37.892,4
+azar_B_centrada,NVDA,Swing v3.1,Swing v3.1 + filtro,4,1,3,0,0.0,0,106,0.0,0
+azar_B_centrada,NVDA,Swing v3.1,Giro32,4,1,0,3,-1907.5,-4383,915,-25.6694,3
+azar_B_centrada,NVDA,Swing v3.1,Brújula,4,1,0,3,-1231.0,-4111,4698,-37.8036,4
+azar_B_centrada,PYPL,Ancla,Ancla + filtro,4,0,4,0,0.0,0,0,0.0,0
+azar_B_centrada,PYPL,Ancla,Giro32,4,0,0,4,-1461.5,-3283,-1182,2.5759,1
+azar_B_centrada,PYPL,Ancla,Brújula,4,2,0,2,-187.5,-4116,5114,0.6874,2
+azar_B_centrada,PYPL,Swing v2,Swing v2 + filtro,4,1,1,2,-13.0,-286,27,0.0,1
+azar_B_centrada,PYPL,Swing v2,Giro32,4,2,0,2,-629.5,-11471,1331,7.33,1
+azar_B_centrada,PYPL,Swing v2,Brújula,4,2,0,2,1196.5,-10740,4959,0.9333,2
+azar_B_centrada,PYPL,Swing v2.1,Swing v2.1 + filtro,4,1,1,2,-12.0,-209,4,0.2103,0
+azar_B_centrada,PYPL,Swing v2.1,Giro32,4,3,0,1,455.0,-10875,724,6.1907,1
+azar_B_centrada,PYPL,Swing v2.1,Brújula,4,2,0,2,984.0,-10144,6946,-0.0519,2
+azar_B_centrada,PYPL,Swing v3,Swing v3 + filtro,4,1,1,2,-13.0,-286,27,0.0,1
+azar_B_centrada,PYPL,Swing v3,Giro32,4,2,0,2,-629.5,-11471,1331,7.33,1
+azar_B_centrada,PYPL,Swing v3,Brújula,4,2,0,2,1196.5,-10740,4959,0.9333,2
+azar_B_centrada,PYPL,Swing v3.1,Swing v3.1 + filtro,4,1,1,2,-12.0,-209,4,0.2103,0
+azar_B_centrada,PYPL,Swing v3.1,Giro32,4,3,0,1,455.0,-10875,724,6.1907,1
+azar_B_centrada,PYPL,Swing v3.1,Brújula,4,2,0,2,984.0,-10144,6946,-0.0519,2

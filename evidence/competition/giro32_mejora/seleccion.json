@@ -1,0 +1,51 @@
+{
+  "parametros": {
+    "rango": 8,
+    "rebote": 3,
+    "stop": 12,
+    "ganancia_min": 16,
+    "descuento": 0,
+    "trailing": 12
+  },
+  "original": {
+    "rango": 8,
+    "rebote": 3,
+    "stop": 16,
+    "ganancia_min": -255,
+    "descuento": 0,
+    "trailing": 0
+  },
+  "variantes": 648,
+  "elegibles": 6,
+  "desarrollo": {
+    "rango": 8,
+    "rebote": 3,
+    "stop": 12,
+    "ganancia_min": 16,
+    "descuento": 0,
+    "trailing": 12,
+    "curso": 14782,
+    "A_delta_med": 320.0,
+    "A_ganadas": 14,
+    "A_perdidas": 10,
+    "A_delta_caida_pp": 0.011,
+    "A_delta_cierres_bajo_10k_pp": 4.167,
+    "A_mediana": 10824.5,
+    "H_delta_med": 153.0,
+    "H_ganadas": 32,
+    "H_perdidas": 27,
+    "H_delta_caida_pp": 1.827,
+    "H_delta_cierres_bajo_10k_pp": -6.667,
+    "H_mediana": 10242.0,
+    "elegible": 1,
+    "puntuacion": 233.0,
+    "cambios": 3
+  },
+  "protocolo_sha256": "296f9fc7e56edbea6e2ed8d90b8130fce2f540a2468c1f16bf5078b4327fc389",
+  "grilla_sha256": "0f4003a9c7dd09b5ee8bea93731241b23b5714a7786f31e9d781344a161f032e",
+  "muestras": {
+    "practica": 1,
+    "azar_A_movil": 24,
+    "historicos_60": 60
+  }
+}

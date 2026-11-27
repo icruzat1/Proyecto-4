@@ -1,0 +1,78 @@
+estrategia,estado,prueba,inicio,fin,patrimonio_inicial,patrimonio,cambio,caja,acciones,ordenes,comisiones,caida_max_unidades,caida_max_pct
+Ancla,placa_actual,completa_continua,0,19999,10000,11917,1917,2999,91,25,125,8653,47.5335
+Ancla,placa_actual,primera_mitad_reinicio,0,9999,10000,14751,4751,14751,0,14,70,4685,40.5487
+Ancla,placa_actual,segunda_mitad_reinicio,10000,19999,10000,8101,-1899,3005,52,5,25,5304,44.0056
+Ancla,placa_actual,tramo_1_reinicio,0,4999,10000,8777,-1223,3000,53,4,20,4685,40.5487
+Ancla,placa_actual,tramo_2_reinicio,5000,9999,10000,12544,2544,12544,0,8,40,402,3.7978
+Ancla,placa_actual,tramo_3_reinicio,10000,14999,10000,10441,441,3005,52,5,25,1872,15.5314
+Ancla,placa_actual,tramo_4_reinicio,15000,19999,10000,7839,-2161,3037,49,1,5,3577,35.2692
+Swing v2,placa_actual,completa_continua,0,19999,10000,33794,23794,9098,252,104,520,9671,26.272
+Swing v2,placa_actual,primera_mitad_reinicio,0,9999,10000,32134,22134,32134,0,60,300,4677,14.8136
+Swing v2,placa_actual,segunda_mitad_reinicio,10000,19999,10000,11863,1863,5,121,14,70,2535,22.5293
+Swing v2,placa_actual,tramo_1_reinicio,0,4999,10000,19337,9337,44,177,27,135,1839,14.6639
+Swing v2,placa_actual,tramo_2_reinicio,5000,9999,10000,15264,5264,15264,0,24,120,2247,12.8319
+Swing v2,placa_actual,tramo_3_reinicio,10000,14999,10000,9798,-202,9798,0,8,40,1454,12.9221
+Swing v2,placa_actual,tramo_4_reinicio,15000,19999,10000,12109,2109,55,123,6,30,1353,13.038
+Swing v2.1,experimental,completa_continua,0,19999,10000,34690,24690,9994,252,100,500,11735,29.5324
+Swing v2.1,experimental,primera_mitad_reinicio,0,9999,10000,34554,24554,34554,0,58,290,5182,14.7986
+Swing v2.1,experimental,segunda_mitad_reinicio,10000,19999,10000,11476,1476,10,117,12,60,2496,22.8362
+Swing v2.1,experimental,tramo_1_reinicio,0,4999,10000,20970,10970,369,189,23,115,1567,14.2883
+Swing v2.1,experimental,tramo_2_reinicio,5000,9999,10000,14712,4712,14712,0,20,100,2147,13.563
+Swing v2.1,experimental,tramo_3_reinicio,10000,14999,10000,9499,-501,9499,0,6,30,1431,13.0924
+Swing v2.1,experimental,tramo_4_reinicio,15000,19999,10000,12109,2109,55,123,6,30,1353,13.038
+Swing v3,placa_actual,completa_continua,0,19999,10000,36339,26339,11643,252,112,560,9605,24.5088
+Swing v3,placa_actual,primera_mitad_reinicio,0,9999,10000,35473,25473,35473,0,60,300,4347,14.8136
+Swing v3,placa_actual,segunda_mitad_reinicio,10000,19999,10000,11863,1863,5,121,14,70,2535,22.5293
+Swing v3,placa_actual,tramo_1_reinicio,0,4999,10000,19337,9337,44,177,27,135,1839,14.6639
+Swing v3,placa_actual,tramo_2_reinicio,5000,9999,10000,16886,6886,16886,0,24,120,736,4.9853
+Swing v3,placa_actual,tramo_3_reinicio,10000,14999,10000,9798,-202,9798,0,8,40,1454,12.9221
+Swing v3,placa_actual,tramo_4_reinicio,15000,19999,10000,12109,2109,55,123,6,30,1353,13.038
+Swing v3.1,experimental,completa_continua,0,19999,10000,37899,27899,13203,252,102,510,9943,24.2052
+Swing v3.1,experimental,primera_mitad_reinicio,0,9999,10000,38233,28233,38233,0,58,290,4807,14.7986
+Swing v3.1,experimental,segunda_mitad_reinicio,10000,19999,10000,11476,1476,10,117,12,60,2496,22.8362
+Swing v3.1,experimental,tramo_1_reinicio,0,4999,10000,20970,10970,369,189,23,115,1567,14.2883
+Swing v3.1,experimental,tramo_2_reinicio,5000,9999,10000,16258,6258,16258,0,20,100,2024,13.563
+Swing v3.1,experimental,tramo_3_reinicio,10000,14999,10000,9499,-501,9499,0,6,30,1431,13.0924
+Swing v3.1,experimental,tramo_4_reinicio,15000,19999,10000,12109,2109,55,123,6,30,1353,13.038
+Ancla reserva 2000,ensayo_adicional,completa_continua,0,19999,10000,12113,2113,2019,103,26,130,9888,51.1722
+Ancla reserva 2000,ensayo_adicional,primera_mitad_reinicio,0,9999,10000,15385,5385,15385,0,16,80,5340,45.2888
+Ancla reserva 2000,ensayo_adicional,segunda_mitad_reinicio,10000,19999,10000,7879,-2121,1999,60,6,30,6031,48.834
+Ancla reserva 2000,ensayo_adicional,tramo_1_reinicio,0,4999,10000,8611,-1389,2071,60,3,15,5340,45.2888
+Ancla reserva 2000,ensayo_adicional,tramo_2_reinicio,5000,9999,10000,13004,3004,13004,0,8,40,502,4.336
+Ancla reserva 2000,ensayo_adicional,tramo_3_reinicio,10000,14999,10000,10521,521,2084,59,5,25,2124,17.1984
+Ancla reserva 2000,ensayo_adicional,tramo_4_reinicio,15000,19999,10000,7531,-2469,2043,56,1,5,4088,40.2243
+Ancla periodo 160,ensayo_adicional,completa_continua,0,19999,10000,12654,2654,2952,99,26,130,9504,48.5294
+Ancla periodo 160,ensayo_adicional,primera_mitad_reinicio,0,9999,10000,15818,5818,15818,0,16,80,4628,40.4192
+Ancla periodo 160,ensayo_adicional,segunda_mitad_reinicio,10000,19999,10000,8101,-1899,3005,52,5,25,5304,44.0056
+Ancla periodo 160,ensayo_adicional,tramo_1_reinicio,0,4999,10000,8694,-1306,3026,52,3,15,4628,40.4192
+Ancla periodo 160,ensayo_adicional,tramo_2_reinicio,5000,9999,10000,12533,2533,12533,0,8,40,402,3.7978
+Ancla periodo 160,ensayo_adicional,tramo_3_reinicio,10000,14999,10000,10441,441,3005,52,5,25,1872,15.5314
+Ancla periodo 160,ensayo_adicional,tramo_4_reinicio,15000,19999,10000,7839,-2161,3037,49,1,5,3577,35.2692
+Swing v2.1 espera 384,ensayo_adicional,completa_continua,0,19999,10000,39497,29497,14801,252,100,500,11964,26.6405
+Swing v2.1 espera 384,ensayo_adicional,primera_mitad_reinicio,0,9999,10000,38381,28381,38381,0,56,280,5757,14.829
+Swing v2.1 espera 384,ensayo_adicional,segunda_mitad_reinicio,10000,19999,10000,11968,1968,12,122,12,60,3043,25.7032
+Swing v2.1 espera 384,ensayo_adicional,tramo_1_reinicio,0,4999,10000,23555,13555,11,216,20,100,1728,8.506
+Swing v2.1 espera 384,ensayo_adicional,tramo_2_reinicio,5000,9999,10000,14712,4712,14712,0,20,100,2147,13.563
+Swing v2.1 espera 384,ensayo_adicional,tramo_3_reinicio,10000,14999,10000,10385,385,10385,0,6,30,1454,12.2814
+Swing v2.1 espera 384,ensayo_adicional,tramo_4_reinicio,15000,19999,10000,11473,1473,7,117,6,30,1816,17.7223
+Swing v3.1 espera 384,ensayo_adicional,completa_continua,0,19999,10000,43743,33743,19047,252,100,500,11964,24.3393
+Swing v3.1 espera 384,ensayo_adicional,primera_mitad_reinicio,0,9999,10000,42451,32451,42451,0,56,280,5336,14.829
+Swing v3.1 espera 384,ensayo_adicional,segunda_mitad_reinicio,10000,19999,10000,11968,1968,12,122,12,60,3043,25.7032
+Swing v3.1 espera 384,ensayo_adicional,tramo_1_reinicio,0,4999,10000,23555,13555,11,216,20,100,1728,8.506
+Swing v3.1 espera 384,ensayo_adicional,tramo_2_reinicio,5000,9999,10000,16258,6258,16258,0,20,100,2024,13.563
+Swing v3.1 espera 384,ensayo_adicional,tramo_3_reinicio,10000,14999,10000,10385,385,10385,0,6,30,1454,12.2814
+Swing v3.1 espera 384,ensayo_adicional,tramo_4_reinicio,15000,19999,10000,11473,1473,7,117,6,30,1816,17.7223
+No operar,referencia,completa_continua,0,19999,10000,10000,0,10000,0,0,0,0,0.0
+No operar,referencia,primera_mitad_reinicio,0,9999,10000,10000,0,10000,0,0,0,0,0.0
+No operar,referencia,segunda_mitad_reinicio,10000,19999,10000,10000,0,10000,0,0,0,0,0.0
+No operar,referencia,tramo_1_reinicio,0,4999,10000,10000,0,10000,0,0,0,0,0.0
+No operar,referencia,tramo_2_reinicio,5000,9999,10000,10000,0,10000,0,0,0,0,0.0
+No operar,referencia,tramo_3_reinicio,10000,14999,10000,10000,0,10000,0,0,0,0,0.0
+No operar,referencia,tramo_4_reinicio,15000,19999,10000,10000,0,10000,0,0,0,0,0.0
+Comprar y mantener del banco,referencia,completa_continua,0,19999,10000,6497,-3503,29,66,1,5,7788,61.962
+Comprar y mantener del banco,referencia,primera_mitad_reinicio,0,9999,10000,10853,853,29,66,1,5,6402,56.9117
+Comprar y mantener del banco,referencia,segunda_mitad_reinicio,10000,19999,10000,6035,-3965,155,60,1,5,6960,60.8658
+Comprar y mantener del banco,referencia,tramo_1_reinicio,0,4999,10000,7223,-2777,29,66,1,5,6402,56.9117
+Comprar y mantener del banco,referencia,tramo_2_reinicio,5000,9999,10000,15296,5296,44,93,1,5,2976,22.6191
+Comprar y mantener del banco,referencia,tramo_3_reinicio,10000,14999,10000,8735,-1265,155,60,1,5,3000,26.2352
+Comprar y mantener del banco,referencia,tramo_4_reinicio,15000,19999,10000,6890,-3110,128,69,1,5,5037,49.7089

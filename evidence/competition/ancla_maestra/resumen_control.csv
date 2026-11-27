@@ -1,0 +1,11 @@
+escala,regla,rondas,mediana,delta_pareada,mejor,igual,peor,perdidas,al_menos_15610,al_menos_23000,caida_mediana_pct,comision_compra_mediana,comision_total_mediana,comision_total_max
+inicio128_banda25,SW1,1,13086,0,0,1,0,0,0,0,98.55,960,1730,1730
+inicio128_banda25,lote8,1,13217,131,1,0,0,0,0,0,98.55,940,1715,1715
+inicio128_banda25,rebote,1,13974,888,1,0,0,0,0,0,98.53,1020,1815,1815
+inicio128_banda25,salida,1,11518,-1568,0,0,1,0,0,0,98.63,1760,3335,3335
+inicio128_banda25,rebote_salida,1,13022,-64,0,0,1,0,0,0,98.65,1880,3550,3550
+price,SW1,2,11345.5,0.0,0,2,0,0,0,0,41.805,57.5,97.5,125
+price,lote8,2,11294.0,-51.5,1,0,1,0,0,0,41.715,45.0,82.5,100
+price,rebote,2,11115.0,-230.5,1,0,1,0,0,0,37.245000000000005,47.5,80.0,90
+price,salida,2,10163.0,-1182.5,0,0,2,1,0,0,40.865,80.0,145.0,225
+price,rebote_salida,2,9660.0,-1685.5,0,0,2,2,0,0,36.51,60.0,105.0,140

@@ -1,5 +1,7 @@
 # Validación pendiente con Go Board y FPGA maestra
 
+Este documento conserva los procedimientos y el estado de las pruebas de noviembre. Para las observaciones posteriores de la maestra y el selector instalado, consultar [Ancla en la maestra](../evidence/competition/ancla_maestra/README.md) y el [selector de cuatro opciones](../evidence/competition/selector4_display/README.md). Las lecturas de flash archivadas y su recuperación se describen en la [guía de respaldo](estructura_y_respaldo.md).
+
 **Estado al 17 de noviembre de 2026.** El usuario observó D2 en la prueba interna de `swing21` y después cargó la imagen de competencia. La lectura de la flash coincidió con esa imagen y CDONE quedó alto. Los registros de programación están en [evidence/physical](../evidence/physical/diagnostico_2026-11-17.md). Sigue pendiente la ronda por el conector SPI con la maestra del curso.
 
 El reset de 63 ciclos dura aproximadamente 2,52 µs a 25 MHz. El testbench suministrado espera 4 µs antes de iniciar la primera trama. En la prueba interna de actividad la primera selección ocurre aproximadamente a los 10,24 µs. Falta comprobar el arranque con la maestra externa.
@@ -31,7 +33,7 @@ Se extrajo la red lógica del bitstream de competencia scaled y se simularon sus
 
 ## Práctica META para la sesión del 18 de noviembre
 
-El usuario indicó que tendrá acceso a la maestra el miércoles 18. Para la primera conexión conviene comprobar la serie de control anterior. Si la maestra permite enviar META, iniciar una ronda nueva desde el tick 0 tras reiniciar ambas placas. La secuencia vigente se encuentra en `tb/practica.csv`. Para esa secuencia y el firmware `scaled`, en RTL el patrimonio al completar 2.000 precios es 10.176. Al completar los 20.000 es 8.714, con 136 operaciones, 680 de comisión y cero acciones. El archivo de resultados `evidence/rtl/scaled/practica_meta/decisiones.csv` conserva el saldo por tick.
+El usuario indicó que tendría acceso a la maestra el miércoles 18. Para esa sesión se preparó una práctica META, conservada como antecedente en `tb/practica_meta.csv`; en ese momento estaba instalada como `tb/practica.csv`. La práctica actual de `tb/practica.csv` es la multimercado original y es la autorizada para la entrega y las autopruebas. Con la serie META de aquella etapa y el firmware `scaled`, en RTL el patrimonio al completar 2.000 precios fue 10.176. Al completar los 20.000 fue 8.714, con 136 operaciones, 680 de comisión y cero acciones. El archivo de resultados `evidence/rtl/scaled/practica_meta/decisiones.csv` conserva el saldo por tick.
 
 Desde la raíz, `python3 tools/verificar_ronda.py captura.csv --ticks 20000 --variante scaled` reconstruye el patrimonio a partir de los bytes observados. Si el laboratorio usa su propia serie, la referencia debe calcularse con los precios de esa captura.
 

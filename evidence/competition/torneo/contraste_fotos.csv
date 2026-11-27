@@ -1,0 +1,4 @@
+mercado,fecha_inicio_candidata,fecha_fin_candidata,ticks,puntos,r_ajuste_pares,r_control_impares,r_todos,r_otra_semana,precio_crudo_inicial,precio_crudo_cartel,byte_inicial,byte_cartel,pendiente_dos_puntos
+AAPL,2022-07-15T09:30:00-04:00,2022-09-23T13:56:00-04:00,19377,33,0.993,0.978,0.985,0.818,147.52,147.11,112,115,-1079.4
+TSLA,2022-01-07T15:00:00-05:00,2022-03-17T15:59:00-04:00,18390,33,0.988,0.979,0.983,0.58,343.94,290.64,212,172,258.1
+META,2022-02-23T12:00:00-05:00,2022-05-06T14:20:00-04:00,20031,33,0.975,0.987,0.98,0.436,202.23,204.8644,165,181,1228.2

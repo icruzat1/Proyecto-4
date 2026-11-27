@@ -1,0 +1,15 @@
+{
+  "imagen_sha256": "b95cec7d826eae2acf6dfda25772f11acb96b78ac0a10ac5276c993cde6a3228",
+  "imagen_comparada_con_lecturas_finales": true,
+  "programa_verify_ok": true,
+  "cdone_alto": true,
+  "registros": [
+    "build/flash_mac/p4_flash__9nt40jn/program.log",
+    "build/flash_mac/p4_flash__9nt40jn/verificacion_final.log",
+    "build/flash_mac/p4_flash_sllwpfo9/verificacion_final.log"
+  ],
+  "fecha_archivos_local": "2026-11-25T01:47:05",
+  "confirmacion_visual": false,
+  "maestra_verificada": false,
+  "incidencia": "El usuario informó un bucle al cambiar de estrategia. Sin reproducir en simulación secuencial; diagnóstico físico pendiente."
+}

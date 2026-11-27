@@ -3,15 +3,65 @@
 Arquitectura de Computadores, Universidad de los Andes, semestre 2026-2.
 Entrega: **27 de noviembre de 2026, 10:00**. Competencia y defensa: **10:30**, Santiago. El usuario podrá acceder a la maestra el miércoles 18 de noviembre. La prueba indicada en el enunciado figura para el 19. Estas fechas sustituyen el 24 impreso en el [enunciado](https://chatgpt.com/library?file_id=libfile_fde3_f-e6b073fafb108191b7d327e055e6041c_da192ca8c21881918569c8dedc38c031&account_id=personal).
 
-## Candidata para la prueba con la maestra
+## Cómo encontrar los archivos
 
-**Ancla** se preparó para competir en mercados desconocidos. De 1.210 rondas reservadas ganó a comprar y mantener en 1.058 y terminó entre las tres primeras de nueve estrategias locales en 556. Swing30 continúa como respaldo con mejor resultado en ambas prácticas públicas. El 17 de noviembre Ignacio observó D2 en la autoprueba de 288 respuestas. La Go Board quedó con la imagen de competencia de Ancla verificada en flash y CDONE alto. Queda la primera ronda con la maestra externa. El procedimiento y la comparación están en [Ancla](evidence/competition/ancla/README.md).
+| Ruta | Contenido |
+|---|---|
+| `rtl/`, `sw/` y `goboard.pcf` | Hardware, programas de las estrategias y asignación de pines. |
+| `tb/` | Bancos de prueba y prácticas; `tb/original/` conserva el banco recibido del curso. |
+| `strategy/` y `tools/` | Modelos de referencia, ensamblador, simulación y herramientas de validación. |
+| `experiments/` y `evidence/` | Ensayos, resultados y registros de las distintas etapas, incluidas variantes anteriores. |
+| `docs/` | Protocolo, hardware, defensa, procedimiento y presentación de la prueba maestra. |
+| `output/` | Paquetes y PDF; la [comparación actualizada de Ancla y Swing](output/pdf/Comparacion_Ancla_Swing_Practicas.pdf) conserva los resultados históricos. |
+| `build/` | Archivos locales de trabajo y compilación; Git los ignora. |
+
+El [video de la competencia](evidence/competition/Competencia.mp4), la [presentación para la maestra](docs/Presentacion_Prueba_Maestra.pdf) y el [respaldo de las lecturas de flash](evidence/physical/respaldo_flash_mac.zip) se conservan con el proyecto. La [guía de estructura y respaldo](docs/estructura_y_respaldo.md) explica qué se limpió y cómo recuperar los archivos de trabajo anteriores.
+
+## Ancla para la maestra
+
+La referencia física es **Ancla original en SW1**. En Apple de julio de 2022, el equipo fue la Fila 5. Marcó 9.772 el día 50 y terminó con 11.275, frente a 15.610 del ganador. En las capturas de Tesla y Meta el equipo fue observador.
+
+Desde el 25 de noviembre la elección se basa exclusivamente en históricos fechados de **Netflix, Apple, Tesla, AMD y Meta**. Cada empresa pesa un quinto en la comparación equilibrada. La práctica multimercado del curso sirve para validar el firmware y preparar la entrega. Las comparaciones por período, las reglas de compra y los comandos de VS Code están en el [estudio histórico de Ancla](evidence/competition/ancla_maestra/README.md).
+
+El [ensayo de comisiones y seis señales](evidence/competition/ancla_seguimiento/README.md) compara operar gratis con la tarifa real y documenta la candidata alcista. En las 35 rondas posteriores, esa candidata alcanzó 15.610 en nueve frente a siete de SW1 y terminó bajo 10.000 en once frente a siete.
+
+## Selector instalado y antecedentes
+
+La [imagen de cuatro opciones](evidence/competition/selector4_display/README.md) tiene Ancla en SW1, Swing v2.1 en SW2, Swing v3.1 en SW3 y Swing v3 original en SW4. La flash se verificó en la Go Board. Ignacio observó un bloqueo intermitente después de alternar los pulsadores muchas veces. Para la próxima ronda con la maestra, seleccionar SW1 antes del primer precio.
+
+La [imagen anterior de tres opciones](evidence/competition/selector3_display/README.md) y las [comparaciones históricas de Swing](evidence/competition/mejoras_cinco/README.md) documentan las configuraciones previas. Los resultados que siguen corresponden a esas etapas.
+
+## Swing30 v3 para la práctica multimercado
+
+Swing30 v3 cerró en **36.339** frente a **33.794** de la v2 con los 20.000 precios de `tb/practica.csv`. Si una posición comprada por encima de 76 ganó al menos 16 puntos por acción, la v3 empieza a vender cuando el precio cae 8 desde su máximo. Ambas estrategias cerraron en **11.863** al reiniciar en el tick 10.000. La comprobación con la maestra física sigue pendiente.
+
+El [paquete Swing30 v3](output/Entrega_Swing30_v3.zip) contiene el informe, las imágenes y las pruebas reproducibles. Los [resultados y las instrucciones](evidence/competition/swing30_v3/README.md) incluyen la cartera por tick, los reinicios y la sensibilidad al punto de partida. Desde la raíz, `python3 tools/evaluar_swing30_v3.py --rtl verilator` repite las doce simulaciones.
+
+## Comparación histórica por empresa
+
+La [medición histórica por empresa](evidence/competition/swing_60_mercados/README.md) compara el Swing30 original, la v2 y la v3 en las mismas 60 rondas de Apple, AMD, Meta y Netflix. En este ensayo complementario las medianas fueron 10.144, 9.804 y 9.807. Los aciertos al cierre de 23.000 o más fueron uno, uno y dos.
+
+## Resultados de Swing30 v2 con la práctica multimercado
+
+Con el archivo original `tb/practica.csv` y los 20.000 ticks en orden, Swing30 cerró en **31.739** y Swing30 v2 en **33.794**. La caída máxima relativa de la v2 fue **26,27 %** y la peor latencia medida fue **429 ciclos** a 25 MHz. El programa lee los precios uno a uno y ejecuta cada orden al precio del tick siguiente.
+
+El [paquete de entrega](output/Entrega_Swing30_v2.zip) incluye el informe, el código, la serie multimercado, las dos imágenes para placa y la traza por tick. La [comparación por tramos](evidence/competition/practica_multimercado/README.md) documenta la corrida continua y cuatro reinicios de 5.000 ticks. El CSV identifica cada observación con `tick` y `price`. Los cortes permiten examinar toda la serie sin asignar empresas por inferencia.
+
+Desde la raíz, `python3 tools/comparar_practicas.py --rtl verilator` compara las dos versiones con el RTL. La imagen para recibir precios de la maestra está en [trade.bin](evidence/synthesis/swing30_v2/candidata/trade.bin).
+
+## Estrategia para la meta de 23.000
+
+El [contraste del 23 de noviembre](evidence/competition/contraste_maestra23/README.md) identifica los minutos de la práctica de META, reproduce su patrimonio y compara Swing30 con diez reglas de giro y una variante de liquidación. Swing30 se conserva como referencia de este objetivo. La comprobación con la maestra externa sigue pendiente.
+
+## Selección anterior de Ancla
+
+**Ancla** se preparó anteriormente para competir en mercados desconocidos. De 1.210 rondas reservadas ganó a comprar y mantener en 1.058 y terminó entre las tres primeras de nueve estrategias locales en 556. El 17 de noviembre Ignacio observó D2 en la autoprueba de 288 respuestas y se verificó entonces la imagen individual de Ancla. Esa carga fue sustituida el 24 de noviembre por el selector Ancla/v2/v3 descrito arriba. El procedimiento y la comparación histórica están en [Ancla](evidence/competition/ancla/README.md); no forman parte de la evaluación actual restringida a la práctica autorizada.
 
 ## Qué hace el proyecto
 
 **Variante de oscilación anterior.** La variante de oscilación (`swing`) obtuvo 23.339 en la práctica anterior y 20.684 en META, desde 10.000. En el remuestreo de META perdió capital en 15 de 30 rondas. Falta la medición en la maestra física. El procedimiento de carga, el respaldo y las comparaciones de riesgo están en [Oscilación](evidence/competition/swing/README.md).
 
-**Prueba previa de oscilación en la Go Board.** La imagen de competencia de oscilación (`swing`) se verificó byte por byte, con CDONE alto. El usuario observó D2 en la prueba interna de oscilación y los LED apagados después de cargar la imagen de competencia. La imagen anterior de segunda compra (`scaled`) también se verificó en la placa. El usuario observó D2 en la prueba interna de 288 respuestas y los cuatro LED apagados con la imagen de competencia. En la simulación RTL de 20.000 precios, la variante obtuvo 8.714 con la práctica vigente (`practica_meta.csv`, instalada como `tb/practica.csv`) y 18.512 con la anterior. Falta comprobar la comunicación por SPI con la maestra física. [Validación física](docs/validacion_fisica.md) · [Resultados de competencia](docs/competencia.md#segunda-compra-para-competencia-candidata-para-implementar).
+**Prueba previa de oscilación en la Go Board.** La imagen de competencia de oscilación (`swing`) se verificó byte por byte, con CDONE alto. El usuario observó D2 en la prueba interna de oscilación y los LED apagados después de cargar la imagen de competencia. La imagen anterior de segunda compra (`scaled`) también se verificó en la placa. El usuario observó D2 en la prueba interna de 288 respuestas y los cuatro LED apagados con la imagen de competencia. En la simulación RTL de 20.000 precios, la variante obtuvo 8.714 con la práctica META que entonces estaba instalada como `tb/practica.csv` y 18.512 con la anterior. La práctica actual de `tb/practica.csv` es la multimercado original. La comprobación de esta variante por SPI con la maestra física seguía pendiente en esa etapa. [Validación física](docs/validacion_fisica.md) · [Resultados de competencia](docs/competencia.md#segunda-compra-para-competencia-candidata-para-implementar).
 
 Espino recibe precios SPI, replica la cartera oficial, compara el precio con la media de los **64 precios anteriores** y publica una orden. La reversión utiliza un umbral de **8** y una posición objetivo de **16 acciones**. La orden se ejecuta al precio del tick siguiente. El mismo firmware sirve para todas las series y períodos; no contiene precios precargados.
 
@@ -141,4 +191,4 @@ Las métricas antiguas de `evidence/setup/` corresponden exclusivamente a HOLD y
 
 Se compararon 120 configuraciones y dos referencias en 72 series sintéticas, con semillas separadas de desarrollo y validación, además de ocho tramos de práctica. Se conserva reversión 64/8/16 porque la candidata ganadora de desarrollo no superó las comprobaciones fijadas. La justificación está en `docs/competencia.md`; reproducir con `python3 strategy/competition.py`. El PDF incluye la comparación ampliada.
 
-Para trabajar en este Mac, el siguiente paso operativo es la prueba de placa de `docs/validacion_fisica.md`. Windows es una plataforma adicional cuya ejecución sigue sin comprobarse. La sincronización remota depende de resolver el acceso a GitHub desde este entorno.
+Windows es una plataforma adicional cuya ejecución sigue sin comprobarse. Las observaciones de la placa y los pasos pendientes figuran en `docs/validacion_fisica.md` y en el registro de competencia; no se deben interpretar las simulaciones como pruebas físicas.

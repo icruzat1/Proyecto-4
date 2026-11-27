@@ -1,0 +1,17 @@
+escala,grupo,regla,rondas,mejora,empata,empeora,nuevas_metas,metas_perdidas,perdidas_evitadas,nuevas_perdidas,mediana_dif
+banda25,TSLA,G0-V8,2,0,0,2,0,0,0,0,-71.5
+banda25,TSLA,T5000-2,2,0,0,2,0,0,0,0,-478.5
+banda25,todos,G0-V8,2,0,0,2,0,0,0,0,-71.5
+banda25,todos,T5000-2,2,0,0,2,0,0,0,0,-478.5
+banda50,TSLA,G0-V8,2,2,0,0,0,0,0,0,113.5
+banda50,TSLA,T5000-2,2,0,0,2,0,0,0,0,-175.5
+banda50,hasta5pct,G0-V8,2,2,0,0,0,0,0,0,113.5
+banda50,hasta5pct,T5000-2,2,0,0,2,0,0,0,0,-175.5
+banda50,todos,G0-V8,2,2,0,0,0,0,0,0,113.5
+banda50,todos,T5000-2,2,0,0,2,0,0,0,0,-175.5
+extremos100,TSLA,G0-V8,2,0,0,2,0,0,0,0,-159.5
+extremos100,TSLA,T5000-2,2,1,0,1,0,0,0,0,-151.0
+extremos100,hasta5pct,G0-V8,2,0,0,2,0,0,0,0,-159.5
+extremos100,hasta5pct,T5000-2,2,1,0,1,0,0,0,0,-151.0
+extremos100,todos,G0-V8,2,0,0,2,0,0,0,0,-159.5
+extremos100,todos,T5000-2,2,1,0,1,0,0,0,0,-151.0

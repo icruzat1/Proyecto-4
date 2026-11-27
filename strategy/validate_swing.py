@@ -2,8 +2,6 @@
 import argparse
 import csv
 import hashlib
-import io
-import subprocess
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from statistics import median
@@ -21,9 +19,11 @@ PUBLIC = {}
 
 
 def load_practices():
-    old = subprocess.check_output(['git', 'show', '34b2885:tb/practica.csv'], cwd=ROOT)
-    return {name: [int(row['price']) for row in csv.DictReader(io.StringIO(data.decode()))]
-            for name, data in [('anterior', old), ('meta', (ROOT / 'tb/practica.csv').read_bytes())]}
+    publicas = {}
+    for nombre, archivo in [('anterior', 'practica.csv'), ('meta', 'practica_meta.csv')]:
+        with (ROOT / 'tb' / archivo).open(newline='', encoding='utf-8-sig') as f:
+            publicas[nombre] = [int(row['price']) for row in csv.DictReader(f)]
+    return publicas
 
 
 def init(practices):

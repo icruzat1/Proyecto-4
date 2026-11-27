@@ -1,0 +1,34 @@
+{
+  "sha_bin": "856b3d59dab29cd6f97b770b1e3b8a2a7b01ca6a9a336bcb02d6c29b37a91331",
+  "precios_totales": 60000,
+  "sin_reiniciar_placa": true,
+  "programacion_fisica": false,
+  "carteras_y_decisiones_iguales": true,
+  "cadencias": [
+    {
+      "periodo_us": 10000,
+      "ciclos_max": 421,
+      "plazo": 249762,
+      "serie": "practica",
+      "patrimonio": 11917,
+      "ticks": 20000
+    },
+    {
+      "periodo_us": 1000,
+      "ciclos_max": 234,
+      "plazo": 24762,
+      "serie": "TSLA_20230119_1406",
+      "patrimonio": 10605,
+      "ticks": 20000
+    },
+    {
+      "periodo_us": 100,
+      "ciclos_max": 445,
+      "plazo": 2262,
+      "serie": "META_20240315_1126",
+      "patrimonio": 14141,
+      "ticks": 20000
+    }
+  ],
+  "total": 36663
+}

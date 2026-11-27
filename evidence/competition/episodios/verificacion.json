@@ -1,0 +1,35 @@
+{
+  "practica": {
+    "ticks_referencia_RV32E": 20000,
+    "practica_sha256": "1f0e504e7e88e77180a625146a14e5e15f114193eb63840219ecca6226573113",
+    "reglas_cuenta_independiente": 11,
+    "pasos_practica": 220000,
+    "practica_solo_funcional": true
+  },
+  "calendario": {
+    "N": {
+      "sesiones": 1300,
+      "comunes_con_otra_semilla": 1295,
+      "comunes_con_anteriores": 1300
+    },
+    "O": {
+      "sesiones": 1300,
+      "comunes_con_otra_semilla": 829,
+      "comunes_con_anteriores": 1002
+    },
+    "P": {
+      "sesiones": 1300,
+      "comunes_con_otra_semilla": 1295,
+      "comunes_con_anteriores": 1299
+    },
+    "Q": {
+      "sesiones": 1300,
+      "comunes_con_otra_semilla": 829,
+      "comunes_con_anteriores": 1163
+    }
+  },
+  "cotejos_historicos_episodios": 1600000,
+  "cotejos_historicos_asignacion": 1400000,
+  "sistema": "macOS",
+  "FPGA_fisica": false
+}

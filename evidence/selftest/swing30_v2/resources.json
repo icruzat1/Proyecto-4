@@ -1,0 +1,13 @@
+{
+  "variant": "swing30_v2",
+  "physical_test": false,
+  "lut4": 1076,
+  "bram": 15,
+  "logic_cells": 1273,
+  "bitstream_sha256": "8267f703fd203a97d34c31eae849d17ce700dcd65b9992e045c89baac2dc61cd",
+  "bitstream_bytes": 32220,
+  "ticks": 288,
+  "fmax_mhz": 45.85,
+  "spi_vector_sha256": "b9d43d72e7c6cd2139dc8ad0a22e26e28ac1347fe6eaa4a374fd6b15677638e2",
+  "competition_sha256": "09b6347249f27a807531631a814b81283ce995df1a595f41aa5dae7ed382ec90"
+}

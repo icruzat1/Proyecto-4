@@ -15,6 +15,8 @@ from swing import SwingTrader
 from swing21 import ExperimentalTrader
 from ancla import AnclaTrader
 from swing30 import Swing30Trader
+from swing30_v2 import Swing30V2Trader
+from swing30_v3 import Swing30V3Trader
 from swing30_protected import ProtectedSwing30Trader
 from assemble import assemble
 
@@ -29,8 +31,20 @@ def run(name, arguments):
     return completed.stdout
 
 
-def fixture(test, trader):
-    if trader is AnclaTrader:
+def fixture(test, trader, practica_ancla=False):
+    if trader is AnclaTrader and practica_ancla:
+        from comparar_practicas import leer_practica
+        # El tramo contiene compras parciales y dos ventas en varios lotes.
+        prices = leer_practica()[4672:4960]
+    elif trader is Swing30V3Trader:
+        from comparar_practicas import leer_practica
+        # En esta secuencia la v3 vende al devolver parte de una subida de 18.
+        prices = leer_practica()[9072:9360]
+    elif trader is Swing30V2Trader:
+        from comparar_practicas import leer_practica
+        # El banco de 288 tramas incluye un refuerzo aplazado y una compra parcial.
+        prices = leer_practica()[320:608]
+    elif trader is AnclaTrader:
         prices = ([128]*4 + [116]*6 + [164]*8 + [8]*16 + [20]*3 + [24]*24
                   + [120]*180 + [105]*22 + [155]*25)
     elif trader is ProtectedSwing30Trader:
@@ -50,7 +64,26 @@ def fixture(test, trader):
         prices += [35, 32, 34, 35, 35, 12, 12, 12, 12, 12, 12, 24, 38, 50, 59, 60] + [60] * 8
         prices += [40] * (288 - len(prices))
     _, rows = simulate_trader(prices, trader(), trace=True)
-    if trader is AnclaTrader:
+    if trader is AnclaTrader and practica_ancla:
+        operaciones = [(r['tick'], r['price'], r['decision'], r['shares'])
+                       for r in rows if r['decision'] != '00']
+        esperadas = [(30, 74, '7f', 63), (33, 73, '5f', 94),
+                     (150, 91, 'bf', 31), (187, 77, '7f', 94),
+                     (189, 74, '4c', 106), (230, 92, 'bf', 43),
+                     (266, 94, 'ab', 0)]
+        if operaciones != esperadas or rows[-1]['cash'] != 12872:
+            raise RuntimeError('Las operaciones de control de Ancla difieren de la práctica.')
+    elif trader is Swing30V3Trader:
+        operaciones = [(r['tick'], r['price'], r['decision'], r['shares'])
+                       for r in rows if r['decision'] != '00']
+        if operaciones != [(126, 146, '7f', 63), (286, 156, 'bf', 0)] or rows[-1]['cash'] != 10620:
+            raise RuntimeError('La compra y la salida por retroceso de la autoprueba v3 difieren.')
+    elif trader is Swing30V2Trader:
+        operaciones = [(r['tick'], r['decision'], r['shares']) for r in rows if r['decision'] != '00']
+        if (len(rows) != 288 or rows[-1]['cash'] != 10722
+                or operaciones != [(71, '7f', 63), (73, '7f', 79), (79, 'bf', 16), (80, '90', 0)]):
+            raise RuntimeError('El tramo de práctica difiere de las operaciones de control de Swing30 v2.')
+    elif trader is AnclaTrader:
         checkpoints = [(r['cash'], r['shares']) for r in (rows[7], rows[17], rows[36], rows[-1])]
         if checkpoints != [(3035, 60), (12870, 0), (3970, 1008), (91208, 0)]:
             raise RuntimeError('El vector debe cubrir reserva, acumulación y venta en varios lotes.')
@@ -113,13 +146,17 @@ def main():
     import os
     os.chdir(ROOT)
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--variant', choices=('ancla', 'swing', 'swing21', 'swing30', 'swing30p', 'channel100r'), default='swing')
+    parser.add_argument('--variant', choices=('ancla', 'swing', 'swing21', 'swing30', 'swing30_v2', 'swing30_v3', 'swing30p', 'channel100r'), default='swing')
+    parser.add_argument('--practica-ancla', action='store_true',
+                        help='Usa 288 precios de practica.csv para generar otra autoprueba de Ancla.')
     args = parser.parse_args()
     variant = args.variant
-    build = Path('build') / variant / 'pines'
-    test = Path('evidence/selftest') / variant
+    if args.practica_ancla and variant != 'ancla':
+        parser.error('--practica-ancla requiere --variant ancla.')
+    build = Path('build') / variant / ('pines_practica' if args.practica_ancla else 'pines')
+    test = Path('evidence/selftest') / ('ancla_practica' if args.practica_ancla else variant)
     image = Path('evidence/synthesis') / variant / ('experimental' if variant == 'swing21' else 'candidata')
-    trader = {'ancla': AnclaTrader, 'swing': SwingTrader, 'swing21': ExperimentalTrader, 'swing30': Swing30Trader, 'swing30p': ProtectedSwing30Trader, 'channel100r': ReserveTrader}[variant]
+    trader = project.TRADERS[variant]
     build.mkdir(parents=True, exist_ok=True)
     test.mkdir(parents=True, exist_ok=True)
     manifest = json.loads((image/'resources.json').read_text())
@@ -135,7 +172,7 @@ def main():
         expected_hex = '\n'.join(words + ['00000000'] * (512 - len(words))) + '\n'
     if (image/'trade.hex').read_text() != expected_hex:
         raise RuntimeError('El HEX de competencia no coincide con el assembly de la variante.')
-    fixture(test, trader)
+    fixture(test, trader, practica_ancla=args.practica_ancla)
     pcf = build/'led.pcf'
     pcf.write_text('\n'.join(line for line in Path('goboard.pcf').read_text().splitlines()
                               if line.startswith(('set_io i_Clk ', 'set_io o_LED['))) + '\n')

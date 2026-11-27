@@ -1,0 +1,15 @@
+practica,fuente,metodo,ticks,exactos,error_hasta1,error_max,minimo,maximo,abre,swing30
+meta,Syncster,MCO,20000,19653,20000,1,100,255,165,33368
+meta,Syncster,minimax,20000,19993,20000,1,100,255,165,32968
+meta,Syncster,curso,20000,20000,20000,0,100,255,165,32968
+meta,Syncster,central_128_508,20000,0,0,42,58,224,128,28228
+meta,Syncster,solo_apertura,20000,2376,7596,6,95,255,165,22799
+meta,Syncster,solo_pendiente,20000,0,0,38,63,218,128,24902
+meta,Syncster,extremos_del_tramo,20000,19998,20000,1,100,255,165,32968
+meta,AlgoSeek,MCO,20000,19264,19999,3,100,255,165,32704
+meta,AlgoSeek,minimax,20000,1730,17973,2,100,255,166,15326
+meta,AlgoSeek,curso,20000,20000,20000,0,100,255,165,32968
+meta,AlgoSeek,central_128_508,20000,0,0,43,58,224,128,28121
+meta,AlgoSeek,solo_apertura,20000,2359,7586,6,95,255,165,22752
+meta,AlgoSeek,solo_pendiente,20000,0,0,40,62,218,128,30003
+meta,AlgoSeek,extremos_del_tramo,20000,18917,19999,3,100,255,166,27201

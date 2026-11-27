@@ -1,0 +1,82 @@
+[
+  {
+    "prueba": "inicio_1408_sw1",
+    "inicio": 1408,
+    "ticks": 400,
+    "switches": 1,
+    "cambio_tick": 100,
+    "switches_despues": 8,
+    "patrimonio": 9225,
+    "sha_vector": "89f6a64e4d4c97e5450d49cde0691b69321556fb0fb5345fba67b28706c38587"
+  },
+  {
+    "prueba": "inicio_1408_sw2",
+    "inicio": 1408,
+    "ticks": 400,
+    "switches": 2,
+    "cambio_tick": 100,
+    "switches_despues": 8,
+    "patrimonio": 10000,
+    "sha_vector": "66b18f61a2f8b57a57980a1f88595f497baa2ac8b58f763796577addc2cd4747"
+  },
+  {
+    "prueba": "inicio_1408_sw4",
+    "inicio": 1408,
+    "ticks": 400,
+    "switches": 4,
+    "cambio_tick": 100,
+    "switches_despues": 8,
+    "patrimonio": 10000,
+    "sha_vector": "66b18f61a2f8b57a57980a1f88595f497baa2ac8b58f763796577addc2cd4747"
+  },
+  {
+    "prueba": "inicio_1408_sw8",
+    "inicio": 1408,
+    "ticks": 400,
+    "switches": 8,
+    "cambio_tick": 100,
+    "switches_despues": 2,
+    "patrimonio": 9437,
+    "sha_vector": "78e8db4039e48342571bd64b6627128552b646723cf6a9d391da5be20149f2ee"
+  },
+  {
+    "prueba": "inicio_9056_sw1",
+    "inicio": 9056,
+    "ticks": 400,
+    "switches": 1,
+    "cambio_tick": 100,
+    "switches_despues": 8,
+    "patrimonio": 10944,
+    "sha_vector": "e3a6143666f0b6bf32f85937ddfe852195aa54521cd324dd707bf7a65cce94ec"
+  },
+  {
+    "prueba": "inicio_9056_sw2",
+    "inicio": 9056,
+    "ticks": 400,
+    "switches": 2,
+    "cambio_tick": 100,
+    "switches_despues": 8,
+    "patrimonio": 11066,
+    "sha_vector": "e5b75982a8a2ef99734d566699e149c8ad093479ddecce777fada3f405199ef1"
+  },
+  {
+    "prueba": "inicio_9056_sw4",
+    "inicio": 9056,
+    "ticks": 400,
+    "switches": 4,
+    "cambio_tick": 100,
+    "switches_despues": 8,
+    "patrimonio": 10620,
+    "sha_vector": "694a4a3ff7499244134b7aa117d1ec00b6d711946aa5e91c39c507c00628202c"
+  },
+  {
+    "prueba": "inicio_9056_sw8",
+    "inicio": 9056,
+    "ticks": 400,
+    "switches": 8,
+    "cambio_tick": 100,
+    "switches_despues": 2,
+    "patrimonio": 10620,
+    "sha_vector": "694a4a3ff7499244134b7aa117d1ec00b6d711946aa5e91c39c507c00628202c"
+  }
+]

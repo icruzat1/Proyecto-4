@@ -1,0 +1,8 @@
+Tick 184 MOSI=149 MISO=7f
+Tick 236 MOSI=162 MISO=bf
+Tick 252 MOSI=148 MISO=00
+Tick 253 MOSI=148 MISO=00
+Tick 254 MOSI=150 MISO=00
+Tick 255 MOSI=149 MISO=00
+PASS 256/256 respuestas SPI en los pines de la imagen de competencia
+tb/tb_competencia_pines.sv:47: $finish called at 25604000000 (1ps)

@@ -1,0 +1,43 @@
+{
+  "semilla": 2026112432,
+  "activos_cupo_y_minutos": {
+    "AMD": [
+      12,
+      80230
+    ],
+    "META": [
+      12,
+      80517
+    ],
+    "AMZN": [
+      1,
+      7618
+    ],
+    "MSFT": [
+      2,
+      8575
+    ],
+    "NVDA": [
+      2,
+      4997
+    ],
+    "PYPL": [
+      2,
+      2222
+    ],
+    "AAPL": [
+      0,
+      0
+    ],
+    "NFLX": [
+      0,
+      0
+    ]
+  },
+  "excluidos": [
+    "feedback_23k/bloques_nuevos.csv",
+    "contraste_maestra23/reserva_fechas.csv",
+    "senales_paralelas/sorteo_52.csv",
+    "ventanas_52/rondas.csv"
+  ]
+}

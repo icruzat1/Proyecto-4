@@ -1,0 +1,32 @@
+{
+  "archivos": {
+    "hf_AMD.parquet": "3b0ffd18282dc4d6b69ff4f0195408d008ea89753570a7c8987a00dc310ebc60",
+    "hf_META.parquet": "52906b63cf817d7565cd7df9887abd7608acd2d7da2d931d28d38684a9fed4c0"
+  },
+  "fuente": "syncster-data/historical-market-data",
+  "omitidos": [
+    {
+      "fin": "2019-01-29",
+      "inicio": "2018-11-12",
+      "mercado": "AMD"
+    },
+    {
+      "fin": "2020-02-10",
+      "inicio": "2019-11-25",
+      "mercado": "AMD"
+    },
+    {
+      "fin": "2019-01-29",
+      "inicio": "2018-11-12",
+      "mercado": "META"
+    },
+    {
+      "fin": "2020-02-10",
+      "inicio": "2019-11-25",
+      "mercado": "META"
+    }
+  ],
+  "revision": "eff0dac55d843b3b83caec819efa213021a3e3e5",
+  "semilla": 20261125,
+  "zona": "America/New_York"
+}

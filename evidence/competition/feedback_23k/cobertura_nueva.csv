@@ -1,0 +1,7 @@
+mercado,fuente,desde,hasta,sesiones,faltantes,ventanas_admisibles,huecos
+AAPL,AAPL.parquet,2021-10-14,2021-12-31,55,0,1,
+META,FB.parquet,2021-10-14,2022-06-08,164,0,3,
+NFLX,NFLX.parquet,2021-10-14,2021-12-31,55,0,1,
+AAPL,panel.parquet,2022-01-03,2025-06-27,874,0,16,
+NFLX,panel.parquet,2022-01-03,2025-06-27,874,0,14,
+AMD,AMD.parquet,2023-10-02,2025-12-31,565,0,10,

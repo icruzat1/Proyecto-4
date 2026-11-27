@@ -1,5 +1,16 @@
+# Productos reconstruibles y cachés locales.
 build/
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
 .DS_Store
+Thumbs.db
 sw/trade.hex
+
+# Configuración local que podría contener credenciales.
+.env
+.env.*
+!.env.example

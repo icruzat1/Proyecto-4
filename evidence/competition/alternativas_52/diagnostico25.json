@@ -1,0 +1,61 @@
+{
+  "SW1": {
+    "media_23_sin_dos_extremos_SW1": 11659.83,
+    "supera_sw1": 0,
+    "empata_sw1": 25,
+    "bajo_sw1": 0,
+    "comision_mediana": 40,
+    "sin_ordenes": 0,
+    "diferencia_mediana_sin_tarifa": 46
+  },
+  "reserva_profunda": {
+    "media_23_sin_dos_extremos_SW1": 12148,
+    "supera_sw1": 11,
+    "empata_sw1": 0,
+    "bajo_sw1": 14,
+    "comision_mediana": 80,
+    "sin_ordenes": 0,
+    "diferencia_mediana_sin_tarifa": 89
+  },
+  "rango256_coste": {
+    "media_23_sin_dos_extremos_SW1": 12330.22,
+    "supera_sw1": 7,
+    "empata_sw1": 0,
+    "bajo_sw1": 18,
+    "comision_mediana": 145,
+    "sin_ordenes": 0,
+    "diferencia_mediana_sin_tarifa": 155
+  },
+  "tabla1024_lenta": {
+    "media_23_sin_dos_extremos_SW1": 9648.78,
+    "supera_sw1": 8,
+    "empata_sw1": 0,
+    "bajo_sw1": 17,
+    "comision_mediana": 0,
+    "sin_ordenes": 22,
+    "diferencia_mediana_sin_tarifa": 0
+  },
+  "apple_julio": {
+    "con_tarifa": {
+      "patrimonio": 11383,
+      "ordenes": 11,
+      "comisiones": 55,
+      "comprar_mantener": 11327,
+      "caida_pct": 11.24
+    },
+    "sin_tarifa": {
+      "patrimonio": 11439,
+      "ordenes": 9,
+      "comisiones": 0,
+      "comprar_mantener": 11332,
+      "caida_pct": 11.14
+    }
+  },
+  "claves_dos_extremos": [
+    "AMD_20250207_1159",
+    "META_20250218_1307"
+  ],
+  "solapan_auxiliar": 22,
+  "sesiones_solapadas": 930,
+  "observaciones": 500000
+}

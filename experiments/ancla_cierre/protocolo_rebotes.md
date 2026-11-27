@@ -1,0 +1,7 @@
+# Reventa en rebotes de menor amplitud
+
+Ensayo posterior al diagnóstico de las 67 rondas. En Ancla original, la venta ordinaria ocurre cuando la distancia entera al centro alcanza 32. Se ensaya un único cambio a 8, equivalente a cuatro unidades de precio sobre el centro frente a dieciséis. La entrada, el máximo por orden, la reserva ordinaria de 3.000, la regla de emergencia a 8 y la liquidación definitiva a 23.500 permanecen fijados. Reducir la distancia podría completar más operaciones en las 59 trayectorias que nunca llegaron a valer 23.000. Las comisiones adicionales y las ventas anticipadas podrían reducir el resultado.
+
+Se reutilizan las 67 fechas y sus tres transformaciones. Se informan aparte las 41 rondas con pocos precios saturados y las cinco reservadas en el ensayo anterior. Ya se conocían los resultados de la estrategia de referencia en ese panel. Para contrastar la modificación con otros activos se utilizan todas las ventanas previamente archivadas de MSFT, NVDA, PYPL y AMZN del panel Giro32, con su transformación de inicio móvil original. Esos siete intervalos difieren de los mercados que motivaron el cambio y habían sido usados en otros estudios del proyecto.
+
+Se compara el número de metas, pérdidas, la mediana final y la actividad. Se exige aumentar el número de metas sin elevar el número de pérdidas del panel principal antes de proponer una prueba del firmware de la variante. Una mejora limitada a los materiales conocidos requiere otra comprobación antes de elegir una imagen de competencia.

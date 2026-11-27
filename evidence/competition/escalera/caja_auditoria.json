@@ -1,0 +1,72 @@
+{
+  "solape": {
+    "DE": {
+      "NFLX": 237,
+      "AAPL": 222,
+      "TSLA": 63,
+      "AMD": 145,
+      "META": 104
+    },
+    "DF": {
+      "NFLX": 219,
+      "AAPL": 222,
+      "TSLA": 157,
+      "AMD": 82,
+      "META": 72
+    },
+    "EF": {
+      "NFLX": 233,
+      "AAPL": 234,
+      "TSLA": 119,
+      "AMD": 75,
+      "META": 100
+    }
+  },
+  "sin_uno": {
+    "SW1": {
+      "n": 228,
+      "media": 12585.166666666666,
+      "meta15": 32,
+      "meta23": 4
+    },
+    "amplitud": {
+      "n": 228,
+      "media": 11907.78947368421,
+      "meta15": 38,
+      "meta23": 3
+    },
+    "cierre_16000_amplitud": {
+      "n": 228,
+      "media": 11786.956140350878,
+      "meta15": 60,
+      "meta23": 0
+    },
+    "caja_protegida": {
+      "n": 228,
+      "media": 11805.951754385966,
+      "meta15": 60,
+      "meta23": 0
+    },
+    "recarga": {
+      "n": 228,
+      "media": 11516.495614035088,
+      "meta15": 37,
+      "meta23": 1
+    },
+    "reservasw": {
+      "n": 228,
+      "media": 12373.162280701754,
+      "meta15": 30,
+      "meta23": 3
+    }
+  },
+  "maximo_f": "AAPL_20250305_1204",
+  "f_sin_un_par": {
+    "SW1": 11770.38,
+    "amplitud": 12177.62,
+    "cierre_16000_amplitud": 11752.5,
+    "caja_protegida": 11831.46,
+    "recarga": 12390.58,
+    "reservasw": 11807.75
+  }
+}

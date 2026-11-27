@@ -1,0 +1,26 @@
+{
+  "corte": "2024-01-01",
+  "elegidas": {
+    "ciclo": {
+      "admisible_diseno": true,
+      "nombre": "G0-V8"
+    },
+    "entrada": {
+      "admisible_diseno": true,
+      "nombre": "T5000-2"
+    }
+  },
+  "firmas": {
+    "evidence/competition/ancla_cierre/fechas.csv": "830cfcab0008c7efee1217519f02bda0e47f54f511223f0b841607a7ed94f76c",
+    "evidence/competition/ancla_cierre/precios.npz": "bc105fa073ddddc5370985d9dccff79368a5aea5691b3bfed1ba5b6c27f58dc1",
+    "evidence/competition/ancla_entrada/diseno.csv": "99adb483916ce8008a3aca5fddab9968a53efa080872c386696cc9c432562bb4",
+    "experiments/ancla_cierre/candidato.py": "b066a3b305fe6ac3c07270e0da86d5a414858f3de4445486dc099a13b4e4f931",
+    "experiments/ancla_entrada/datos.py": "1046d0de1da8a6562527fbfd5748e460e98d68636fe854328468272985308223",
+    "experiments/ancla_entrada/estudiar.py": "5f02a1c22c39aab780d709912e33b17a4565efcb984562158cbc7e142e78901b",
+    "experiments/ancla_entrada/protocolo.md": "01540226e5b0738319d24444ad8da78e679e9bd8f083570850d51329bcb75893",
+    "experiments/ancla_entrada/reglas.py": "258500e2cfa8e0883838c4d111b127a170af7fda65e33c0665e4382f36b7266c",
+    "experiments/senales/evaluar.py": "9149a90683beb3f0319f03041a3c5a60b319c905156db22d594e02a88463b8ac",
+    "strategy/ancla.py": "ed3bd6f762afe89682c4f787990f17ad65087dd111f7f8aa2fa177a6d0e1f2ef",
+    "strategy/reference.py": "faf5b4a3be3f954e93a807fd0b05d20e8a3964d08ba57741bc30d72e994d64ba"
+  }
+}

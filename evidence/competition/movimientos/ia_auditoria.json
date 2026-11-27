@@ -1,0 +1,18 @@
+{
+  "sha_documentos": {
+    "Gemini": "50e103141caa003f896e361abfddf7998b1bfef1ab23dfc8aa226e6f8734686d",
+    "Claude": "1341b4649943d6b797e331bced8462f043b8e2b69e27989e9ed4effff7195f7e",
+    "Grok": "128df75642400eb52af989a894b7f7d0af80092136691de2718002703e33defe"
+  },
+  "huella_reglas": "d217de4d8b53fd83474fdfcc5aaaa66acd98300fdd0f3962d4b5ff34af80d24d",
+  "huella_protocolo": "2bcd1a9036cc159fe8da79a92c8cd0f0df80d3dcdf2d37dc39e94ebec62d4261",
+  "controles_practica_y_sinteticos": 163568,
+  "ticks_historicos_cuenta_independiente": 6400000,
+  "prefijos": [
+    39,
+    2731,
+    10469
+  ],
+  "ordenes_SW1_contrastadas": 4000000,
+  "validacion_fisica": false
+}

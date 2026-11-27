@@ -1,0 +1,45 @@
+{
+  "episodios": {
+    "L": {
+      "episodios": 40,
+      "ventanas": 17,
+      "mediana_brecha_1": 34.5,
+      "mediana_brecha_8": 0.0,
+      "dentro_dos_8": 37
+    },
+    "M": {
+      "episodios": 38,
+      "ventanas": 19,
+      "mediana_brecha_1": 34.5,
+      "mediana_brecha_8": 0.0,
+      "dentro_dos_8": 36
+    },
+    "todas": {
+      "episodios": 78,
+      "ventanas": 36,
+      "mediana_brecha_1": 34.5,
+      "mediana_brecha_8": 0.0,
+      "dentro_dos_8": 73
+    }
+  },
+  "control_100_a_98": {
+    "SW1": {
+      "acciones": 71,
+      "caja": 3032,
+      "comisiones": 10,
+      "ordenes": 2
+    },
+    "Claude": {
+      "acciones": 71,
+      "caja": 3022,
+      "comisiones": 20,
+      "ordenes": 4
+    },
+    "una_por_nivel": {
+      "acciones": 21,
+      "caja": 7937,
+      "comisiones": 5,
+      "ordenes": 1
+    }
+  }
+}

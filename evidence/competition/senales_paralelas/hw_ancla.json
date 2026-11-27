@@ -1,0 +1,23 @@
+{
+  "instrucciones": 130,
+  "sintesis": {
+    "ruta_completa": true,
+    "celdas": 1269,
+    "capacidad": 1280,
+    "lut4": 1056,
+    "bram": 12,
+    "fmax_mhz": 46.07
+  },
+  "simulaciones": [
+    {
+      "estrategia": "AnclaTrader",
+      "ticks": 20000,
+      "controles": "5/5",
+      "cierre": 10889,
+      "ordenes": 18,
+      "peor_ciclos": 393,
+      "plazo_ciclos": 2262,
+      "sha_ordenes": "dc1b7698c61f9f8aeb7afa3b1ebc880abb4638d410c2854aebeb57bd7eea9bf0"
+    }
+  ]
+}

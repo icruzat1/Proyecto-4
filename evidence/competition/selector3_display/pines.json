@@ -1,0 +1,38 @@
+[
+  {
+    "prueba": "sw1_ancla_A",
+    "ticks": 400,
+    "primer_tick_archivo": 9056,
+    "patrimonio": 10944,
+    "inicial": 1,
+    "pantalla": "A",
+    "cambio_en_tick": 100,
+    "posterior": 2,
+    "sha256_vector": "e3a6143666f0b6bf32f85937ddfe852195aa54521cd324dd707bf7a65cce94ec",
+    "primer_tick_decision_diferente_v2_v3": 301
+  },
+  {
+    "prueba": "sw2_v2_S2",
+    "ticks": 400,
+    "primer_tick_archivo": 9056,
+    "patrimonio": 11066,
+    "inicial": 2,
+    "pantalla": "S2",
+    "cambio_en_tick": 100,
+    "posterior": 4,
+    "sha256_vector": "e5b75982a8a2ef99734d566699e149c8ad093479ddecce777fada3f405199ef1",
+    "primer_tick_decision_diferente_v2_v3": 301
+  },
+  {
+    "prueba": "sw3_v3_S3",
+    "ticks": 400,
+    "primer_tick_archivo": 9056,
+    "patrimonio": 10620,
+    "inicial": 4,
+    "pantalla": "S3",
+    "cambio_en_tick": 100,
+    "posterior": 2,
+    "sha256_vector": "694a4a3ff7499244134b7aa117d1ec00b6d711946aa5e91c39c507c00628202c",
+    "primer_tick_decision_diferente_v2_v3": 301
+  }
+]

@@ -11,23 +11,21 @@ import shutil
 import statistics
 import subprocess
 import sys
+import tempfile
 
 from assemble import assemble, strip_comment
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / 'build'
 sys.path.insert(0, str(ROOT / 'strategy'))
-from channel100r import ReserveTrader
-from channel100 import ACTIONS, LOW_CUTS, OPEN_CUTS, Channel100Trader
-from ancla import AnclaTrader
-from activity import ActivityTrader
-from filtered import FilteredTrader
-from swing21 import ExperimentalTrader
-from swing30 import Swing30Trader
-from swing30_protected import ProtectedSwing30Trader
-from swing import SwingTrader
-from scaled import ScaledTrader
+from channel100 import ACTIONS, LOW_CUTS, OPEN_CUTS
+from variantes import TRADERS
 from reference import Config, simulate as reference_simulate, simulate_trader
+from generar_selector import generar as generar_selector
+from generar_selector3 import generar as generar_selector3
+from generar_selector4 import generar as generar_selector4
+from selector3 import nombre_estrategia as nombre_selector3
+from selector4 import nombre_estrategia as nombre_selector4
 
 VARIANTS = {'baseline': ('trade.s', None), 'shift': ('trade_shift.s', 'P4_SHIFT'),
             'window': ('trade_window.s', 'P4_WINDOW'),
@@ -38,6 +36,12 @@ VARIANTS = {'baseline': ('trade.s', None), 'shift': ('trade_shift.s', 'P4_SHIFT'
             'swing': ('trade_swing.s', 'P4_WINDOW'),
             'swing21': ('trade_swing21.s', 'P4_WINDOW'),
             'swing30': ('trade_swing30.s', 'P4_WINDOW'),
+            'swing30_v2': ('trade_swing30_v2.s', 'P4_WINDOW'),
+            'swing30_v3': ('trade_swing30_v3.s', 'P4_WINDOW'),
+            'selector': ('trade_ancla.s', 'P4_WINDOW'),
+            'selector3': ('trade_ancla.s', 'P4_WINDOW'),
+            'selector3_display': ('trade_ancla.s', 'P4_WINDOW'),
+            'selector4_display': ('trade_ancla.s', 'P4_WINDOW'),
             'swing30p': ('trade_swing30p.s', 'P4_WINDOW'),
             'channel100': ('trade_channel100.s', None),
             'channel100r': ('trade_channel100r.s', None)}
@@ -112,10 +116,26 @@ def labels(source):
 
 def assemble_firmware(args):
     source = (ROOT / 'sw' / VARIANTS[args.variant][0]).read_text(encoding='utf-8')
+    if args.variant == 'selector':
+        swing = (ROOT / 'sw/trade_swing30_v3.s').read_text(encoding='utf-8')
+        source = generar_selector(source, swing)
+        (BUILD / 'trade_selector.s').write_text(source, encoding='utf-8')
+    if args.variant in ('selector3', 'selector3_display'):
+        v2 = (ROOT / 'sw/trade_swing30_v2.s').read_text(encoding='utf-8')
+        v3 = (ROOT / 'sw/trade_swing30_v3.s').read_text(encoding='utf-8')
+        source = generar_selector3(source, v2, v3)
+        (BUILD / 'trade_selector3.s').write_text(source, encoding='utf-8')
+    if args.variant == 'selector4_display':
+        v21 = (ROOT / 'sw/trade_swing30_v2_1.s').read_text(encoding='utf-8')
+        v31 = (ROOT / 'sw/trade_swing30_v3_1.s').read_text(encoding='utf-8')
+        v3 = (ROOT / 'sw/trade_swing30_v3.s').read_text(encoding='utf-8')
+        source = generar_selector4(source, v21, v31, v3)
+        (BUILD / 'trade_selector4.s').write_text(source, encoding='utf-8')
     if args.variant in ('channel100', 'channel100r'):
         source += (ROOT / 'sw/channel100_signal.s').read_text(encoding='utf-8')
     words = assemble(source)
-    if len(words) > (320 if args.variant == 'swing30p' else 256):
+    max_words = 448 if args.variant in ('selector', 'selector3', 'selector3_display', 'selector4_display') else 320 if args.variant == 'swing30p' else 256
+    if len(words) > max_words:
         raise RuntimeError('El código invade los datos reservados.')
     if args.variant != 'shift' and re.search(r'^\s*slli\s', source, re.M):
         raise RuntimeError('SLLI requiere la variante shift.')
@@ -156,19 +176,39 @@ def cells_model():
 def manifest(args):
     files = [ROOT / 'sw' / VARIANTS[args.variant][0], ROOT / 'tb/tb_proyecto_4.sv',
              ROOT / 'tools/project.py', ROOT / 'tools/assemble.py', ROOT / 'strategy/reference.py',
+             ROOT / 'strategy/variantes.py',
              ROOT / 'goboard.pcf']
-    files.append(ROOT / (('strategy/swing30_protected.py' if args.variant == 'swing30p' else f'strategy/{args.variant}.py') if args.variant in ('ancla', 'activity', 'filtered', 'scaled', 'swing', 'swing21', 'swing30', 'swing30p', 'channel100', 'channel100r')
+    files.append(ROOT / (('strategy/swing30_protected.py' if args.variant == 'swing30p' else
+                          'strategy/selector4.py' if args.variant == 'selector4_display' else
+                          'strategy/selector3.py' if args.variant == 'selector3_display' else f'strategy/{args.variant}.py') if args.variant in TRADERS
                          else 'evidence/strategy/selected.json'))
-    if args.variant in ('scaled', 'swing', 'swing21', 'swing30', 'swing30p'):
+    if args.variant in ('scaled', 'swing', 'swing21', 'swing30', 'swing30p', 'swing30_v2', 'swing30_v3'):
         files.append(ROOT / 'strategy/filtered.py')
-    if args.variant in ('swing21', 'swing30', 'swing30p'):
+    if args.variant in ('swing21', 'swing30', 'swing30p', 'swing30_v2', 'swing30_v3'):
         files.append(ROOT / 'strategy/swing.py')
     if args.variant in ('channel100', 'channel100r'):
         files.append(ROOT / 'sw/channel100_signal.s')
     if args.variant == 'channel100r':
         files.append(ROOT / 'strategy/channel100.py')
-    if args.variant == 'swing30p':
+    if args.variant in ('swing30p', 'swing30_v2', 'swing30_v3'):
         files.append(ROOT / 'strategy/swing30.py')
+    if args.variant == 'swing30_v3':
+        files.append(ROOT / 'strategy/swing30_v2.py')
+    if args.variant == 'selector':
+        files.extend(ROOT / name for name in ('sw/trade_swing30_v3.s', 'tools/generar_selector.py',
+                     'strategy/ancla.py', 'strategy/swing30_v3.py', 'strategy/swing30_v2.py',
+                     'strategy/swing30.py', 'strategy/swing.py', 'strategy/filtered.py'))
+    if args.variant in ('selector3', 'selector3_display'):
+        files.extend(ROOT / name for name in ('sw/trade_swing30_v2.s', 'sw/trade_swing30_v3.s',
+                     'tools/generar_selector.py', 'tools/generar_selector3.py',
+                     'strategy/ancla.py', 'strategy/swing30_v3.py', 'strategy/swing30_v2.py',
+                     'strategy/swing30.py', 'strategy/swing.py', 'strategy/filtered.py'))
+    if args.variant == 'selector4_display':
+        files.extend(ROOT / name for name in ('sw/trade_swing30_v2_1.s', 'sw/trade_swing30_v3_1.s',
+                     'sw/trade_swing30_v3.s', 'tools/generar_selector.py', 'tools/generar_selector3.py',
+                     'tools/generar_selector4.py', 'strategy/ancla.py', 'strategy/swing30_v2_1.py',
+                     'strategy/swing30_v3_1.py', 'strategy/swing30_d6_exp.py', 'strategy/swing30_v3.py',
+                     'strategy/swing30_v2.py', 'strategy/swing30.py', 'strategy/swing.py', 'strategy/filtered.py'))
     files += sorted((ROOT / 'rtl').rglob('*.v'))
     if args.action == 'sim':
         files.append(ROOT / args.series)
@@ -183,8 +223,9 @@ def read_csv(path):
 def verify_simulation(args):
     inputs = read_csv(ROOT / args.series)[:args.ticks]
     prices = [int(row['price']) for row in inputs]
-    if args.variant in ('ancla', 'activity', 'filtered', 'scaled', 'swing', 'swing21', 'swing30', 'swing30p', 'channel100', 'channel100r'):
-        trader = {'ancla': AnclaTrader, 'filtered': FilteredTrader, 'activity': ActivityTrader, 'scaled': ScaledTrader, 'swing': SwingTrader, 'swing21': ExperimentalTrader, 'swing30': Swing30Trader, 'swing30p': ProtectedSwing30Trader, 'channel100': Channel100Trader, 'channel100r': ReserveTrader}[args.variant]()
+    if args.variant in TRADERS:
+        trader = (TRADERS[args.variant](args.switches) if args.variant in ('selector', 'selector3', 'selector3_display', 'selector4_display')
+                  else TRADERS[args.variant]())
         financial, expected = simulate_trader(prices, trader, trace=True)
     else:
         config = Config(**json.loads((ROOT / 'evidence/strategy/selected.json').read_text()))
@@ -217,7 +258,7 @@ def verify_simulation(args):
         writer.writeheader()
         writer.writerows(timing)
     summary = dict(variant=args.variant, ticks=args.ticks, period_ns=args.period_ns,
-                   clock_hz=25000000, reference_equality='ALL executed and calculated decisions + ledgers',
+                   clock_hz=25000000, engine=args.engine, reference_equality='ALL executed and calculated decisions + ledgers',
                    financial=financial, timing=measures, active_cpi=cpi,
                    active_cpi_max=max(float(row['active_cpi']) for row in timing),
                    active_us_mean=measures['active_cycles']['mean'] / 25,
@@ -225,6 +266,13 @@ def verify_simulation(args):
                    useful_ops_per_second=25000000 / measures['active_cycles']['mean'],
                    useful_operation='one price processed into a published decision; capacity excludes idle polling',
                    sha256=manifest(args))
+    if args.variant in ('selector', 'selector3', 'selector3_display', 'selector4_display'):
+        summary['selector'] = dict(switches_iniciales=args.switches,
+                                   cambio_tick=args.switch_change_tick,
+                                   switches_despues=args.switch_after,
+                                   estrategia=(nombre_selector4(args.switches) if args.variant == 'selector4_display'
+                                               else nombre_selector3(args.switches) if args.variant in ('selector3', 'selector3_display')
+                                               else 'swing30_v3' if args.switches == 2 else 'ancla'))
     (BUILD / 'summary.json').write_text(json.dumps(summary, indent=2) + '\n')
     print(f'PASS equivalencia RTL/referencia: {args.ticks} ticks, patrimonio {financial["equity"]}; '
           f'latencia máxima {measures["latency_cycles"]["maximum"]} ciclos, CPI activo {cpi:.3f}.')
@@ -238,19 +286,40 @@ def simulate(args):
     parameters = dict(NTICKS=args.ticks, PERIODO_NS=args.period_ns,
                       PROGRAMA=json.dumps((BUILD / 'trade.hex').relative_to(ROOT).as_posix()),
                       SERIE=json.dumps(args.series), OUTDIR=json.dumps(BUILD.relative_to(ROOT).as_posix()),
-                      SCALE_START=pcs.get('escalar', 0),
-                      SCALE_END=pcs['escalar'] if uses_hw_window else pcs.get('decidir', 4) - 4,
+                      SCALE_START=pcs.get('escalar', pcs.get('swing_escalar', 0)),
+                      SCALE_END=pcs.get('escalar', pcs.get('swing_escalar', 0)) if uses_hw_window else pcs.get('decidir', 4) - 4,
                       WINDOW_START=0 if uses_hw_window else pcs.get('ventana_llena', 0),
                       WINDOW_END=pcs['publicar'] if 'ventana_llena' in pcs and not uses_hw_window else 0,
-                      HW_START=pcs.get('hw_update', 0), HW_END=pcs.get('hw_fin', 0))
+                      HW_START=pcs.get('hw_update', pcs.get('swing_hw_update', 0)),
+                      HW_END=pcs.get('hw_fin', pcs.get('swing_hw_fin', 0)),
+                      SWITCHES_INICIALES=args.switches, SWITCH_CAMBIO_TICK=args.switch_change_tick,
+                      SWITCHES_DESPUES=args.switch_after)
     if args.variant == 'ancla':
         parameters['SCALE_END'] = 0
     define = VARIANTS[args.variant][1]
-    run([tool('iverilog'), '-g2012', '-s', 'tb_proyecto_4',
-         *(['-D' + define] if define else []),
-         *[f'-Ptb_proyecto_4.{key}={value}' for key, value in parameters.items()],
-         '-o', str(BUILD / 'sim.vvp'), cells_model(), *sources, 'tb/tb_proyecto_4.sv'], 'compile.log')
-    output = run([tool('vvp'), str(BUILD / 'sim.vvp')], 'simulation.log')
+    inputs = [*(['-D' + define] if define else []),
+              cells_model(), *sources, 'tb/tb_proyecto_4.sv']
+    if args.variant == 'selector':
+        inputs.insert(0, '-DP4_SELECTOR')
+    if args.variant in ('selector3', 'selector3_display'):
+        inputs.insert(0, '-DP4_SELECTOR3')
+    if args.variant == 'selector3_display':
+        inputs.insert(0, '-DP4_SELECTOR3_DISPLAY')
+    if args.variant == 'selector4_display':
+        inputs[0:0] = ['-DP4_SELECTOR4', '-DP4_SELECTOR4_DISPLAY']
+    if args.engine == 'verilator':
+        # GNU Make rejects object directories containing spaces (common in course paths).
+        with tempfile.TemporaryDirectory(prefix='p4_rtl_') as obj:
+            run([tool('verilator'), '--binary', '--timing', '-Wno-fatal',
+                 '--top-module', 'tb_proyecto_4', '--Mdir', obj,
+                 *[f'-G{key}={value}' for key, value in parameters.items()], *inputs], 'compile.log')
+            binary = 'Vtb_proyecto_4.exe' if os.name == 'nt' else 'Vtb_proyecto_4'
+            output = run([str(Path(obj) / binary)], 'simulation.log')
+    else:
+        run([tool('iverilog'), '-g2012', '-s', 'tb_proyecto_4',
+             *[f'-Ptb_proyecto_4.{key}={value}' for key, value in parameters.items()],
+             '-o', str(BUILD / 'sim.vvp'), *inputs], 'compile.log')
+        output = run([tool('vvp'), str(BUILD / 'sim.vvp')], 'simulation.log')
     if 'FAIL' in output or 'Testbenchs aprobados: 5/5' not in output:
         raise RuntimeError('La simulación no aprobó todos los chequeos.')
     if manifest(args) != source_hashes:
@@ -264,6 +333,14 @@ def build(args):
     relative = BUILD.relative_to(ROOT).as_posix()
     define = VARIANTS[args.variant][1]
     options = f'-D {define} ' if define else ''
+    if args.variant == 'selector':
+        options += '-D P4_SELECTOR '
+    if args.variant in ('selector3', 'selector3_display'):
+        options += '-D P4_SELECTOR3 '
+    if args.variant == 'selector3_display':
+        options += '-D P4_SELECTOR3_DISPLAY '
+    if args.variant == 'selector4_display':
+        options += '-D P4_SELECTOR4 -D P4_SELECTOR4_DISPLAY '
     options += f'-D P4_MEMFILE="{relative}/trade.hex" '
     script = (f'read_verilog {options}rtl/*.v rtl/espino_core/*.v; '
               f'synth_ice40 -top trade_top -json {relative}/trade.json; stat')
@@ -303,6 +380,12 @@ def archive(args):
     names = (['decisiones.csv', 'computed.csv', 'timing.csv', 'compile.log', 'simulation.log', 'summary.json']
              if args.action == 'sim' else
              ['synthesis.log', 'place_route.log', 'icepack.log', 'resources.json', 'trade.bin', 'trade.hex'])
+    if args.action == 'build' and args.variant == 'selector':
+        names.append('trade_selector.s')
+    if args.action == 'build' and args.variant in ('selector3', 'selector3_display'):
+        names.append('trade_selector3.s')
+    if args.action == 'build' and args.variant == 'selector4_display':
+        names.append('trade_selector4.s')
     for name in names:
         shutil.copyfile(BUILD / name, target / name)
     print('Evidencia guardada:', target.relative_to(ROOT))
@@ -316,9 +399,21 @@ def main():
     parser.add_argument('--ticks', type=int, default=20000)
     parser.add_argument('--period-ns', type=int, choices=[100000, 1000000, 10000000], default=100000)
     parser.add_argument('--series', default='tb/practica.csv')
+    parser.add_argument('--engine', choices=['iverilog', 'verilator'], default='iverilog',
+                        help='Simulador RTL. Icarus comprueba también valores X en MISO.')
     parser.add_argument('--tag', default='full', help='Subcarpeta reproducible, letras/dígitos/guión bajo')
+    parser.add_argument('--switches', type=int, choices=range(16), default=0,
+                        help='Estado inicial de los cuatro pulsadores.')
+    parser.add_argument('--switch-change-tick', type=int, default=-1,
+                        help='Tick en que cambian los pulsadores durante la simulación.')
+    parser.add_argument('--switch-after', type=int, choices=range(16), default=0,
+                        help='Estados de los pulsadores tras el cambio simulado.')
     parser.add_argument('--archive', action='store_true', help='Conserva resultados en evidence/')
     args = parser.parse_args()
+    if args.switch_change_tick < -1:
+        parser.error('El tick de cambio debe ser -1 o un tick no negativo.')
+    if args.switch_change_tick == 0:
+        parser.error('El cambio simulado entre ticks debe ocurrir a partir del tick 1.')
     if not re.fullmatch(r'[A-Za-z0-9_]+', args.tag) or not 1 <= args.ticks <= 20000:
         parser.error('Tag inválido o ticks fuera de 1..20000.')
     if Path(args.series).is_absolute() or '..' in Path(args.series).parts:

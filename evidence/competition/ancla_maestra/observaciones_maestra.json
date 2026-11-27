@@ -1,0 +1,11 @@
+{
+  "fecha_recepcion": "2026-11-25",
+  "capital_inicial": 10000,
+  "capturas": [
+    {"mercado":"Apple julio 2022","fuente":"foto de la maestra","grupo_participa":true,"fila_grupo":5,"dia":50,"hora":"13:56","precio":115,"mantener":10262,"patrimonio_grupo":9772,"puesto_grupo":7,"filas":7,"primero":16178},
+    {"mercado":"Tesla enero 2022","fuente":"foto de la maestra","grupo_participa":false,"dia":48,"hora":"15:29","precio":172,"mantener":8115,"primero":16581,"filas_empatadas":[5,7]},
+    {"mercado":"Meta febrero 2022","fuente":"foto de la maestra","grupo_participa":false,"dia":52,"hora":"14:50","precio":181,"mantener":10955,"primero":23215,"segundo":22682}
+  ],
+  "cierre_apple":{"fuente":"informado por Ignacio","patrimonio_grupo":11275,"primero":15610,"ordenes_ejecutadas":null},
+  "cotejo_meta":{"fuente":"practica_meta.csv y cierres fechados","inicio_byte":165,"salto_tick":17200,"corte_tick":19860,"ultimo_tick_csv":19999}
+}

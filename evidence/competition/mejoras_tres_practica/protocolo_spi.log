@@ -1,0 +1,9 @@
+PASS SPI a 1 MHz: 118 valores distintos de la práctica, cuatro fases
+PASS SPI a 100 kHz
+PASS la decisión de una trama no cambia a mitad de transmisión
+PASS nueva llegada simultánea a lectura
+PASS tramas interrumpidas y recuperación
+PASS reinicio durante trama y recuperación
+PASS reloj sin selección no publica trama abortada
+PASS protocolo: 486 tramas completas
+tb/tb_spi_protocol_practica.sv:148: $finish called at 5142720000 (1ps)

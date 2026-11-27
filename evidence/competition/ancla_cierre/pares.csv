@@ -1,0 +1,376 @@
+escala,grupo,mercado,rival,rondas,gana,empata,pierde,mejora_mediana_pareada,nuevos_aciertos,aciertos_perdidos,nuevas_perdidas,perdidas_evitadas
+banda25,todas,TOTAL,Ancla,67,3,59,5,0,3,0,0,2
+banda25,todas,TOTAL,Ancla primer cierre,67,2,65,0,0,2,0,0,0
+banda25,todas,TOTAL,Swing v3,67,38,0,29,699,7,1,7,20
+banda25,todas,TOTAL,Ancla reserva,67,7,57,3,0,7,0,0,6
+banda25,todas,TOTAL,Ancla escalonada,67,2,61,4,0,0,0,0,0
+banda25,todas,AAPL,Ancla,16,0,16,0,0.0,0,0,0,0
+banda25,todas,AAPL,Ancla primer cierre,16,0,16,0,0.0,0,0,0,0
+banda25,todas,AAPL,Swing v3,16,11,0,5,1874.0,0,0,3,6
+banda25,todas,AAPL,Ancla reserva,16,0,15,1,0.0,0,0,0,0
+banda25,todas,AAPL,Ancla escalonada,16,0,15,1,0.0,0,0,0,0
+banda25,todas,AMD,Ancla,19,1,16,2,0,1,0,0,0
+banda25,todas,AMD,Ancla primer cierre,19,1,18,0,0,1,0,0,0
+banda25,todas,AMD,Swing v3,19,7,0,12,-1149,3,1,2,5
+banda25,todas,AMD,Ancla reserva,19,2,17,0,0,2,0,0,2
+banda25,todas,AMD,Ancla escalonada,19,1,17,1,0,0,0,0,0
+banda25,todas,META,Ancla,17,1,14,2,0,1,0,0,1
+banda25,todas,META,Ancla primer cierre,17,1,16,0,0,1,0,0,0
+banda25,todas,META,Swing v3,17,11,0,6,873,3,0,1,5
+banda25,todas,META,Ancla reserva,17,3,13,1,0,3,0,0,2
+banda25,todas,META,Ancla escalonada,17,1,15,1,0,0,0,0,0
+banda25,todas,NFLX,Ancla,13,1,12,0,0,1,0,0,1
+banda25,todas,NFLX,Ancla primer cierre,13,0,13,0,0,0,0,0,0
+banda25,todas,NFLX,Swing v3,13,8,0,5,563,1,0,1,3
+banda25,todas,NFLX,Ancla reserva,13,1,11,1,0,1,0,0,1
+banda25,todas,NFLX,Ancla escalonada,13,0,13,0,0,0,0,0,0
+banda25,todas,TSLA,Ancla,2,0,1,1,-3797.0,0,0,0,0
+banda25,todas,TSLA,Ancla primer cierre,2,0,2,0,0.0,0,0,0,0
+banda25,todas,TSLA,Swing v3,2,1,0,1,3553.5,0,0,0,1
+banda25,todas,TSLA,Ancla reserva,2,1,1,0,7773.5,1,0,0,1
+banda25,todas,TSLA,Ancla escalonada,2,0,1,1,-290.0,0,0,0,0
+banda25,2022-23,TOTAL,Ancla,32,3,27,2,0.0,3,0,0,2
+banda25,2022-23,TOTAL,Ancla primer cierre,32,1,31,0,0.0,1,0,0,0
+banda25,2022-23,TOTAL,Swing v3,32,20,0,12,978.5,5,0,5,11
+banda25,2022-23,TOTAL,Ancla reserva,32,4,25,3,0.0,4,0,0,4
+banda25,2022-23,TOTAL,Ancla escalonada,32,1,29,2,0.0,0,0,0,0
+banda25,2022-23,AAPL,Ancla,8,0,8,0,0.0,0,0,0,0
+banda25,2022-23,AAPL,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+banda25,2022-23,AAPL,Swing v3,8,6,0,2,1376.5,0,0,2,3
+banda25,2022-23,AAPL,Ancla reserva,8,0,7,1,0.0,0,0,0,0
+banda25,2022-23,AAPL,Ancla escalonada,8,0,7,1,0.0,0,0,0,0
+banda25,2022-23,AMD,Ancla,8,1,6,1,0.0,1,0,0,0
+banda25,2022-23,AMD,Ancla primer cierre,8,1,7,0,0.0,1,0,0,0
+banda25,2022-23,AMD,Swing v3,8,3,0,5,-543.0,2,0,1,3
+banda25,2022-23,AMD,Ancla reserva,8,1,7,0,0.0,1,0,0,1
+banda25,2022-23,AMD,Ancla escalonada,8,1,7,0,0.0,0,0,0,0
+banda25,2022-23,META,Ancla,8,1,6,1,0.0,1,0,0,1
+banda25,2022-23,META,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+banda25,2022-23,META,Swing v3,8,5,0,3,1607.0,2,0,1,3
+banda25,2022-23,META,Ancla reserva,8,2,5,1,0.0,2,0,0,2
+banda25,2022-23,META,Ancla escalonada,8,0,7,1,0.0,0,0,0,0
+banda25,2022-23,NFLX,Ancla,8,1,7,0,0.0,1,0,0,1
+banda25,2022-23,NFLX,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+banda25,2022-23,NFLX,Swing v3,8,6,0,2,1260.5,1,0,1,2
+banda25,2022-23,NFLX,Ancla reserva,8,1,6,1,0.0,1,0,0,1
+banda25,2022-23,NFLX,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+banda25,posterior,TOTAL,Ancla,30,0,29,1,0.0,0,0,0,0
+banda25,posterior,TOTAL,Ancla primer cierre,30,0,30,0,0.0,0,0,0,0
+banda25,posterior,TOTAL,Swing v3,30,14,0,16,-127.0,1,1,2,6
+banda25,posterior,TOTAL,Ancla reserva,30,1,29,0,0.0,1,0,0,1
+banda25,posterior,TOTAL,Ancla escalonada,30,0,29,1,0.0,0,0,0,0
+banda25,posterior,AAPL,Ancla,8,0,8,0,0.0,0,0,0,0
+banda25,posterior,AAPL,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+banda25,posterior,AAPL,Swing v3,8,5,0,3,2855.0,0,0,1,3
+banda25,posterior,AAPL,Ancla reserva,8,0,8,0,0.0,0,0,0,0
+banda25,posterior,AAPL,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+banda25,posterior,AMD,Ancla,11,0,10,1,0,0,0,0,0
+banda25,posterior,AMD,Ancla primer cierre,11,0,11,0,0,0,0,0,0
+banda25,posterior,AMD,Swing v3,11,4,0,7,-1543,1,1,1,2
+banda25,posterior,AMD,Ancla reserva,11,1,10,0,0,1,0,0,1
+banda25,posterior,AMD,Ancla escalonada,11,0,10,1,0,0,0,0,0
+banda25,posterior,META,Ancla,6,0,6,0,0.0,0,0,0,0
+banda25,posterior,META,Ancla primer cierre,6,0,6,0,0.0,0,0,0,0
+banda25,posterior,META,Swing v3,6,3,0,3,-6.0,0,0,0,0
+banda25,posterior,META,Ancla reserva,6,0,6,0,0.0,0,0,0,0
+banda25,posterior,META,Ancla escalonada,6,0,6,0,0.0,0,0,0,0
+banda25,posterior,NFLX,Ancla,5,0,5,0,0,0,0,0,0
+banda25,posterior,NFLX,Ancla primer cierre,5,0,5,0,0,0,0,0,0
+banda25,posterior,NFLX,Swing v3,5,2,0,3,-2008,0,0,0,1
+banda25,posterior,NFLX,Ancla reserva,5,0,5,0,0,0,0,0,0
+banda25,posterior,NFLX,Ancla escalonada,5,0,5,0,0,0,0,0,0
+banda25,reserva,TOTAL,Ancla,5,0,3,2,0,0,0,0,0
+banda25,reserva,TOTAL,Ancla primer cierre,5,1,4,0,0,1,0,0,0
+banda25,reserva,TOTAL,Swing v3,5,4,0,1,5616,1,0,0,3
+banda25,reserva,TOTAL,Ancla reserva,5,2,3,0,0,2,0,0,1
+banda25,reserva,TOTAL,Ancla escalonada,5,1,3,1,0,0,0,0,0
+banda25,reserva,META,Ancla,3,0,2,1,0,0,0,0,0
+banda25,reserva,META,Ancla primer cierre,3,1,2,0,0,1,0,0,0
+banda25,reserva,META,Swing v3,3,3,0,0,5616,1,0,0,2
+banda25,reserva,META,Ancla reserva,3,1,2,0,0,1,0,0,0
+banda25,reserva,META,Ancla escalonada,3,1,2,0,0,0,0,0,0
+banda25,reserva,TSLA,Ancla,2,0,1,1,-3797.0,0,0,0,0
+banda25,reserva,TSLA,Ancla primer cierre,2,0,2,0,0.0,0,0,0,0
+banda25,reserva,TSLA,Swing v3,2,1,0,1,3553.5,0,0,0,1
+banda25,reserva,TSLA,Ancla reserva,2,1,1,0,7773.5,1,0,0,1
+banda25,reserva,TSLA,Ancla escalonada,2,0,1,1,-290.0,0,0,0,0
+banda25,max5pct,TOTAL,Ancla,41,0,41,0,0,0,0,0,0
+banda25,max5pct,TOTAL,Ancla primer cierre,41,0,41,0,0,0,0,0,0
+banda25,max5pct,TOTAL,Swing v3,41,21,0,20,153,0,1,7,9
+banda25,max5pct,TOTAL,Ancla reserva,41,0,40,1,0,0,0,0,0
+banda25,max5pct,TOTAL,Ancla escalonada,41,0,40,1,0,0,0,0,0
+banda25,max5pct,AAPL,Ancla,14,0,14,0,0.0,0,0,0,0
+banda25,max5pct,AAPL,Ancla primer cierre,14,0,14,0,0.0,0,0,0,0
+banda25,max5pct,AAPL,Swing v3,14,9,0,5,1376.5,0,0,3,4
+banda25,max5pct,AAPL,Ancla reserva,14,0,13,1,0.0,0,0,0,0
+banda25,max5pct,AAPL,Ancla escalonada,14,0,13,1,0.0,0,0,0,0
+banda25,max5pct,AMD,Ancla,9,0,9,0,0,0,0,0,0
+banda25,max5pct,AMD,Ancla primer cierre,9,0,9,0,0,0,0,0,0
+banda25,max5pct,AMD,Swing v3,9,2,0,7,-3005,0,1,2,0
+banda25,max5pct,AMD,Ancla reserva,9,0,9,0,0,0,0,0,0
+banda25,max5pct,AMD,Ancla escalonada,9,0,9,0,0,0,0,0,0
+banda25,max5pct,META,Ancla,11,0,11,0,0,0,0,0,0
+banda25,max5pct,META,Ancla primer cierre,11,0,11,0,0,0,0,0,0
+banda25,max5pct,META,Swing v3,11,6,0,5,153,0,0,1,3
+banda25,max5pct,META,Ancla reserva,11,0,11,0,0,0,0,0,0
+banda25,max5pct,META,Ancla escalonada,11,0,11,0,0,0,0,0,0
+banda25,max5pct,NFLX,Ancla,6,0,6,0,0.0,0,0,0,0
+banda25,max5pct,NFLX,Ancla primer cierre,6,0,6,0,0.0,0,0,0,0
+banda25,max5pct,NFLX,Swing v3,6,3,0,3,-2547.0,0,0,1,1
+banda25,max5pct,NFLX,Ancla reserva,6,0,6,0,0.0,0,0,0,0
+banda25,max5pct,NFLX,Ancla escalonada,6,0,6,0,0.0,0,0,0,0
+banda25,max5pct,TSLA,Ancla,1,0,1,0,0,0,0,0,0
+banda25,max5pct,TSLA,Ancla primer cierre,1,0,1,0,0,0,0,0,0
+banda25,max5pct,TSLA,Swing v3,1,1,0,0,7878,0,0,0,1
+banda25,max5pct,TSLA,Ancla reserva,1,0,1,0,0,0,0,0,0
+banda25,max5pct,TSLA,Ancla escalonada,1,0,1,0,0,0,0,0,0
+banda50,todas,TOTAL,Ancla,67,0,67,0,0,0,0,0,0
+banda50,todas,TOTAL,Ancla primer cierre,67,0,67,0,0,0,0,0,0
+banda50,todas,TOTAL,Swing v3,67,35,0,32,433,0,0,11,17
+banda50,todas,TOTAL,Ancla reserva,67,1,66,0,0,0,0,0,0
+banda50,todas,TOTAL,Ancla escalonada,67,0,66,1,0,0,0,0,0
+banda50,todas,AAPL,Ancla,16,0,16,0,0.0,0,0,0,0
+banda50,todas,AAPL,Ancla primer cierre,16,0,16,0,0.0,0,0,0,0
+banda50,todas,AAPL,Swing v3,16,8,0,8,398.0,0,0,2,3
+banda50,todas,AAPL,Ancla reserva,16,0,16,0,0.0,0,0,0,0
+banda50,todas,AAPL,Ancla escalonada,16,0,16,0,0.0,0,0,0,0
+banda50,todas,AMD,Ancla,19,0,19,0,0,0,0,0,0
+banda50,todas,AMD,Ancla primer cierre,19,0,19,0,0,0,0,0,0
+banda50,todas,AMD,Swing v3,19,10,0,9,43,0,0,3,4
+banda50,todas,AMD,Ancla reserva,19,0,19,0,0,0,0,0,0
+banda50,todas,AMD,Ancla escalonada,19,0,19,0,0,0,0,0,0
+banda50,todas,META,Ancla,17,0,17,0,0,0,0,0,0
+banda50,todas,META,Ancla primer cierre,17,0,17,0,0,0,0,0,0
+banda50,todas,META,Swing v3,17,7,0,10,-438,0,0,4,5
+banda50,todas,META,Ancla reserva,17,0,17,0,0,0,0,0,0
+banda50,todas,META,Ancla escalonada,17,0,17,0,0,0,0,0,0
+banda50,todas,NFLX,Ancla,13,0,13,0,0,0,0,0,0
+banda50,todas,NFLX,Ancla primer cierre,13,0,13,0,0,0,0,0,0
+banda50,todas,NFLX,Swing v3,13,9,0,4,778,0,0,1,4
+banda50,todas,NFLX,Ancla reserva,13,1,12,0,0,0,0,0,0
+banda50,todas,NFLX,Ancla escalonada,13,0,12,1,0,0,0,0,0
+banda50,todas,TSLA,Ancla,2,0,2,0,0.0,0,0,0,0
+banda50,todas,TSLA,Ancla primer cierre,2,0,2,0,0.0,0,0,0,0
+banda50,todas,TSLA,Swing v3,2,1,0,1,-1069.0,0,0,1,1
+banda50,todas,TSLA,Ancla reserva,2,0,2,0,0.0,0,0,0,0
+banda50,todas,TSLA,Ancla escalonada,2,0,2,0,0.0,0,0,0,0
+banda50,2022-23,TOTAL,Ancla,32,0,32,0,0.0,0,0,0,0
+banda50,2022-23,TOTAL,Ancla primer cierre,32,0,32,0,0.0,0,0,0,0
+banda50,2022-23,TOTAL,Swing v3,32,16,0,16,319.5,0,0,5,7
+banda50,2022-23,TOTAL,Ancla reserva,32,1,31,0,0.0,0,0,0,0
+banda50,2022-23,TOTAL,Ancla escalonada,32,0,31,1,0.0,0,0,0,0
+banda50,2022-23,AAPL,Ancla,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,AAPL,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,AAPL,Swing v3,8,4,0,4,271.5,0,0,1,1
+banda50,2022-23,AAPL,Ancla reserva,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,AAPL,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,AMD,Ancla,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,AMD,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,AMD,Swing v3,8,3,0,5,-501.5,0,0,1,1
+banda50,2022-23,AMD,Ancla reserva,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,AMD,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,META,Ancla,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,META,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,META,Swing v3,8,4,0,4,571.5,0,0,2,3
+banda50,2022-23,META,Ancla reserva,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,META,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,NFLX,Ancla,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,NFLX,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+banda50,2022-23,NFLX,Swing v3,8,5,0,3,751.5,0,0,1,2
+banda50,2022-23,NFLX,Ancla reserva,8,1,7,0,0.0,0,0,0,0
+banda50,2022-23,NFLX,Ancla escalonada,8,0,7,1,0.0,0,0,0,0
+banda50,posterior,TOTAL,Ancla,30,0,30,0,0.0,0,0,0,0
+banda50,posterior,TOTAL,Ancla primer cierre,30,0,30,0,0.0,0,0,0,0
+banda50,posterior,TOTAL,Swing v3,30,17,0,13,442.5,0,0,4,8
+banda50,posterior,TOTAL,Ancla reserva,30,0,30,0,0.0,0,0,0,0
+banda50,posterior,TOTAL,Ancla escalonada,30,0,30,0,0.0,0,0,0,0
+banda50,posterior,AAPL,Ancla,8,0,8,0,0.0,0,0,0,0
+banda50,posterior,AAPL,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+banda50,posterior,AAPL,Swing v3,8,4,0,4,462.0,0,0,1,2
+banda50,posterior,AAPL,Ancla reserva,8,0,8,0,0.0,0,0,0,0
+banda50,posterior,AAPL,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+banda50,posterior,AMD,Ancla,11,0,11,0,0,0,0,0,0
+banda50,posterior,AMD,Ancla primer cierre,11,0,11,0,0,0,0,0,0
+banda50,posterior,AMD,Swing v3,11,7,0,4,452,0,0,2,3
+banda50,posterior,AMD,Ancla reserva,11,0,11,0,0,0,0,0,0
+banda50,posterior,AMD,Ancla escalonada,11,0,11,0,0,0,0,0,0
+banda50,posterior,META,Ancla,6,0,6,0,0.0,0,0,0,0
+banda50,posterior,META,Ancla primer cierre,6,0,6,0,0.0,0,0,0,0
+banda50,posterior,META,Swing v3,6,2,0,4,-475.0,0,0,1,1
+banda50,posterior,META,Ancla reserva,6,0,6,0,0.0,0,0,0,0
+banda50,posterior,META,Ancla escalonada,6,0,6,0,0.0,0,0,0,0
+banda50,posterior,NFLX,Ancla,5,0,5,0,0,0,0,0,0
+banda50,posterior,NFLX,Ancla primer cierre,5,0,5,0,0,0,0,0,0
+banda50,posterior,NFLX,Swing v3,5,4,0,1,1182,0,0,0,2
+banda50,posterior,NFLX,Ancla reserva,5,0,5,0,0,0,0,0,0
+banda50,posterior,NFLX,Ancla escalonada,5,0,5,0,0,0,0,0,0
+banda50,reserva,TOTAL,Ancla,5,0,5,0,0,0,0,0,0
+banda50,reserva,TOTAL,Ancla primer cierre,5,0,5,0,0,0,0,0,0
+banda50,reserva,TOTAL,Swing v3,5,2,0,3,-1227,0,0,2,2
+banda50,reserva,TOTAL,Ancla reserva,5,0,5,0,0,0,0,0,0
+banda50,reserva,TOTAL,Ancla escalonada,5,0,5,0,0,0,0,0,0
+banda50,reserva,META,Ancla,3,0,3,0,0,0,0,0,0
+banda50,reserva,META,Ancla primer cierre,3,0,3,0,0,0,0,0,0
+banda50,reserva,META,Swing v3,3,1,0,2,-1227,0,0,1,1
+banda50,reserva,META,Ancla reserva,3,0,3,0,0,0,0,0,0
+banda50,reserva,META,Ancla escalonada,3,0,3,0,0,0,0,0,0
+banda50,reserva,TSLA,Ancla,2,0,2,0,0.0,0,0,0,0
+banda50,reserva,TSLA,Ancla primer cierre,2,0,2,0,0.0,0,0,0,0
+banda50,reserva,TSLA,Swing v3,2,1,0,1,-1069.0,0,0,1,1
+banda50,reserva,TSLA,Ancla reserva,2,0,2,0,0.0,0,0,0,0
+banda50,reserva,TSLA,Ancla escalonada,2,0,2,0,0.0,0,0,0,0
+banda50,max5pct,TOTAL,Ancla,61,0,61,0,0,0,0,0,0
+banda50,max5pct,TOTAL,Ancla primer cierre,61,0,61,0,0,0,0,0,0
+banda50,max5pct,TOTAL,Swing v3,61,32,0,29,433,0,0,11,14
+banda50,max5pct,TOTAL,Ancla reserva,61,0,61,0,0,0,0,0,0
+banda50,max5pct,TOTAL,Ancla escalonada,61,0,61,0,0,0,0,0,0
+banda50,max5pct,AAPL,Ancla,16,0,16,0,0.0,0,0,0,0
+banda50,max5pct,AAPL,Ancla primer cierre,16,0,16,0,0.0,0,0,0,0
+banda50,max5pct,AAPL,Swing v3,16,8,0,8,398.0,0,0,2,3
+banda50,max5pct,AAPL,Ancla reserva,16,0,16,0,0.0,0,0,0,0
+banda50,max5pct,AAPL,Ancla escalonada,16,0,16,0,0.0,0,0,0,0
+banda50,max5pct,AMD,Ancla,15,0,15,0,0,0,0,0,0
+banda50,max5pct,AMD,Ancla primer cierre,15,0,15,0,0,0,0,0,0
+banda50,max5pct,AMD,Swing v3,15,8,0,7,43,0,0,3,2
+banda50,max5pct,AMD,Ancla reserva,15,0,15,0,0,0,0,0,0
+banda50,max5pct,AMD,Ancla escalonada,15,0,15,0,0,0,0,0,0
+banda50,max5pct,META,Ancla,16,0,16,0,0.0,0,0,0,0
+banda50,max5pct,META,Ancla primer cierre,16,0,16,0,0.0,0,0,0,0
+banda50,max5pct,META,Swing v3,16,6,0,10,-475.0,0,0,4,4
+banda50,max5pct,META,Ancla reserva,16,0,16,0,0.0,0,0,0,0
+banda50,max5pct,META,Ancla escalonada,16,0,16,0,0.0,0,0,0,0
+banda50,max5pct,NFLX,Ancla,12,0,12,0,0.0,0,0,0,0
+banda50,max5pct,NFLX,Ancla primer cierre,12,0,12,0,0.0,0,0,0,0
+banda50,max5pct,NFLX,Swing v3,12,9,0,3,797.0,0,0,1,4
+banda50,max5pct,NFLX,Ancla reserva,12,0,12,0,0.0,0,0,0,0
+banda50,max5pct,NFLX,Ancla escalonada,12,0,12,0,0.0,0,0,0,0
+banda50,max5pct,TSLA,Ancla,2,0,2,0,0.0,0,0,0,0
+banda50,max5pct,TSLA,Ancla primer cierre,2,0,2,0,0.0,0,0,0,0
+banda50,max5pct,TSLA,Swing v3,2,1,0,1,-1069.0,0,0,1,1
+banda50,max5pct,TSLA,Ancla reserva,2,0,2,0,0.0,0,0,0,0
+banda50,max5pct,TSLA,Ancla escalonada,2,0,2,0,0.0,0,0,0,0
+extremos100,todas,TOTAL,Ancla,67,0,67,0,0,0,0,0,0
+extremos100,todas,TOTAL,Ancla primer cierre,67,0,67,0,0,0,0,0,0
+extremos100,todas,TOTAL,Swing v3,67,41,0,26,748,0,0,8,15
+extremos100,todas,TOTAL,Ancla reserva,67,0,67,0,0,0,0,0,0
+extremos100,todas,TOTAL,Ancla escalonada,67,0,67,0,0,0,0,0,0
+extremos100,todas,AAPL,Ancla,16,0,16,0,0.0,0,0,0,0
+extremos100,todas,AAPL,Ancla primer cierre,16,0,16,0,0.0,0,0,0,0
+extremos100,todas,AAPL,Swing v3,16,12,0,4,2290.0,0,0,2,4
+extremos100,todas,AAPL,Ancla reserva,16,0,16,0,0.0,0,0,0,0
+extremos100,todas,AAPL,Ancla escalonada,16,0,16,0,0.0,0,0,0,0
+extremos100,todas,AMD,Ancla,19,0,19,0,0,0,0,0,0
+extremos100,todas,AMD,Ancla primer cierre,19,0,19,0,0,0,0,0,0
+extremos100,todas,AMD,Swing v3,19,12,0,7,894,0,0,0,4
+extremos100,todas,AMD,Ancla reserva,19,0,19,0,0,0,0,0,0
+extremos100,todas,AMD,Ancla escalonada,19,0,19,0,0,0,0,0,0
+extremos100,todas,META,Ancla,17,0,17,0,0,0,0,0,0
+extremos100,todas,META,Ancla primer cierre,17,0,17,0,0,0,0,0,0
+extremos100,todas,META,Swing v3,17,9,0,8,26,0,0,3,1
+extremos100,todas,META,Ancla reserva,17,0,17,0,0,0,0,0,0
+extremos100,todas,META,Ancla escalonada,17,0,17,0,0,0,0,0,0
+extremos100,todas,NFLX,Ancla,13,0,13,0,0,0,0,0,0
+extremos100,todas,NFLX,Ancla primer cierre,13,0,13,0,0,0,0,0,0
+extremos100,todas,NFLX,Swing v3,13,7,0,6,127,0,0,2,6
+extremos100,todas,NFLX,Ancla reserva,13,0,13,0,0,0,0,0,0
+extremos100,todas,NFLX,Ancla escalonada,13,0,13,0,0,0,0,0,0
+extremos100,todas,TSLA,Ancla,2,0,2,0,0.0,0,0,0,0
+extremos100,todas,TSLA,Ancla primer cierre,2,0,2,0,0.0,0,0,0,0
+extremos100,todas,TSLA,Swing v3,2,1,0,1,-702.5,0,0,1,0
+extremos100,todas,TSLA,Ancla reserva,2,0,2,0,0.0,0,0,0,0
+extremos100,todas,TSLA,Ancla escalonada,2,0,2,0,0.0,0,0,0,0
+extremos100,2022-23,TOTAL,Ancla,32,0,32,0,0.0,0,0,0,0
+extremos100,2022-23,TOTAL,Ancla primer cierre,32,0,32,0,0.0,0,0,0,0
+extremos100,2022-23,TOTAL,Swing v3,32,17,0,15,437.5,0,0,6,6
+extremos100,2022-23,TOTAL,Ancla reserva,32,0,32,0,0.0,0,0,0,0
+extremos100,2022-23,TOTAL,Ancla escalonada,32,0,32,0,0.0,0,0,0,0
+extremos100,2022-23,AAPL,Ancla,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,AAPL,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,AAPL,Swing v3,8,5,0,3,1574.5,0,0,1,1
+extremos100,2022-23,AAPL,Ancla reserva,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,AAPL,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,AMD,Ancla,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,AMD,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,AMD,Swing v3,8,4,0,4,382.0,0,0,0,2
+extremos100,2022-23,AMD,Ancla reserva,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,AMD,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,META,Ancla,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,META,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,META,Swing v3,8,4,0,4,-873.5,0,0,3,0
+extremos100,2022-23,META,Ancla reserva,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,META,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,NFLX,Ancla,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,NFLX,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,NFLX,Swing v3,8,4,0,4,-392.0,0,0,2,3
+extremos100,2022-23,NFLX,Ancla reserva,8,0,8,0,0.0,0,0,0,0
+extremos100,2022-23,NFLX,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+extremos100,posterior,TOTAL,Ancla,30,0,30,0,0.0,0,0,0,0
+extremos100,posterior,TOTAL,Ancla primer cierre,30,0,30,0,0.0,0,0,0,0
+extremos100,posterior,TOTAL,Swing v3,30,21,0,9,1875.0,0,0,1,9
+extremos100,posterior,TOTAL,Ancla reserva,30,0,30,0,0.0,0,0,0,0
+extremos100,posterior,TOTAL,Ancla escalonada,30,0,30,0,0.0,0,0,0,0
+extremos100,posterior,AAPL,Ancla,8,0,8,0,0.0,0,0,0,0
+extremos100,posterior,AAPL,Ancla primer cierre,8,0,8,0,0.0,0,0,0,0
+extremos100,posterior,AAPL,Swing v3,8,7,0,1,2331.5,0,0,1,3
+extremos100,posterior,AAPL,Ancla reserva,8,0,8,0,0.0,0,0,0,0
+extremos100,posterior,AAPL,Ancla escalonada,8,0,8,0,0.0,0,0,0,0
+extremos100,posterior,AMD,Ancla,11,0,11,0,0,0,0,0,0
+extremos100,posterior,AMD,Ancla primer cierre,11,0,11,0,0,0,0,0,0
+extremos100,posterior,AMD,Swing v3,11,8,0,3,1544,0,0,0,2
+extremos100,posterior,AMD,Ancla reserva,11,0,11,0,0,0,0,0,0
+extremos100,posterior,AMD,Ancla escalonada,11,0,11,0,0,0,0,0,0
+extremos100,posterior,META,Ancla,6,0,6,0,0.0,0,0,0,0
+extremos100,posterior,META,Ancla primer cierre,6,0,6,0,0.0,0,0,0,0
+extremos100,posterior,META,Swing v3,6,3,0,3,-171.0,0,0,0,1
+extremos100,posterior,META,Ancla reserva,6,0,6,0,0.0,0,0,0,0
+extremos100,posterior,META,Ancla escalonada,6,0,6,0,0.0,0,0,0,0
+extremos100,posterior,NFLX,Ancla,5,0,5,0,0,0,0,0,0
+extremos100,posterior,NFLX,Ancla primer cierre,5,0,5,0,0,0,0,0,0
+extremos100,posterior,NFLX,Swing v3,5,3,0,2,3446,0,0,0,3
+extremos100,posterior,NFLX,Ancla reserva,5,0,5,0,0,0,0,0,0
+extremos100,posterior,NFLX,Ancla escalonada,5,0,5,0,0,0,0,0,0
+extremos100,reserva,TOTAL,Ancla,5,0,5,0,0,0,0,0,0
+extremos100,reserva,TOTAL,Ancla primer cierre,5,0,5,0,0,0,0,0,0
+extremos100,reserva,TOTAL,Swing v3,5,3,0,2,73,0,0,1,0
+extremos100,reserva,TOTAL,Ancla reserva,5,0,5,0,0,0,0,0,0
+extremos100,reserva,TOTAL,Ancla escalonada,5,0,5,0,0,0,0,0,0
+extremos100,reserva,META,Ancla,3,0,3,0,0,0,0,0,0
+extremos100,reserva,META,Ancla primer cierre,3,0,3,0,0,0,0,0,0
+extremos100,reserva,META,Swing v3,3,2,0,1,1127,0,0,0,0
+extremos100,reserva,META,Ancla reserva,3,0,3,0,0,0,0,0,0
+extremos100,reserva,META,Ancla escalonada,3,0,3,0,0,0,0,0,0
+extremos100,reserva,TSLA,Ancla,2,0,2,0,0.0,0,0,0,0
+extremos100,reserva,TSLA,Ancla primer cierre,2,0,2,0,0.0,0,0,0,0
+extremos100,reserva,TSLA,Swing v3,2,1,0,1,-702.5,0,0,1,0
+extremos100,reserva,TSLA,Ancla reserva,2,0,2,0,0.0,0,0,0,0
+extremos100,reserva,TSLA,Ancla escalonada,2,0,2,0,0.0,0,0,0,0
+extremos100,max5pct,TOTAL,Ancla,67,0,67,0,0,0,0,0,0
+extremos100,max5pct,TOTAL,Ancla primer cierre,67,0,67,0,0,0,0,0,0
+extremos100,max5pct,TOTAL,Swing v3,67,41,0,26,748,0,0,8,15
+extremos100,max5pct,TOTAL,Ancla reserva,67,0,67,0,0,0,0,0,0
+extremos100,max5pct,TOTAL,Ancla escalonada,67,0,67,0,0,0,0,0,0
+extremos100,max5pct,AAPL,Ancla,16,0,16,0,0.0,0,0,0,0
+extremos100,max5pct,AAPL,Ancla primer cierre,16,0,16,0,0.0,0,0,0,0
+extremos100,max5pct,AAPL,Swing v3,16,12,0,4,2290.0,0,0,2,4
+extremos100,max5pct,AAPL,Ancla reserva,16,0,16,0,0.0,0,0,0,0
+extremos100,max5pct,AAPL,Ancla escalonada,16,0,16,0,0.0,0,0,0,0
+extremos100,max5pct,AMD,Ancla,19,0,19,0,0,0,0,0,0
+extremos100,max5pct,AMD,Ancla primer cierre,19,0,19,0,0,0,0,0,0
+extremos100,max5pct,AMD,Swing v3,19,12,0,7,894,0,0,0,4
+extremos100,max5pct,AMD,Ancla reserva,19,0,19,0,0,0,0,0,0
+extremos100,max5pct,AMD,Ancla escalonada,19,0,19,0,0,0,0,0,0
+extremos100,max5pct,META,Ancla,17,0,17,0,0,0,0,0,0
+extremos100,max5pct,META,Ancla primer cierre,17,0,17,0,0,0,0,0,0
+extremos100,max5pct,META,Swing v3,17,9,0,8,26,0,0,3,1
+extremos100,max5pct,META,Ancla reserva,17,0,17,0,0,0,0,0,0
+extremos100,max5pct,META,Ancla escalonada,17,0,17,0,0,0,0,0,0
+extremos100,max5pct,NFLX,Ancla,13,0,13,0,0,0,0,0,0
+extremos100,max5pct,NFLX,Ancla primer cierre,13,0,13,0,0,0,0,0,0
+extremos100,max5pct,NFLX,Swing v3,13,7,0,6,127,0,0,2,6
+extremos100,max5pct,NFLX,Ancla reserva,13,0,13,0,0,0,0,0,0
+extremos100,max5pct,NFLX,Ancla escalonada,13,0,13,0,0,0,0,0,0
+extremos100,max5pct,TSLA,Ancla,2,0,2,0,0.0,0,0,0,0
+extremos100,max5pct,TSLA,Ancla primer cierre,2,0,2,0,0.0,0,0,0,0
+extremos100,max5pct,TSLA,Swing v3,2,1,0,1,-702.5,0,0,1,0
+extremos100,max5pct,TSLA,Ancla reserva,2,0,2,0,0.0,0,0,0,0
+extremos100,max5pct,TSLA,Ancla escalonada,2,0,2,0,0.0,0,0,0,0

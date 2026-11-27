@@ -1,0 +1,23 @@
+{
+  "casos": 1199,
+  "candidatas_mismo_error": 6,
+  "seleccion_solo_parcial": {
+    "inicio": "2022-07-15T13:57:00-04:00",
+    "fecha_corte": "2022-09-23T13:56:00-04:00",
+    "reloj": "hora_de_mercado",
+    "tick_corte": 19109,
+    "ganancia": 762,
+    "residuo": 0.0,
+    "precio_corte": 115,
+    "parcial": 10034,
+    "desvio_corte": 262,
+    "final_sim": 11529
+  },
+  "final_observado": 11275,
+  "diferencia_cierre": 254,
+  "rango_final_empates": [
+    11529,
+    11596
+  ],
+  "min_abs_error_parcial": 262
+}

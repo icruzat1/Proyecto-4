@@ -1,6 +1,12 @@
 # Preparación competitiva y elección de estrategia
 
-## Versión en placa
+## Decisión vigente · 26 de noviembre
+
+El anuncio del profesor del 25 de noviembre precisa la clasificación: las tres series se juegan con el mismo programa, parten con 10.000 y cero acciones, se registra cada patrimonio y se suman los tres. Los 19 equipos reciben las mismas series; los turnos de conexión no son grupos de puntuación. El primer lugar obtiene 2 puntos y el último 0.
+
+La conclusión de la comparación por sumas de tres rondas es mantener **Ancla SW1** como referencia. Siete familias congeladas no demostraron una mejora de magnitud suficiente en ambos paneles históricos. Se conserva el selector físico. El [análisis de G y H](../evidence/competition/torneo/README.md) documenta la distribución por empresa, el efecto de las comisiones, los saltos y el ensayo de reinicio de la cuenta local entre series.
+
+## Versiones anteriores en placa
 
 La Go Board tiene la estrategia de segunda compra (`scaled`). Cerró la primera práctica con 18.512 en RTL y pasó la prueba interna de 288 respuestas en placa. La revisión más reciente de las reglas de compra y venta se encuentra al final de este documento. Falta la prueba con la maestra física.
 
@@ -12,7 +18,7 @@ La elección está condicionada por los escenarios disponibles. El patrimonio en
 
 ## Objetivo y protocolo
 
-El enunciado considera patrimonio final frente a comprar y mantener y posición relativa entre grupos. Asigna 2 puntos al mejor desempeño, 0 al peor y reparte el resto linealmente. La fórmula que agrega las tres rondas no está especificada en el documento recibido.
+El enunciado considera patrimonio final frente a comprar y mantener y posición relativa entre grupos. Asigna 2 puntos al mejor desempeño, 0 al peor y reparte el resto linealmente. El enunciado inicial no detallaba la agregación; el anuncio posterior confirma la suma de los tres patrimonios finales.
 
 Se utiliza un ranking relativo de patrimonio por serie para comparar las estrategias locales. Para cada candidata se cuenta la fracción de las demás a las que supera y la mitad de las empatadas. El resultado va de 0 a 1. La media del ranking da igual peso a cada serie y a cada una de las seis familias sintéticas. Es un criterio de desarrollo elegido para este estudio. Los rivales simulados son nuestras propias configuraciones, y su ranking no representa un pronóstico del puntaje oficial.
 

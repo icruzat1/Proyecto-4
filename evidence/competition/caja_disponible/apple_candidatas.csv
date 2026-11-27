@@ -1,0 +1,9 @@
+mercado,escala,clave,inicio,fin,regla,patrimonio,operaciones,comisiones,caida_pct,exposicion_pct,acciones_negociadas,mantener,toca_uno,patrimonio_pico,patrimonio_foto
+apple,control,apple,,,SW1,11529,18,90,20.358,15.16,783,11241,0,11224,10034
+apple,control,apple,,,mitad,11045,4,20,32.267,49.71,63,11241,0,15291,10572
+apple,control,apple,,,suelo,11504,20,100,29.42,34.83,575,11241,0,13348,10267
+apple,control,apple,,,adicional,11632,20,100,30.991,36.19,651,11241,0,13478,10249
+apple,control,apple,,,votos,10565,50,250,32.947,36.25,1031,11241,0,13452,9448
+apple,control,apple,,,espera,11337,27,135,24.18,21.36,866,11241,0,11139,9937
+apple,control,apple,,,proteccion,10752,4,20,12.5,18.87,37,11241,0,12160,10675
+apple,control,apple,,,inventario,10976,42,210,4.681,3.4,267,11241,0,10507,10579

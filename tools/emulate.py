@@ -18,21 +18,21 @@ import statistics
 import sys
 
 from assemble import assemble
+from generar_selector import generar as generar_selector
+from generar_selector3 import generar as generar_selector3
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'strategy'))
-from activity import ActivityTrader  # noqa: E402
-from filtered import FilteredTrader
-from swing21 import ExperimentalTrader
-from ancla import AnclaTrader
-from swing30 import Swing30Trader
-from swing30_protected import ProtectedSwing30Trader
-from swing import SwingTrader
-from scaled import ScaledTrader  # noqa: E402
+from variantes import TRADERS
 from reference import Config, Trader  # noqa: E402
+
+COMPETITION_VARIANTS = ('ancla', 'activity', 'filtered', 'scaled', 'swing', 'swing21',
+                        'swing30', 'swing30_v2', 'swing30_v3', 'swing30p', 'selector', 'selector3',
+                        'selector3_display')
 
 MASK = (1 << 32) - 1
 SPI = 0x80010000
+PERIPH = 0x80000000
 WINDOW = 0x80020000
 
 
@@ -43,12 +43,14 @@ def signed(value, bits=32):
 
 class Machine:
     """Decode binary words independently of assembler encode()."""
-    def __init__(self, words, variant='baseline'):
+    def __init__(self, words, variant='baseline', switches=0):
         if variant not in ('baseline', 'shift', 'window'):
             raise ValueError('Unknown hardware variant')
         if not 0 < len(words) <= 512:
             raise ValueError('Program must contain 1..512 words')
         self.variant = variant
+        self.switches = switches & 15
+        self.leds = 0
         self.ram = [int(word, 16) if isinstance(word, str) else word for word in words]
         self.code_bytes = len(self.ram) * 4
         self.ram += [0] * (512 - len(self.ram))
@@ -85,6 +87,8 @@ class Machine:
                 raise RuntimeError('PRICE read without a new price')
             self.last_price, self.price = self.price, None
             return self.last_price
+        if address == PERIPH + 8:
+            return self.switches
         if self.variant == 'window' and address == WINDOW + 4:
             return self.window_difference & MASK
         if self.variant == 'window' and address == WINDOW + 8:
@@ -98,6 +102,8 @@ class Machine:
             if address < self.code_bytes:
                 raise RuntimeError(f'Write overlaps firmware at 0x{address:08x}')
             self.ram[address // 4] = value
+        elif address == PERIPH + 4:
+            self.leds = value & 15
         elif address == SPI + 8:
             if self.price is not None:
                 raise RuntimeError('DECISION written before reading the new price')
@@ -197,10 +203,10 @@ class Machine:
         return self.decision, self.instructions - start
 
 
-def verify(prices, words, variant, config):
-    if variant in ('ancla', 'activity', 'filtered', 'scaled', 'swing', 'swing21', 'swing30', 'swing30p'):
-        machine = Machine(words, 'baseline' if variant == 'ancla' else 'window')
-        reference = {'ancla': AnclaTrader, 'filtered': FilteredTrader, 'activity': ActivityTrader, 'scaled': ScaledTrader, 'swing': SwingTrader, 'swing21': ExperimentalTrader, 'swing30': Swing30Trader, 'swing30p': ProtectedSwing30Trader}[variant]()
+def verify(prices, words, variant, config, switches=0):
+    if variant in COMPETITION_VARIANTS:
+        machine = Machine(words, 'baseline' if variant == 'ancla' else 'window', switches=switches)
+        reference = TRADERS[variant](switches) if variant in ('selector', 'selector3', 'selector3_display') else TRADERS[variant]()
     else:
         machine, reference = Machine(words, variant), Trader(config)
     cash, shares, pending, orders, peak, drawdown = 10000, 0, 0, 0, 10000, 0
@@ -235,7 +241,7 @@ def verify(prices, words, variant, config):
         raise ValueError('Price series is empty')
     report = dict(model='RV32E instruction model, NOT RTL and NOT cycle-accurate',
                   variant=variant, config=asdict(config) if config is not None else
-                  {'strategy': variant, 'reference': f'strategy/{variant}.py'}, ticks=len(counts),
+                  {'strategy': variant, 'reference': f'strategy/{"selector3" if variant == "selector3_display" else variant}.py'}, ticks=len(counts),
                   equality='all calculated decisions and external/internal ledgers match reference',
                   equity=rows[-1]['equity'], orders=orders, commissions=orders * 5,
                   max_drawdown=drawdown,
@@ -285,31 +291,39 @@ def stress_series():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--variant', choices=['ancla', 'baseline', 'shift', 'window', 'activity', 'filtered', 'scaled', 'swing', 'swing21', 'swing30', 'swing30p'], default='baseline')
+    parser.add_argument('--variant', choices=('baseline', 'shift', 'window', *COMPETITION_VARIANTS), default='baseline')
     parser.add_argument('--series', type=Path, default=ROOT / 'tb/practica.csv')
     parser.add_argument('--ticks', type=int)
     parser.add_argument('--output', type=Path, help='JSON report; optional trace shares its stem')
     parser.add_argument('--trace', action='store_true', help='Write CSV next to --output')
     parser.add_argument('--stress', action='store_true', help='Also verify 14 deterministic synthetic series')
+    parser.add_argument('--switches', type=int, choices=range(8), default=0,
+                        help='selector3: 1 Ancla, 2 Swing30 v2, 4 Swing30 v3')
     args = parser.parse_args()
     if args.ticks is not None and args.ticks < 1:
         parser.error('--ticks must be positive')
     if args.trace and args.output is None:
         parser.error('--trace requires --output')
-    filenames = dict(ancla='trade_ancla.s', baseline='trade.s', shift='trade_shift.s', window='trade_window.s',
-                     activity='trade_activity.s', filtered='trade_filtered.s', scaled='trade_scaled.s',
-                     swing='trade_swing.s', swing21='trade_swing21.s', swing30='trade_swing30.s', swing30p='trade_swing30p.s')
-    source = ROOT / 'sw' / filenames[args.variant]
+    filename = 'trade.s' if args.variant == 'baseline' else f'trade_{args.variant}.s'
+    source = ROOT / 'sw' / filename
     try:
-        config = None if args.variant in ('ancla', 'activity', 'filtered', 'scaled', 'swing', 'swing21', 'swing30', 'swing30p') else Config(**json.loads(
+        config = None if args.variant in COMPETITION_VARIANTS else Config(**json.loads(
             (ROOT / 'evidence/strategy/selected.json').read_text()))
-        source_text = source.read_text(encoding='utf-8')
+        if args.variant == 'selector':
+            source_text = generar_selector((ROOT / 'sw/trade_ancla.s').read_text(encoding='utf-8'),
+                                           (ROOT / 'sw/trade_swing30_v3.s').read_text(encoding='utf-8'))
+        elif args.variant in ('selector3', 'selector3_display'):
+            source_text = generar_selector3((ROOT / 'sw/trade_ancla.s').read_text(encoding='utf-8'),
+                                            (ROOT / 'sw/trade_swing30_v2.s').read_text(encoding='utf-8'),
+                                            (ROOT / 'sw/trade_swing30_v3.s').read_text(encoding='utf-8'))
+        else:
+            source_text = source.read_text(encoding='utf-8')
         words = assemble(source_text)
-        report, rows = verify(read_prices(args.series, args.ticks), words, args.variant, config)
+        report, rows = verify(read_prices(args.series, args.ticks), words, args.variant, config, args.switches)
         if args.stress:
             report['stress'] = []
             for name, prices in stress_series():
-                result, _ = verify(prices, words, args.variant, config)
+                result, _ = verify(prices, words, args.variant, config, args.switches)
                 report['stress'].append(dict(series=name, ticks=len(prices),
                                              equity=result['equity'], orders=result['orders'],
                                              max_drawdown=result['max_drawdown'],

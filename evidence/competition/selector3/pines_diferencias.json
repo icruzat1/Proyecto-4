@@ -1,0 +1,26 @@
+[
+  {
+    "prueba": "sw2_diferencia_v2",
+    "ticks": 400,
+    "primer_tick_archivo": 9056,
+    "patrimonio": 11066,
+    "inicial": 2,
+    "cambio_en_tick": 100,
+    "posterior": 4,
+    "sha256_vector": "e5b75982a8a2ef99734d566699e149c8ad093479ddecce777fada3f405199ef1",
+    "primer_tick_decision_distinta": 301,
+    "cantidad_decisiones_distintas": 1
+  },
+  {
+    "prueba": "sw3_diferencia_v3",
+    "ticks": 400,
+    "primer_tick_archivo": 9056,
+    "patrimonio": 10620,
+    "inicial": 4,
+    "cambio_en_tick": 100,
+    "posterior": 2,
+    "sha256_vector": "694a4a3ff7499244134b7aa117d1ec00b6d711946aa5e91c39c507c00628202c",
+    "primer_tick_decision_distinta": 301,
+    "cantidad_decisiones_distintas": 1
+  }
+]

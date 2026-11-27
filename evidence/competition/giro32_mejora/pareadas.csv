@@ -1,0 +1,320 @@
+grupo,mercado,estrategia,n,R_gana,empata,R_pierde,delta_med_pareada
+practica,TOTAL,No operar,1,1,0,0,4782
+practica,TOTAL,Banco,1,1,0,0,8285
+practica,TOTAL,Giro32-R,1,0,1,0,0
+practica,TOTAL,Giro32,1,1,0,0,3573
+practica,TOTAL,Ancla,1,1,0,0,2865
+practica,TOTAL,Swing v2,1,0,0,1,-19012
+practica,TOTAL,Swing v2.1,1,0,0,1,-19908
+practica,TOTAL,Swing v3,1,0,0,1,-21557
+practica,TOTAL,Swing v3.1,1,0,0,1,-23117
+practica,curso,No operar,1,1,0,0,4782
+practica,curso,Banco,1,1,0,0,8285
+practica,curso,Giro32-R,1,0,1,0,0
+practica,curso,Giro32,1,1,0,0,3573
+practica,curso,Ancla,1,1,0,0,2865
+practica,curso,Swing v2,1,0,0,1,-19012
+practica,curso,Swing v2.1,1,0,0,1,-19908
+practica,curso,Swing v3,1,0,0,1,-21557
+practica,curso,Swing v3.1,1,0,0,1,-23117
+reserva_26,TOTAL,No operar,26,15,0,11,858.5
+reserva_26,TOTAL,Banco,26,8,0,18,-3744.5
+reserva_26,TOTAL,Giro32-R,26,0,26,0,0.0
+reserva_26,TOTAL,Giro32,26,17,0,9,418.5
+reserva_26,TOTAL,Ancla,26,14,0,12,341.0
+reserva_26,TOTAL,Swing v2,26,15,0,11,1399.5
+reserva_26,TOTAL,Swing v2.1,26,18,0,8,1603.5
+reserva_26,TOTAL,Swing v3,26,15,0,11,1399.5
+reserva_26,TOTAL,Swing v3.1,26,18,0,8,1306.5
+reserva_26,AAPL,No operar,2,1,0,1,416.5
+reserva_26,AAPL,Banco,2,1,0,1,-2932.5
+reserva_26,AAPL,Giro32-R,2,0,2,0,0.0
+reserva_26,AAPL,Giro32,2,1,0,1,804.5
+reserva_26,AAPL,Ancla,2,1,0,1,-1209.0
+reserva_26,AAPL,Swing v2,2,1,0,1,1273.5
+reserva_26,AAPL,Swing v2.1,2,1,0,1,618.0
+reserva_26,AAPL,Swing v3,2,1,0,1,1030.5
+reserva_26,AAPL,Swing v3.1,2,1,0,1,321.0
+reserva_26,AMD,No operar,12,9,0,3,3116.0
+reserva_26,AMD,Banco,12,4,0,8,-3165.0
+reserva_26,AMD,Giro32-R,12,0,12,0,0.0
+reserva_26,AMD,Giro32,12,8,0,4,418.5
+reserva_26,AMD,Ancla,12,9,0,3,487.5
+reserva_26,AMD,Swing v2,12,8,0,4,2147.5
+reserva_26,AMD,Swing v2.1,12,10,0,2,2240.0
+reserva_26,AMD,Swing v3,12,8,0,4,2147.5
+reserva_26,AMD,Swing v3.1,12,10,0,2,2240.0
+reserva_26,META,No operar,12,5,0,7,-118.5
+reserva_26,META,Banco,12,3,0,9,-4169.0
+reserva_26,META,Giro32-R,12,0,12,0,0.0
+reserva_26,META,Giro32,12,8,0,4,552.5
+reserva_26,META,Ancla,12,4,0,8,-769.0
+reserva_26,META,Swing v2,12,6,0,6,273.0
+reserva_26,META,Swing v2.1,12,7,0,5,482.0
+reserva_26,META,Swing v3,12,6,0,6,273.0
+reserva_26,META,Swing v3.1,12,7,0,5,482.0
+azar_B_movil,TOTAL,No operar,16,10,0,6,362.5
+azar_B_movil,TOTAL,Banco,16,5,0,11,-1659.0
+azar_B_movil,TOTAL,Giro32-R,16,0,16,0,0.0
+azar_B_movil,TOTAL,Giro32,16,7,1,8,-23.0
+azar_B_movil,TOTAL,Ancla,16,6,0,10,-709.5
+azar_B_movil,TOTAL,Swing v2,16,6,0,10,-608.0
+azar_B_movil,TOTAL,Swing v2.1,16,7,0,9,-478.0
+azar_B_movil,TOTAL,Swing v3,16,6,0,10,-608.0
+azar_B_movil,TOTAL,Swing v3.1,16,7,0,9,-478.0
+azar_B_movil,AMZN,No operar,4,3,0,1,317.0
+azar_B_movil,AMZN,Banco,4,2,0,2,-1037.5
+azar_B_movil,AMZN,Giro32-R,4,0,4,0,0.0
+azar_B_movil,AMZN,Giro32,4,1,0,3,-136.0
+azar_B_movil,AMZN,Ancla,4,2,0,2,-655.5
+azar_B_movil,AMZN,Swing v2,4,1,0,3,-2909.0
+azar_B_movil,AMZN,Swing v2.1,4,2,0,2,-3618.0
+azar_B_movil,AMZN,Swing v3,4,1,0,3,-2909.0
+azar_B_movil,AMZN,Swing v3.1,4,2,0,2,-3618.0
+azar_B_centrada,TOTAL,No operar,16,8,0,8,-186.5
+azar_B_centrada,TOTAL,Banco,16,4,0,12,-2321.0
+azar_B_centrada,TOTAL,Giro32-R,16,0,16,0,0.0
+azar_B_centrada,TOTAL,Giro32,16,8,1,7,92.0
+azar_B_centrada,TOTAL,Ancla,16,6,0,10,-640.0
+azar_B_centrada,TOTAL,Swing v2,16,7,0,9,-506.0
+azar_B_centrada,TOTAL,Swing v2.1,16,8,0,8,70.5
+azar_B_centrada,TOTAL,Swing v3,16,7,0,9,-506.0
+azar_B_centrada,TOTAL,Swing v3.1,16,8,0,8,70.5
+azar_B_centrada,AMZN,No operar,4,2,0,2,-300.5
+azar_B_centrada,AMZN,Banco,4,2,0,2,-1616.0
+azar_B_centrada,AMZN,Giro32-R,4,0,4,0,0.0
+azar_B_centrada,AMZN,Giro32,4,2,1,1,92.0
+azar_B_centrada,AMZN,Ancla,4,2,0,2,-651.0
+azar_B_centrada,AMZN,Swing v2,4,2,0,2,-2466.0
+azar_B_centrada,AMZN,Swing v2.1,4,2,0,2,-34.0
+azar_B_centrada,AMZN,Swing v3,4,2,0,2,-857.0
+azar_B_centrada,AMZN,Swing v3.1,4,2,0,2,-34.0
+azar_B_movil,MSFT,No operar,4,3,0,1,2340.5
+azar_B_movil,MSFT,Banco,4,1,0,3,-1815.5
+azar_B_movil,MSFT,Giro32-R,4,0,4,0,0.0
+azar_B_movil,MSFT,Giro32,4,2,0,2,854.0
+azar_B_movil,MSFT,Ancla,4,1,0,3,-467.5
+azar_B_movil,MSFT,Swing v2,4,2,0,2,128.0
+azar_B_movil,MSFT,Swing v2.1,4,2,0,2,-202.0
+azar_B_movil,MSFT,Swing v3,4,2,0,2,128.0
+azar_B_movil,MSFT,Swing v3.1,4,2,0,2,-202.0
+azar_B_centrada,MSFT,No operar,4,3,0,1,2059.0
+azar_B_centrada,MSFT,Banco,4,1,0,3,-1524.0
+azar_B_centrada,MSFT,Giro32-R,4,0,4,0,0.0
+azar_B_centrada,MSFT,Giro32,4,2,0,2,109.0
+azar_B_centrada,MSFT,Ancla,4,2,0,2,-40.0
+azar_B_centrada,MSFT,Swing v2,4,3,0,1,1411.0
+azar_B_centrada,MSFT,Swing v2.1,4,3,0,1,1406.0
+azar_B_centrada,MSFT,Swing v3,4,3,0,1,1670.5
+azar_B_centrada,MSFT,Swing v3.1,4,3,0,1,1665.5
+azar_B_movil,NVDA,No operar,4,2,0,2,-880.0
+azar_B_movil,NVDA,Banco,4,2,0,2,-620.5
+azar_B_movil,NVDA,Giro32-R,4,0,4,0,0.0
+azar_B_movil,NVDA,Giro32,4,1,1,2,-865.5
+azar_B_movil,NVDA,Ancla,4,2,0,2,-1523.5
+azar_B_movil,NVDA,Swing v2,4,1,0,3,-2148.5
+azar_B_movil,NVDA,Swing v2.1,4,1,0,3,-1963.5
+azar_B_movil,NVDA,Swing v3,4,1,0,3,-1560.5
+azar_B_movil,NVDA,Swing v3.1,4,1,0,3,-1411.5
+azar_B_centrada,NVDA,No operar,4,1,0,3,-1341.0
+azar_B_centrada,NVDA,Banco,4,1,0,3,-1751.0
+azar_B_centrada,NVDA,Giro32-R,4,0,4,0,0.0
+azar_B_centrada,NVDA,Giro32,4,2,0,2,-130.0
+azar_B_centrada,NVDA,Ancla,4,1,0,3,-14839.5
+azar_B_centrada,NVDA,Swing v2,4,1,0,3,-1796.5
+azar_B_centrada,NVDA,Swing v2.1,4,1,0,3,-2546.0
+azar_B_centrada,NVDA,Swing v3,4,1,0,3,-1944.0
+azar_B_centrada,NVDA,Swing v3.1,4,1,0,3,-2660.0
+azar_B_movil,PYPL,No operar,4,2,0,2,419.0
+azar_B_movil,PYPL,Banco,4,0,0,4,-4280.0
+azar_B_movil,PYPL,Giro32-R,4,0,4,0,0.0
+azar_B_movil,PYPL,Giro32,4,3,0,1,1522.0
+azar_B_movil,PYPL,Ancla,4,1,0,3,-2756.0
+azar_B_movil,PYPL,Swing v2,4,2,0,2,381.5
+azar_B_movil,PYPL,Swing v2.1,4,2,0,2,455.5
+azar_B_movil,PYPL,Swing v3,4,2,0,2,381.5
+azar_B_movil,PYPL,Swing v3.1,4,2,0,2,455.5
+azar_B_centrada,PYPL,No operar,4,2,0,2,47.5
+azar_B_centrada,PYPL,Banco,4,0,0,4,-3529.5
+azar_B_centrada,PYPL,Giro32-R,4,0,4,0,0.0
+azar_B_centrada,PYPL,Giro32,4,2,0,2,289.5
+azar_B_centrada,PYPL,Ancla,4,1,0,3,-1750.5
+azar_B_centrada,PYPL,Swing v2,4,1,0,3,-506.0
+azar_B_centrada,PYPL,Swing v2.1,4,2,0,2,166.0
+azar_B_centrada,PYPL,Swing v3,4,1,0,3,-506.0
+azar_B_centrada,PYPL,Swing v3.1,4,2,0,2,166.0
+nueva_movil,TOTAL,No operar,31,18,3,10,629
+nueva_movil,TOTAL,Banco,31,13,0,18,-2539
+nueva_movil,TOTAL,Giro32-R,31,0,31,0,0
+nueva_movil,TOTAL,Giro32,31,15,3,13,0
+nueva_movil,TOTAL,Ancla,31,10,2,19,-760
+nueva_movil,TOTAL,Swing v2,31,15,3,13,0
+nueva_movil,TOTAL,Swing v2.1,31,13,3,15,0
+nueva_movil,TOTAL,Swing v3,31,15,3,13,0
+nueva_movil,TOTAL,Swing v3.1,31,13,3,15,0
+nueva_movil,TOTAL,Ancla tope 63,31,12,2,17,-380
+nueva_movil,TOTAL,Swing v2 tope 63,31,14,3,14,0
+nueva_movil,TOTAL,Swing v2.1 tope 63,31,13,3,15,0
+nueva_movil,TOTAL,Swing v3 tope 63,31,14,3,14,0
+nueva_movil,TOTAL,Swing v3.1 tope 63,31,13,3,15,0
+nueva_movil,AMD,No operar,12,7,1,4,658.5
+nueva_movil,AMD,Banco,12,4,0,8,-5048.0
+nueva_movil,AMD,Giro32-R,12,0,12,0,0.0
+nueva_movil,AMD,Giro32,12,6,1,5,137.0
+nueva_movil,AMD,Ancla,12,1,1,10,-2137.5
+nueva_movil,AMD,Swing v2,12,5,1,6,-1046.0
+nueva_movil,AMD,Swing v2.1,12,4,1,7,-2017.5
+nueva_movil,AMD,Swing v3,12,5,1,6,-1046.0
+nueva_movil,AMD,Swing v3.1,12,4,1,7,-1340.0
+nueva_movil,AMD,Ancla tope 63,12,3,1,8,-854.5
+nueva_movil,AMD,Swing v2 tope 63,12,4,1,7,-596.5
+nueva_movil,AMD,Swing v2.1 tope 63,12,4,1,7,-921.5
+nueva_movil,AMD,Swing v3 tope 63,12,4,1,7,-596.5
+nueva_movil,AMD,Swing v3.1 tope 63,12,4,1,7,-921.5
+nueva_centrada,TOTAL,No operar,31,19,1,11,784
+nueva_centrada,TOTAL,Banco,31,12,0,19,-1365
+nueva_centrada,TOTAL,Giro32-R,31,0,31,0,0
+nueva_centrada,TOTAL,Giro32,31,16,1,14,121
+nueva_centrada,TOTAL,Ancla,31,15,0,16,-185
+nueva_centrada,TOTAL,Swing v2,31,19,1,11,1045
+nueva_centrada,TOTAL,Swing v2.1,31,16,1,14,317
+nueva_centrada,TOTAL,Swing v3,31,19,1,11,1045
+nueva_centrada,TOTAL,Swing v3.1,31,17,1,13,388
+nueva_centrada,AMD,No operar,12,7,0,5,2588.0
+nueva_centrada,AMD,Banco,12,4,0,8,-3189.5
+nueva_centrada,AMD,Giro32-R,12,0,12,0,0.0
+nueva_centrada,AMD,Giro32,12,6,0,6,805.5
+nueva_centrada,AMD,Ancla,12,5,0,7,-2492.0
+nueva_centrada,AMD,Swing v2,12,8,0,4,1767.5
+nueva_centrada,AMD,Swing v2.1,12,6,0,6,-62.0
+nueva_centrada,AMD,Swing v3,12,8,0,4,2371.5
+nueva_centrada,AMD,Swing v3.1,12,7,0,5,765.5
+nueva_movil_borde_max_5pct,TOTAL,No operar,20,13,1,6,645.0
+nueva_movil_borde_max_5pct,TOTAL,Banco,20,9,0,11,-1756.0
+nueva_movil_borde_max_5pct,TOTAL,Giro32-R,20,0,20,0,0.0
+nueva_movil_borde_max_5pct,TOTAL,Giro32,20,10,1,9,36.5
+nueva_movil_borde_max_5pct,TOTAL,Ancla,20,10,0,10,152.5
+nueva_movil_borde_max_5pct,TOTAL,Swing v2,20,11,1,8,470.5
+nueva_movil_borde_max_5pct,TOTAL,Swing v2.1,20,9,1,10,-10.5
+nueva_movil_borde_max_5pct,TOTAL,Swing v3,20,11,1,8,470.5
+nueva_movil_borde_max_5pct,TOTAL,Swing v3.1,20,9,1,10,-10.5
+nueva_movil_borde_max_5pct,TOTAL,Ancla tope 63,20,10,0,10,60.5
+nueva_movil_borde_max_5pct,TOTAL,Swing v2 tope 63,20,11,1,8,512.5
+nueva_movil_borde_max_5pct,TOTAL,Swing v2.1 tope 63,20,10,1,9,351.0
+nueva_movil_borde_max_5pct,TOTAL,Swing v3 tope 63,20,11,1,8,512.5
+nueva_movil_borde_max_5pct,TOTAL,Swing v3.1 tope 63,20,10,1,9,351.0
+nueva_movil,META,No operar,12,8,1,3,754.0
+nueva_movil,META,Banco,12,4,0,8,-2257.5
+nueva_movil,META,Giro32-R,12,0,12,0,0.0
+nueva_movil,META,Giro32,12,5,1,6,-1.0
+nueva_movil,META,Ancla,12,6,0,6,152.5
+nueva_movil,META,Swing v2,12,7,1,4,1185.0
+nueva_movil,META,Swing v2.1,12,7,1,4,578.0
+nueva_movil,META,Swing v3,12,7,1,4,1185.0
+nueva_movil,META,Swing v3.1,12,7,1,4,578.0
+nueva_movil,META,Ancla tope 63,12,6,0,6,60.5
+nueva_movil,META,Swing v2 tope 63,12,7,1,4,1084.5
+nueva_movil,META,Swing v2.1 tope 63,12,7,1,4,726.5
+nueva_movil,META,Swing v3 tope 63,12,7,1,4,1084.5
+nueva_movil,META,Swing v3.1 tope 63,12,7,1,4,726.5
+nueva_centrada,META,No operar,12,9,1,2,1148.0
+nueva_centrada,META,Banco,12,4,0,8,-1517.0
+nueva_centrada,META,Giro32-R,12,0,12,0,0.0
+nueva_centrada,META,Giro32,12,6,1,5,60.5
+nueva_centrada,META,Ancla,12,6,0,6,157.5
+nueva_centrada,META,Swing v2,12,8,1,3,723.5
+nueva_centrada,META,Swing v2.1,12,7,1,4,473.0
+nueva_centrada,META,Swing v3,12,8,1,3,723.5
+nueva_centrada,META,Swing v3.1,12,7,1,4,352.5
+nueva_movil,AMZN,No operar,1,0,0,1,-137
+nueva_movil,AMZN,Banco,1,1,0,0,4132
+nueva_movil,AMZN,Giro32-R,1,0,1,0,0
+nueva_movil,AMZN,Giro32,1,1,0,0,1464
+nueva_movil,AMZN,Ancla,1,1,0,0,2581
+nueva_movil,AMZN,Swing v2,1,0,0,1,-729
+nueva_movil,AMZN,Swing v2.1,1,0,0,1,-892
+nueva_movil,AMZN,Swing v3,1,0,0,1,-771
+nueva_movil,AMZN,Swing v3.1,1,0,0,1,-925
+nueva_movil,AMZN,Ancla tope 63,1,1,0,0,2581
+nueva_movil,AMZN,Swing v2 tope 63,1,0,0,1,-420
+nueva_movil,AMZN,Swing v2.1 tope 63,1,0,0,1,-804
+nueva_movil,AMZN,Swing v3 tope 63,1,0,0,1,-483
+nueva_movil,AMZN,Swing v3.1 tope 63,1,0,0,1,-867
+nueva_centrada,AMZN,No operar,1,0,0,1,-506
+nueva_centrada,AMZN,Banco,1,1,0,0,5193
+nueva_centrada,AMZN,Giro32-R,1,0,1,0,0
+nueva_centrada,AMZN,Giro32,1,1,0,0,169
+nueva_centrada,AMZN,Ancla,1,1,0,0,3289
+nueva_centrada,AMZN,Swing v2,1,1,0,0,2147
+nueva_centrada,AMZN,Swing v2.1,1,1,0,0,1203
+nueva_centrada,AMZN,Swing v3,1,1,0,0,2147
+nueva_centrada,AMZN,Swing v3.1,1,1,0,0,1203
+nueva_movil,MSFT,No operar,2,0,0,2,-1261.0
+nueva_movil,MSFT,Banco,2,1,0,1,-646.5
+nueva_movil,MSFT,Giro32-R,2,0,2,0,0.0
+nueva_movil,MSFT,Giro32,2,1,0,1,-63.0
+nueva_movil,MSFT,Ancla,2,0,0,2,-1003.5
+nueva_movil,MSFT,Swing v2,2,1,0,1,-1495.5
+nueva_movil,MSFT,Swing v2.1,2,0,0,2,-1697.5
+nueva_movil,MSFT,Swing v3,2,1,0,1,-1495.5
+nueva_movil,MSFT,Swing v3.1,2,0,0,2,-1697.5
+nueva_movil,MSFT,Ancla tope 63,2,0,0,2,-1049.0
+nueva_movil,MSFT,Swing v2 tope 63,2,1,0,1,-1298.0
+nueva_movil,MSFT,Swing v2.1 tope 63,2,0,0,2,-1434.0
+nueva_movil,MSFT,Swing v3 tope 63,2,1,0,1,-1298.0
+nueva_movil,MSFT,Swing v3.1 tope 63,2,0,0,2,-1434.0
+nueva_centrada,MSFT,No operar,2,0,0,2,-1229.5
+nueva_centrada,MSFT,Banco,2,1,0,1,-678.5
+nueva_centrada,MSFT,Giro32-R,2,0,2,0,0.0
+nueva_centrada,MSFT,Giro32,2,1,0,1,-2050.0
+nueva_centrada,MSFT,Ancla,2,0,0,2,-1151.5
+nueva_centrada,MSFT,Swing v2,2,0,0,2,-2357.5
+nueva_centrada,MSFT,Swing v2.1,2,0,0,2,-2186.5
+nueva_centrada,MSFT,Swing v3,2,0,0,2,-2357.5
+nueva_centrada,MSFT,Swing v3.1,2,0,0,2,-2186.5
+nueva_movil,NVDA,No operar,2,1,1,0,369.5
+nueva_movil,NVDA,Banco,2,1,0,1,-2061.5
+nueva_movil,NVDA,Giro32-R,2,0,2,0,0.0
+nueva_movil,NVDA,Giro32,2,0,1,1,-346.5
+nueva_movil,NVDA,Ancla,2,0,1,1,-380.0
+nueva_movil,NVDA,Swing v2,2,1,1,0,1081.0
+nueva_movil,NVDA,Swing v2.1,2,1,1,0,731.5
+nueva_movil,NVDA,Swing v3,2,1,1,0,1081.0
+nueva_movil,NVDA,Swing v3.1,2,1,1,0,342.5
+nueva_movil,NVDA,Ancla tope 63,2,0,1,1,-380.0
+nueva_movil,NVDA,Swing v2 tope 63,2,1,1,0,1081.0
+nueva_movil,NVDA,Swing v2.1 tope 63,2,1,1,0,731.5
+nueva_movil,NVDA,Swing v3 tope 63,2,1,1,0,1081.0
+nueva_movil,NVDA,Swing v3.1 tope 63,2,1,1,0,342.5
+nueva_centrada,NVDA,No operar,2,1,0,1,943.0
+nueva_centrada,NVDA,Banco,2,0,0,2,-6111.0
+nueva_centrada,NVDA,Giro32-R,2,0,2,0,0.0
+nueva_centrada,NVDA,Giro32,2,0,0,2,-730.5
+nueva_centrada,NVDA,Ancla,2,1,0,1,-1381.0
+nueva_centrada,NVDA,Swing v2,2,1,0,1,1626.5
+nueva_centrada,NVDA,Swing v2.1,2,1,0,1,-33.0
+nueva_centrada,NVDA,Swing v3,2,1,0,1,1226.0
+nueva_centrada,NVDA,Swing v3.1,2,1,0,1,-670.5
+nueva_movil,PYPL,No operar,2,2,0,0,1023.5
+nueva_movil,PYPL,Banco,2,2,0,0,5672.0
+nueva_movil,PYPL,Giro32-R,2,0,2,0,0.0
+nueva_movil,PYPL,Giro32,2,2,0,0,2617.0
+nueva_movil,PYPL,Ancla,2,2,0,0,4197.0
+nueva_movil,PYPL,Swing v2,2,1,0,1,1219.5
+nueva_movil,PYPL,Swing v2.1,2,1,0,1,1529.0
+nueva_movil,PYPL,Swing v3,2,1,0,1,1123.5
+nueva_movil,PYPL,Swing v3.1,2,1,0,1,1433.0
+nueva_movil,PYPL,Ancla tope 63,2,2,0,0,4197.0
+nueva_movil,PYPL,Swing v2 tope 63,2,1,0,1,931.0
+nueva_movil,PYPL,Swing v2.1 tope 63,2,1,0,1,1231.0
+nueva_movil,PYPL,Swing v3 tope 63,2,1,0,1,868.0
+nueva_movil,PYPL,Swing v3.1 tope 63,2,1,0,1,1168.0
+nueva_centrada,PYPL,No operar,2,2,0,0,640.5
+nueva_centrada,PYPL,Banco,2,2,0,0,5715.5
+nueva_centrada,PYPL,Giro32-R,2,0,2,0,0.0
+nueva_centrada,PYPL,Giro32,2,2,0,0,1950.5
+nueva_centrada,PYPL,Ancla,2,2,0,0,4113.0
+nueva_centrada,PYPL,Swing v2,2,1,0,1,2601.5
+nueva_centrada,PYPL,Swing v2.1,2,1,0,1,2590.5
+nueva_centrada,PYPL,Swing v3,2,1,0,1,2584.0
+nueva_centrada,PYPL,Swing v3.1,2,1,0,1,2577.0

@@ -25,19 +25,20 @@ class Account:
     cash: int = INITIAL_CASH
     shares: int = 0
     orders: int = 0
+    commission: int = COMMISSION
 
     def execute(self, decision, price):
         action, quantity = decision >> 6, decision & 63
         if action == 1:
-            quantity = min(quantity, max(0, (self.cash - COMMISSION) // price))
+            quantity = min(quantity, max(0, (self.cash - self.commission) // price))
             if quantity:
-                self.cash -= quantity * price + COMMISSION
+                self.cash -= quantity * price + self.commission
                 self.shares += quantity
                 self.orders += 1
         elif action == 2:
             quantity = min(quantity, self.shares)
-            if quantity and self.cash + quantity * price >= COMMISSION:
-                self.cash += quantity * price - COMMISSION
+            if quantity and self.cash + quantity * price >= self.commission:
+                self.cash += quantity * price - self.commission
                 self.shares -= quantity
                 self.orders += 1
 

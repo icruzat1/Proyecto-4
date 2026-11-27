@@ -1,0 +1,63 @@
+{
+  "bitstream_sha256": "7fdca2f76efc828fc2d49bbbf0e73fd3810ae7f34dcae17a12ff0e7352f6c934",
+  "celdas": 1248,
+  "bram": 13,
+  "fmax_mhz": 43.89,
+  "instrucciones": 400,
+  "inicio_datos": 1792,
+  "pruebas_completas": {
+    "ancla_completa": {
+      "ticks": 20000,
+      "cierre": 11917,
+      "latencia_max": 413,
+      "sha256_ordenes": "62bd03983435f9b45b60ee35af54914f5a9bae8d4c8bc467c7456049a9bf915e"
+    },
+    "swing_completa": {
+      "ticks": 20000,
+      "cierre": 36339,
+      "latencia_max": 426,
+      "sha256_ordenes": "e9dc8a0fcc577894c27ecfaaef13fad71c7db493b5d0511857a16578276db72b"
+    }
+  },
+  "pines": [
+    {
+      "prueba": "sw1_ancla",
+      "ticks": 288,
+      "patrimonio": 12872,
+      "inicial": 1,
+      "cambio_en_tick": 100,
+      "posterior": 2,
+      "sha256_vector": "712e61b6562553e766963b836d71c015deaa2cdff0c865829b4cbd6ee9e3e2a1"
+    },
+    {
+      "prueba": "sw2_swing",
+      "ticks": 288,
+      "patrimonio": 12699,
+      "inicial": 2,
+      "cambio_en_tick": 100,
+      "posterior": 1,
+      "sha256_vector": "ce26a49a055f8b0ea255df1e0e89c896a0511e0a776a7f1f991ae67cc2f2ea56"
+    }
+  ],
+  "banco_original_ticks": 2000,
+  "tres_periodos_ticks_cada_estrategia": 288,
+  "physical_test": false,
+  "fuentes_sha256": {
+    "sw/trade_ancla.s": "73709445e25eed5e3b8a98ee23c60f2376a55de6cbcdb507aaccdeb7bf14045b",
+    "sw/trade_swing30_v3.s": "3a6e2ec4dd6d784c2414700996f2b8a0753a7babc58deb562c6dc04a6ba90a06",
+    "tools/generar_selector.py": "f30d35312650028fa737fb938fac072cd73219d1057e5a0dd10185c6b5df41d4",
+    "tools/project.py": "8972640c5911698525945a3b781a928c31eda3ed580e18874871f2abb0950b3a",
+    "tools/emulate.py": "ff8f973f985193645abb22253997266c50dd8113d1687cb522fd1c828b532938",
+    "tools/probar_selector_pines.py": "980cff434a11cfbc104db49146df0093634cc93077d7023572513cc2237aa39a",
+    "tools/diagnostico_flash_mac.py": "60b631d3c410a70f34f3437100878b55754cdf6f2c6b908286049ee31cef0b76",
+    "tools/test_selector.py": "32b1f69ba187f1b6ddc52056979744d4f0cc6dc5f229274e5eb9421cea199801",
+    "strategy/selector.py": "d3c5171107e005a07071ced19948c9af511a4af1560c327ef4ad4c027e4d7a4c",
+    "strategy/ancla.py": "ed3bd6f762afe89682c4f787990f17ad65087dd111f7f8aa2fa177a6d0e1f2ef",
+    "strategy/swing30_v3.py": "81d89c1a7862e86586bb58cb079dab8990e59e7baa213ec4bb7f3bbbfcb8053e",
+    "rtl/pochoco_periph.v": "26b2ce022056371ab6d02c6b11535624edd2d8aa82683605609d03912f683dd0",
+    "tb/tb_proyecto_4.sv": "8ee9298b18126b51a7c53ed02cd181d4c74e98f61211a21c685640c3ada59142",
+    "tb/tb_selector_pines.sv": "d2b6aff6b637424126e55a1b1f557e676ce913879a075fccfd2b11b879698607",
+    "tb/original/tb_proyecto_4.sv": "f83486755fe2b3de385a2bdc39c2f275b9dd690342fb4fc0391401706876f8f3",
+    "tb/practica.csv": "9db90594ce790c7d046f4045a0affcefdb04012a7f2e2ab989ba45d15794ec7f"
+  }
+}

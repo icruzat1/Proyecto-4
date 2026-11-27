@@ -1,0 +1,17 @@
+tanda,escala,reloj,cartera,media,dif_q25,mediana_pareada,gana_pct
+P,banda25,por_precios,sobre_SW1,12290.16,-1536.25,-1132.5,15.96
+P,banda25,por_precios,solo_cierre,9788.32,-6211.75,-7383.0,0.0
+P,banda25,hora_real,sobre_SW1,12199.2,-1817.25,-1525.5,1.09
+P,banda25,hora_real,solo_cierre,9689.88,-6274.0,-7416.5,0.04
+P,banda50,por_precios,sobre_SW1,10796.12,-1036.0,-814.5,0.61
+P,banda50,por_precios,solo_cierre,9947.32,-2978.75,-3558.5,4.13
+P,banda50,hora_real,sobre_SW1,10639.64,-1382.5,-1337.0,0.0
+P,banda50,hora_real,solo_cierre,9708.2,-3615.75,-4441.0,4.04
+Q,banda25,por_precios,sobre_SW1,27917.4,-2092.5,-1854.0,9.39
+Q,banda25,por_precios,solo_cierre,10342.16,-480.25,-3016.5,34.22
+Q,banda25,hora_real,sobre_SW1,28719.64,-1552.25,-1317.0,12.39
+Q,banda25,hora_real,solo_cierre,9905.6,-649.0,-4872.5,24.65
+Q,banda50,por_precios,sobre_SW1,9985.2,-2281.25,-1665.0,4.39
+Q,banda50,por_precios,solo_cierre,10048.44,265.0,-1589.5,33.35
+Q,banda50,hora_real,sobre_SW1,10115.44,-1481.5,-1374.0,0.48
+Q,banda50,hora_real,solo_cierre,9837.96,163.5,-2246.0,29.43

@@ -1,0 +1,107 @@
+{
+  "serie": "evidence/competition/amd_2022_enero/precios_AMD_3ene2022_20000_ticks.csv",
+  "sha256": "2029457ed7326c5dfe1a08e39fcb89e1f0e22540c6d1120f986bf299ea4c30b6",
+  "ejecuciones": [
+    {
+      "estrategia": "Ancla",
+      "escala": "dolar_redondeado",
+      "ticks": 20000,
+      "patrimonio": 8303,
+      "ordenes": 1,
+      "max_instrucciones": 124,
+      "assembly_sha256": "73709445e25eed5e3b8a98ee23c60f2376a55de6cbcdb507aaccdeb7bf14045b",
+      "decisiones_y_cartera": "coinciden por tick"
+    },
+    {
+      "estrategia": "Swing v2",
+      "escala": "dolar_redondeado",
+      "ticks": 20000,
+      "patrimonio": 10053,
+      "ordenes": 2,
+      "max_instrucciones": 173,
+      "assembly_sha256": "fc5d867fdb1e97edc8a75793608e7f3012d3f4faf40c04bfd27861e08530ba07",
+      "decisiones_y_cartera": "coinciden por tick"
+    },
+    {
+      "estrategia": "Swing v2.1",
+      "escala": "dolar_redondeado",
+      "ticks": 20000,
+      "patrimonio": 10000,
+      "ordenes": 0,
+      "max_instrucciones": 63,
+      "assembly_sha256": "38c913832f5dbc39509de0505c1525f0f5359645d14304348dfcd2e5cb1d11b2",
+      "decisiones_y_cartera": "coinciden por tick"
+    },
+    {
+      "estrategia": "Swing v3",
+      "escala": "dolar_redondeado",
+      "ticks": 20000,
+      "patrimonio": 10053,
+      "ordenes": 2,
+      "max_instrucciones": 172,
+      "assembly_sha256": "3a6e2ec4dd6d784c2414700996f2b8a0753a7babc58deb562c6dc04a6ba90a06",
+      "decisiones_y_cartera": "coinciden por tick"
+    },
+    {
+      "estrategia": "Swing v3.1",
+      "escala": "dolar_redondeado",
+      "ticks": 20000,
+      "patrimonio": 10000,
+      "ordenes": 0,
+      "max_instrucciones": 61,
+      "assembly_sha256": "8f99f8a76ce4546ff52c33677f2a58bf557ab50329605d28575ec8798a513d14",
+      "decisiones_y_cartera": "coinciden por tick"
+    },
+    {
+      "estrategia": "Ancla",
+      "escala": "inicio128_banda50",
+      "ticks": 20000,
+      "patrimonio": 6647,
+      "ordenes": 1,
+      "max_instrucciones": 124,
+      "assembly_sha256": "73709445e25eed5e3b8a98ee23c60f2376a55de6cbcdb507aaccdeb7bf14045b",
+      "decisiones_y_cartera": "coinciden por tick"
+    },
+    {
+      "estrategia": "Swing v2",
+      "escala": "inicio128_banda50",
+      "ticks": 20000,
+      "patrimonio": 9336,
+      "ordenes": 14,
+      "max_instrucciones": 187,
+      "assembly_sha256": "fc5d867fdb1e97edc8a75793608e7f3012d3f4faf40c04bfd27861e08530ba07",
+      "decisiones_y_cartera": "coinciden por tick"
+    },
+    {
+      "estrategia": "Swing v2.1",
+      "escala": "inicio128_banda50",
+      "ticks": 20000,
+      "patrimonio": 9568,
+      "ordenes": 14,
+      "max_instrucciones": 187,
+      "assembly_sha256": "38c913832f5dbc39509de0505c1525f0f5359645d14304348dfcd2e5cb1d11b2",
+      "decisiones_y_cartera": "coinciden por tick"
+    },
+    {
+      "estrategia": "Swing v3",
+      "escala": "inicio128_banda50",
+      "ticks": 20000,
+      "patrimonio": 9336,
+      "ordenes": 14,
+      "max_instrucciones": 186,
+      "assembly_sha256": "3a6e2ec4dd6d784c2414700996f2b8a0753a7babc58deb562c6dc04a6ba90a06",
+      "decisiones_y_cartera": "coinciden por tick"
+    },
+    {
+      "estrategia": "Swing v3.1",
+      "escala": "inicio128_banda50",
+      "ticks": 20000,
+      "patrimonio": 9568,
+      "ordenes": 14,
+      "max_instrucciones": 186,
+      "assembly_sha256": "8f99f8a76ce4546ff52c33677f2a58bf557ab50329605d28575ec8798a513d14",
+      "decisiones_y_cartera": "coinciden por tick"
+    }
+  ],
+  "advertencia": "Emulador RV32E; no equivale a RTL ni a prueba física."
+}

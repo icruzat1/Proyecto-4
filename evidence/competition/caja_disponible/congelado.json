@@ -1,0 +1,224 @@
+{
+  "principal": "espera",
+  "politicas": {
+    "suelo": {
+      "familia": "suelo",
+      "modo": 0,
+      "fraccion": 4,
+      "umbral": 0,
+      "plazo": 0,
+      "puntaje": -123.9681,
+      "media": 14983.412037037036
+    },
+    "adicional": {
+      "familia": "adicional",
+      "modo": 1,
+      "fraccion": 4,
+      "umbral": 0,
+      "plazo": 0,
+      "puntaje": -361.9909,
+      "media": 12328.296296296296
+    },
+    "votos": {
+      "familia": "votos",
+      "modo": 2,
+      "fraccion": 4,
+      "umbral": 24,
+      "plazo": 0,
+      "puntaje": -253.4272,
+      "media": 14707.138888888889
+    },
+    "espera": {
+      "familia": "espera",
+      "modo": 3,
+      "fraccion": 4,
+      "umbral": 0,
+      "plazo": 512,
+      "puntaje": -43.6672,
+      "media": 15255.148148148148
+    }
+  },
+  "arboles": {
+    "512": [
+      [
+        4,
+        12,
+        1,
+        6,
+        -103
+      ],
+      [
+        10,
+        -11,
+        2,
+        3,
+        -139
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        66
+      ],
+      [
+        7,
+        7,
+        4,
+        5,
+        -153
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        -115
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        -192
+      ],
+      [
+        10,
+        19,
+        7,
+        10,
+        -46
+      ],
+      [
+        10,
+        -11,
+        8,
+        9,
+        -66
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        12
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        -79
+      ],
+      [
+        4,
+        49,
+        11,
+        12,
+        -7
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        22
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        -56
+      ]
+    ],
+    "2048": [
+      [
+        10,
+        -11,
+        1,
+        4,
+        -163
+      ],
+      [
+        2,
+        20,
+        2,
+        3,
+        4
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        -134
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        135
+      ],
+      [
+        10,
+        11,
+        5,
+        8,
+        -177
+      ],
+      [
+        0,
+        8,
+        6,
+        7,
+        -216
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        -151
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        -278
+      ],
+      [
+        0,
+        25,
+        9,
+        10,
+        -94
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        -168
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -1,
+        -41
+      ]
+    ]
+  },
+  "criterios": "Empresas, escalas y signo del retorno equilibrados. 75 % mediana y 25 % cuartil inferior por grupo. 70 % media y 30 % percentil 20 entre grupos.",
+  "numero_ventanas": 108,
+  "huellas": {
+    "cartera_ociosa.py": "023beae5ff45e87b2525f2ce15b76fc51a98a047e24da1762b74c41abfabef66",
+    "evaluacion_caja.py": "8f7b801bbb3b875d357c0faf47fd45d6b97d641826780c3d18da1e8be205c549",
+    "protocolo.md": "1a41b217073514423e707d645bf31537f13bdf5a1eba13802f79147882cf2e2d",
+    "desarrollo_movil.npz": "8d82070764ac57ae1bab64b47424309327fd4da66150aa21e2a2986e943e1154",
+    "desarrollo_movil.csv": "a52c01e53e61764a175e433898972197320faa11985fd6d1bdaa19f13dfaf801"
+  }
+}

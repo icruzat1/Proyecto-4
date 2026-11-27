@@ -1,0 +1,10 @@
+etapa,clave,mercado,escala,inicio,fin,extremos,regla,familia,patrimonio,caja,acciones,ordenes,comisiones,caida_pct,maximo,asegurado,sha_ordenes
+control,practica,Práctica oficial,price,,,0,Cierre confirmado,base,11917,2999,91,25,125,47.5335,18204,0,ef255c67c2ae7699c6cbb13fe4377ab638e5d57a37082467635740e016115368
+control,practica,Práctica oficial,price,,,0,G0-V8,ciclo,11685,3061,88,48,240,45.1782,17141,0,d767a546b30ba8ede57bd1cf5f236b751d42439144a00f1ef1dd4c0d7f99e48e
+control,practica,Práctica oficial,price,,,0,T5000-2,entrada,11405,3075,85,20,100,44.5817,16592,0,5ec0d44b9dbdc9f96369a10259df40551baefae8d715b388629eab0e91c8ceff
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,Cierre confirmado,base,27330,27330,0,129,645,95.6807,29307,1,daa0d1fa5762461342c61419767188b4ea1a001f29903eb95b8361a737b770c0
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,G0-V8,ciclo,27330,27330,0,129,645,95.6807,29307,1,daa0d1fa5762461342c61419767188b4ea1a001f29903eb95b8361a737b770c0
+control,precios_AMD_3ene2022_20000_ticks,AMD enero,inicio128_banda25,,,3836,T5000-2,entrada,24538,24538,0,91,455,95.6244,31391,1,c2cd1978c4982dcab21a2b136b4f421bdc9ac9405a895911b4799d7b5acf5f0c
+control,practica_meta,Práctica histórica META,price,,,1,Cierre confirmado,base,10774,3094,48,14,70,36.0806,12454,0,d4e6f891a0ef7ae958aee8f1947d8800b01aa43dad2152e204d5fcf8a9b92cea
+control,practica_meta,Práctica histórica META,price,,,1,G0-V8,ciclo,9321,3081,39,14,70,35.056,10686,0,b40abd3d45860c61fc852c1463e88c79de34621c30fa068c102cdfb50a8a6932
+control,practica_meta,Práctica histórica META,price,,,1,T5000-2,entrada,11042,5122,37,15,75,32.6568,12337,0,cb0fff7ebd57d139ba992ec212c12fd077ec7b4cc76974e2396caaf0fe3075a9

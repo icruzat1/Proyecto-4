@@ -1,0 +1,12 @@
+{
+  "ventanas_por_mercado_por_etapa": 5,
+  "etapas_comprobadas": [
+    "desarrollo",
+    "G",
+    "H"
+  ],
+  "fechas_disjuntas_por_mercado": true,
+  "controles_cartera_independiente": 14000000,
+  "politicas": 7,
+  "causalidad_por_prefijos": true
+}

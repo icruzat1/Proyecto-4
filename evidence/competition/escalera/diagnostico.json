@@ -1,0 +1,270 @@
+{
+  "mayor_ronda": {
+    "etapa": "oficial",
+    "nombre": "ar_base_ruptura_reservar",
+    "clave": "AMD_20240318_1127",
+    "escala": "banda25",
+    "mercado": "AMD",
+    "inicio": "2024-03-18T11:27:00-04:00",
+    "fin": "2024-05-30T13:16:00-04:00",
+    "piso": "110",
+    "activacion": "",
+    "patrimonio": "234201",
+    "ordenes": "198",
+    "comisiones": "990",
+    "comprar_mantener": "5334",
+    "caida_pct": "93.33"
+  },
+  "minimo": {
+    "etapa": "oficial",
+    "nombre": "ar_base_ruptura_reservar",
+    "clave": "TSLA_20250116_1015",
+    "escala": "banda25",
+    "mercado": "TSLA",
+    "inicio": "2025-01-16T10:15:00-05:00",
+    "fin": "2025-04-01T12:04:00-04:00",
+    "piso": "9899",
+    "activacion": "",
+    "patrimonio": "4576",
+    "ordenes": "90",
+    "comisiones": "450",
+    "comprar_mantener": "116",
+    "caida_pct": "61.4"
+  },
+  "solape": {
+    "NFLX": {
+      "con_c": 100,
+      "con_b": 237,
+      "con_desarrollo": 0
+    },
+    "AAPL": {
+      "con_c": 101,
+      "con_b": 196,
+      "con_desarrollo": 0
+    },
+    "TSLA": {
+      "con_c": 49,
+      "con_b": 224,
+      "con_desarrollo": 0
+    },
+    "AMD": {
+      "con_c": 72,
+      "con_b": 119,
+      "con_desarrollo": 0
+    },
+    "META": {
+      "con_c": 56,
+      "con_b": 155,
+      "con_desarrollo": 0
+    }
+  },
+  "desde": "2024-02-02",
+  "hasta": "2026-08-04",
+  "apple": {
+    "SW1": {
+      "patrimonio": 11383,
+      "comision": 55,
+      "ordenes": 11,
+      "sin_tarifa": 11439,
+      "acciones_maximo": 0,
+      "ticks_caja": 15804,
+      "eventos": [
+        [
+          279,
+          133,
+          52
+        ],
+        [
+          2353,
+          156,
+          -52
+        ],
+        [
+          13207,
+          188,
+          43
+        ],
+        [
+          14001,
+          182,
+          -43
+        ],
+        [
+          17112,
+          178,
+          44
+        ],
+        [
+          17586,
+          169,
+          -44
+        ],
+        [
+          18304,
+          141,
+          52
+        ],
+        [
+          18305,
+          141,
+          1
+        ],
+        [
+          19007,
+          160,
+          -53
+        ],
+        [
+          19849,
+          154,
+          54
+        ],
+        [
+          19850,
+          155,
+          1
+        ]
+      ]
+    },
+    "amplitud": {
+      "patrimonio": 13510,
+      "comision": 25,
+      "ordenes": 5,
+      "sin_tarifa": 13535,
+      "acciones_maximo": 52,
+      "ticks_caja": 4606,
+      "eventos": [
+        [
+          279,
+          133,
+          52
+        ],
+        [
+          13825,
+          175,
+          -26
+        ],
+        [
+          14767,
+          180,
+          -26
+        ],
+        [
+          18305,
+          141,
+          37
+        ],
+        [
+          19211,
+          174,
+          -37
+        ]
+      ]
+    },
+    "ar_base_ruptura_reservar": {
+      "patrimonio": 13861,
+      "comision": 30,
+      "ordenes": 6,
+      "sin_tarifa": 13891,
+      "acciones_maximo": 65,
+      "ticks_caja": 4606,
+      "eventos": [
+        [
+          279,
+          133,
+          52
+        ],
+        [
+          2561,
+          155,
+          13
+        ],
+        [
+          13825,
+          175,
+          -33
+        ],
+        [
+          14767,
+          180,
+          -32
+        ],
+        [
+          18305,
+          141,
+          39
+        ],
+        [
+          19211,
+          174,
+          -39
+        ]
+      ]
+    },
+    "es_profunda_igual_maximo_seguir": {
+      "patrimonio": 9824,
+      "comision": 55,
+      "ordenes": 11,
+      "sin_tarifa": 9822,
+      "acciones_maximo": 16,
+      "ticks_caja": 387,
+      "eventos": [
+        [
+          47,
+          138,
+          18
+        ],
+        [
+          341,
+          123,
+          20
+        ],
+        [
+          1124,
+          145,
+          -20
+        ],
+        [
+          2501,
+          156,
+          -18
+        ],
+        [
+          2584,
+          157,
+          17
+        ],
+        [
+          5022,
+          180,
+          -17
+        ],
+        [
+          5026,
+          188,
+          17
+        ],
+        [
+          8186,
+          206,
+          -17
+        ],
+        [
+          8439,
+          212,
+          16
+        ],
+        [
+          12191,
+          209,
+          13
+        ],
+        [
+          18320,
+          145,
+          17
+        ]
+      ]
+    }
+  }
+}

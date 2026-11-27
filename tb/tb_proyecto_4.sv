@@ -15,6 +15,8 @@ module tb_proyecto_4;
   parameter int SCALE_START = 0, SCALE_END = 0;
   parameter int WINDOW_START = 0, WINDOW_END = 0;
   parameter int HW_START = 0, HW_END = 0;
+  parameter int SWITCHES_INICIALES = 0;
+  parameter int SWITCH_CAMBIO_TICK = -1, SWITCHES_DESPUES = 0;
   parameter int    PERIODO_NS = 100000;   // ronda 1: 10000000, ronda 2: 1000000, ronda 3: 100000
   parameter int    NTICKS     = 20000;     // la serie completa tiene 20000
 
@@ -27,10 +29,11 @@ module tb_proyecto_4;
   always #20 clk = ~clk;
 
   logic sclk = 0, mosi = 0, cs_n = 1;
+  logic [3:0] switches = SWITCHES_INICIALES;
   wire  miso;
 
   pochoco_soc #(.MemFile(PROGRAMA)) dut (
-    .i_Clk(clk), .o_LED(), .i_Switch(4'b0000),
+    .i_Clk(clk), .o_LED(), .i_Switch(switches),
     .o_Segment1_A(), .o_Segment1_B(), .o_Segment1_C(), .o_Segment1_D(),
     .o_Segment1_E(), .o_Segment1_F(), .o_Segment1_G(),
     .o_Segment2_A(), .o_Segment2_B(), .o_Segment2_C(), .o_Segment2_D(),
@@ -164,6 +167,7 @@ module tb_proyecto_4;
     #4000;
 
     for (int n = 0; n < NTICKS; n++) begin
+      if (n == SWITCH_CAMBIO_TICK) switches = SWITCHES_DESPUES;
       spi(precio[n], decision);                            // decisión tomada con el precio anterior
       ejecutar(decision, precio[n]);                       // se ejecuta al precio actual
       $fdisplay(fd, "%0d,%0d,%02h,%0d,%0d,%0d", n, precio[n], decision, caja, acciones, w);

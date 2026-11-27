@@ -1,0 +1,294 @@
+Info: constrained 'i_Clk' to bel 'X0/Y8/io1'
+Info: constrained 'o_LED[0]' to bel 'X13/Y6/io1'
+Info: constrained 'o_LED[1]' to bel 'X13/Y7/io0'
+Info: constrained 'o_LED[2]' to bel 'X13/Y7/io1'
+Info: constrained 'o_LED[3]' to bel 'X13/Y8/io0'
+Info: constrained 'i_Switch[0]' to bel 'X13/Y4/io1'
+Info: constrained 'i_Switch[1]' to bel 'X13/Y3/io1'
+Info: constrained 'i_Switch[2]' to bel 'X13/Y6/io0'
+Info: constrained 'i_Switch[3]' to bel 'X13/Y4/io0'
+Info: constrained 'o_Segment1_A' to bel 'X0/Y13/io1'
+Info: constrained 'o_Segment1_B' to bel 'X0/Y13/io0'
+Info: constrained 'o_Segment1_C' to bel 'X5/Y17/io1'
+Info: constrained 'o_Segment1_D' to bel 'X6/Y17/io0'
+Info: constrained 'o_Segment1_E' to bel 'X6/Y17/io1'
+Info: constrained 'o_Segment1_F' to bel 'X0/Y14/io1'
+Info: constrained 'o_Segment1_G' to bel 'X0/Y14/io0'
+Info: constrained 'o_Segment2_A' to bel 'X1/Y17/io1'
+Info: constrained 'o_Segment2_B' to bel 'X2/Y17/io1'
+Info: constrained 'o_Segment2_C' to bel 'X3/Y17/io1'
+Info: constrained 'o_Segment2_D' to bel 'X4/Y17/io1'
+Info: constrained 'o_Segment2_E' to bel 'X5/Y17/io0'
+Info: constrained 'o_Segment2_F' to bel 'X0/Y12/io0'
+Info: constrained 'o_Segment2_G' to bel 'X4/Y17/io0'
+Info: constrained 'i_SPI_CS_n' to bel 'X13/Y11/io1'
+Info: constrained 'i_SPI_MOSI' to bel 'X13/Y11/io0'
+Info: constrained 'o_SPI_MISO' to bel 'X13/Y9/io0'
+Info: constrained 'i_SPI_SCLK' to bel 'X13/Y8/io1'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:      875 LCs used as LUT4 only
+Info:      153 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      188 LCs used as DFF only
+Info: Packing carries..
+Info:        3 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        0 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting i_Clk$SB_IO_IN (fanout 367)
+Info: promoting u_pochoco.por_cnt_SB_LUT4_I3_O_SB_LUT4_I3_O[0] [reset] (fanout 202)
+Info: promoting u_pochoco.u_core.u_ctrl.lsu_busy_i_SB_LUT4_I3_O [cen] (fanout 99)
+Info: Constraining chains...
+Info:        9 LCs used to legalise carry chains.
+Info: Checksum: 0x23d2284c
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    1230/   1280    96%
+Info: 	        ICESTORM_RAM:      13/     16    81%
+Info: 	               SB_IO:      27/     72    37%
+Info: 	               SB_GB:       3/      8    37%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+
+Info: Placed 27 cells based on constraints.
+Info: Creating initial analytic placement for 1046 cells, random placement wirelen = 17702.
+Info:     at initial placer iter 0, wirelen = 466
+Info:     at initial placer iter 1, wirelen = 467
+Info:     at initial placer iter 2, wirelen = 471
+Info:     at initial placer iter 3, wirelen = 468
+Info: Running main analytical placer, max placement attempts per cell = 202566.
+Info:     at iteration #1, type ALL: wirelen solved = 469, spread = 8889, legal = 10421; time = 0.02s
+Info:     at iteration #2, type ALL: wirelen solved = 629, spread = 8738, legal = 9869; time = 0.02s
+Info:     at iteration #3, type ALL: wirelen solved = 634, spread = 8728, legal = 10119; time = 0.02s
+Info:     at iteration #4, type ALL: wirelen solved = 657, spread = 8495, legal = 10157; time = 0.02s
+Info:     at iteration #5, type ALL: wirelen solved = 853, spread = 8490, legal = 9945; time = 0.02s
+Info:     at iteration #6, type ALL: wirelen solved = 1106, spread = 8325, legal = 9622; time = 0.02s
+Info:     at iteration #7, type ALL: wirelen solved = 1209, spread = 8608, legal = 10060; time = 0.02s
+Info:     at iteration #8, type ALL: wirelen solved = 1476, spread = 7889, legal = 9621; time = 0.01s
+Info:     at iteration #9, type ALL: wirelen solved = 1436, spread = 7460, legal = 9704; time = 0.02s
+Info:     at iteration #10, type ALL: wirelen solved = 1539, spread = 7518, legal = 9798; time = 0.02s
+Info:     at iteration #11, type ALL: wirelen solved = 1720, spread = 7652, legal = 8838; time = 0.02s
+Info:     at iteration #12, type ALL: wirelen solved = 1718, spread = 7644, legal = 8883; time = 0.02s
+Info:     at iteration #13, type ALL: wirelen solved = 1787, spread = 7694, legal = 9444; time = 0.02s
+Info:     at iteration #14, type ALL: wirelen solved = 2069, spread = 7603, legal = 8964; time = 0.01s
+Info:     at iteration #15, type ALL: wirelen solved = 1915, spread = 7535, legal = 8928; time = 0.01s
+Info:     at iteration #16, type ALL: wirelen solved = 2163, spread = 7244, legal = 9023; time = 0.02s
+Info: HeAP Placer Time: 0.34s
+Info:   of which solving equations: 0.18s
+Info:   of which spreading cells: 0.01s
+Info:   of which strict legalisation: 0.10s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 523, wirelen = 8838
+Info:   at iteration #5: temp = 0.000000, timing cost = 500, wirelen = 7166
+Info:   at iteration #10: temp = 0.000000, timing cost = 440, wirelen = 6881
+Info:   at iteration #15: temp = 0.000000, timing cost = 486, wirelen = 6735
+Info:   at iteration #16: temp = 0.000000, timing cost = 484, wirelen = 6735 
+Info: SA placement time 0.25s
+
+Info: Max frequency for clock 'i_Clk$SB_IO_IN_$glb_clk': 45.23 MHz (PASS at 25.00 MHz)
+
+Info: Max delay <async>                         -> posedge i_Clk$SB_IO_IN_$glb_clk: 1.82 ns
+Info: Max delay posedge i_Clk$SB_IO_IN_$glb_clk -> <async>                        : 5.60 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 4 endpoint(s)
+Info:          + represents [1,4) endpoint(s)
+Info: [ 17889,  18940) |****+
+Info: [ 18940,  19991) |****************+
+Info: [ 19991,  21042) |*****+
+Info: [ 21042,  22093) |*******************+
+Info: [ 22093,  23144) |****+
+Info: [ 23144,  24195) |********+
+Info: [ 24195,  25246) |*+
+Info: [ 25246,  26297) | 
+Info: [ 26297,  27348) |+
+Info: [ 27348,  28399) |**************+
+Info: [ 28399,  29450) |********+
+Info: [ 29450,  30501) |*+
+Info: [ 30501,  31552) |*******+
+Info: [ 31552,  32603) |********************+
+Info: [ 32603,  33654) |**************************+
+Info: [ 33654,  34705) |*****+
+Info: [ 34705,  35756) |*************+
+Info: [ 35756,  36807) |*******************+
+Info: [ 36807,  37858) |*********************************************+
+Info: [ 37858,  38909) |************************************************************ 
+Info: Checksum: 0x1d5a5f68
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 4255 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      209        790 |  209   790 |      3599|       0.15       0.15|
+Info:       2000 |      640       1359 |  431   569 |      3262|       0.12       0.27|
+Info:       3000 |     1018       1981 |  378   622 |      2875|       0.12       0.39|
+Info:       4000 |     1328       2615 |  310   634 |      2346|       0.14       0.53|
+Info:       5000 |     1841       3102 |  513   487 |      2095|       0.11       0.64|
+Info:       6000 |     2374       3569 |  533   467 |      1859|       0.09       0.73|
+Info:       7000 |     2893       4024 |  519   455 |      1546|       0.09       0.83|
+Info:       8000 |     3420       4472 |  527   448 |      1254|       0.12       0.94|
+Info:       9000 |     3970       4911 |  550   439 |      1018|       0.14       1.08|
+Info:      10000 |     4526       5330 |  556   419 |       777|       0.17       1.25|
+Info:      11000 |     5148       5708 |  622   378 |       711|       0.16       1.41|
+Info:      12000 |     5691       6153 |  543   445 |       499|       0.18       1.59|
+Info:      13000 |     6146       6683 |  455   530 |       158|       0.15       1.74|
+Info:      13675 |     6518       6987 |  372   304 |         0|       0.15       1.89|
+Info: Routing complete.
+Info: Router1 time 1.89s
+Info: Checksum: 0x2dbbc0e7
+
+Info: Critical path report for clock 'i_Clk$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  2.15  2.15 Source u_pochoco.u_ram.mem.0.0_RAM.RDATA_2
+Info:    routing  0.59  2.73 Net u_pochoco.u_ram.mem.0.0_RDATA_1[2] (3,3) -> (4,4)
+Info:                          Sink u_pochoco.u_ram.mem.0.0_RDATA_5_SB_LUT4_I3_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  3.05 Source u_pochoco.u_ram.mem.0.0_RDATA_5_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  0.59  3.64 Net u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3[1] (4,4) -> (4,4)
+Info:                          Sink u_pochoco.u_core.u_rf.u_bankA.u_lo_WE_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  3.95 Source u_pochoco.u_core.u_rf.u_bankA.u_lo_WE_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_O_LC.O
+Info:    routing  0.59  4.54 Net u_pochoco.u_core.u_rf.u_bankA.u_lo_WE_SB_LUT4_O_I1_SB_LUT4_O_I2[3] (4,4) -> (4,4)
+Info:                          Sink u_pochoco.u_core.u_rf.u_bankA.u_lo_WE_SB_LUT4_O_I1_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  4.92 Source u_pochoco.u_core.u_rf.u_bankA.u_lo_WE_SB_LUT4_O_I1_SB_LUT4_O_LC.O
+Info:    routing  1.33  6.25 Net u_pochoco.u_core.u_rf.u_bankA.u_lo_WE_SB_LUT4_O_I0[1] (4,4) -> (4,10)
+Info:                          Sink u_pochoco.u_core.u_rf.u_bankA.u_lo_WE_SB_LUT4_O_I1_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  6.56 Source u_pochoco.u_core.u_rf.u_bankA.u_lo_WE_SB_LUT4_O_I1_SB_LUT4_I3_LC.O
+Info:    routing  1.33  7.89 Net u_pochoco.u_core.u_if.pc_next_SB_LUT4_O_3_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I1_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_O_1_I1_SB_LUT4_I3_O[1] (4,10) -> (1,11)
+Info:                          Sink u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_7_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_O_I3_SB_LUT4_I2_O_SB_LUT4_O_I2_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  8.21 Source u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_7_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_O_I3_SB_LUT4_I2_O_SB_LUT4_O_I2_SB_LUT4_O_1_LC.O
+Info:    routing  0.59  8.80 Net u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_7_SB_LUT4_O_I3_SB_LUT4_O_1_I1_SB_LUT4_O_I3_SB_LUT4_I2_O_SB_LUT4_O_I2[2] (1,11) -> (1,11)
+Info:                          Sink u_pochoco.u_core.u_if.pc_next_SB_LUT4_O_3_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I1_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_O_1_I1_SB_LUT4_I2_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  9.11 Source u_pochoco.u_core.u_if.pc_next_SB_LUT4_O_3_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I1_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_O_1_I1_SB_LUT4_I2_LC.O
+Info:    routing  0.90  10.01 Net u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_I2_1_O_SB_LUT4_I2_O[0] (1,11) -> (4,11)
+Info:                          Sink u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_I2_1_O_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  10.39 Source u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_I2_1_O_SB_LUT4_O_LC.O
+Info:    routing  0.59  10.98 Net u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_I2_1_O[1] (4,11) -> (5,12)
+Info:                          Sink u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_I2_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  11.30 Source u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_I2_O_SB_LUT4_O_LC.O
+Info:    routing  0.59  11.88 Net u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_I2_O[1] (5,12) -> (6,12)
+Info:                          Sink u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_I2_1_O_SB_LUT4_I2_O_SB_LUT4_I3_1_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  12.20 Source u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_I2_1_O_SB_LUT4_I2_O_SB_LUT4_I3_1_O_SB_LUT4_O_LC.O
+Info:    routing  1.27  13.47 Net u_pochoco.u_core.u_id.stall_i_SB_DFFR_D_Q_SB_LUT4_O_I3_SB_LUT4_I3_1_O_SB_LUT4_I2_1_O_SB_LUT4_I2_O_SB_LUT4_I3_1_O[3] (6,12) -> (8,10)
+Info:                          Sink u_pochoco.u_core.u_if.pc_next_SB_LUT4_O_3_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I1_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  13.79 Source u_pochoco.u_core.u_if.pc_next_SB_LUT4_O_3_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I1_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  0.59  14.38 Net u_pochoco.u_core.u_if.pc_next_SB_LUT4_O_3_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I1_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O[2] (8,10) -> (8,9)
+Info:                          Sink u_pochoco.u_ram.mem.1.1_RDATA_4_SB_LUT4_I2_O_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  14.69 Source u_pochoco.u_ram.mem.1.1_RDATA_4_SB_LUT4_I2_O_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  0.59  15.28 Net u_pochoco.u_ram.mem.1.1_RDATA_4_SB_LUT4_I2_O_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3[3] (8,9) -> (8,10)
+Info:                          Sink u_pochoco.u_ram.mem.1.1_RDATA_4_SB_LUT4_I2_O_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  15.59 Source u_pochoco.u_ram.mem.1.1_RDATA_4_SB_LUT4_I2_O_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_LC.O
+Info:    routing  1.22  16.81 Net u_pochoco.u_ram.mem.1.1_RDATA_4_SB_LUT4_I2_O_SB_LUT4_I3_O_SB_LUT4_O_1_I3[1] (8,10) -> (11,10)
+Info:                          Sink u_pochoco.u_ram.mem.1.1_RDATA_4_SB_LUT4_I2_O_SB_LUT4_I3_O_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  17.13 Source u_pochoco.u_ram.mem.1.1_RDATA_4_SB_LUT4_I2_O_SB_LUT4_I3_O_SB_LUT4_O_1_LC.O
+Info:    routing  0.59  17.71 Net u_pochoco.u_core.u_if.pc_next_SB_LUT4_O_4_I2[2] (11,10) -> (11,11)
+Info:                          Sink u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_8_SB_LUT4_O_I2_SB_LUT4_O_1_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  18.03 Source u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_8_SB_LUT4_O_I2_SB_LUT4_O_1_I3_SB_LUT4_O_LC.O
+Info:    routing  0.59  18.62 Net u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_8_SB_LUT4_O_I2_SB_LUT4_O_1_I3[3] (11,11) -> (11,11)
+Info:                          Sink u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_8_SB_LUT4_O_I2_SB_LUT4_O_1_I3_SB_LUT4_I2_LC.I2
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  19.00 Source u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_8_SB_LUT4_O_I2_SB_LUT4_O_1_I3_SB_LUT4_I2_LC.O
+Info:    routing  1.27  20.27 Net u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_8_SB_LUT4_O_I2_SB_LUT4_O_1_I3_SB_LUT4_I2_O[2] (11,11) -> (9,12)
+Info:                          Sink u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /Users/ics/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  20.65 Source u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA_SB_LUT4_O_LC.O
+Info:    routing  1.27  21.92 Net u_pochoco.u_core.u_rf.u_bankA.u_lo_WDATA (9,12) -> (10,9)
+Info:                          Sink u_pochoco.u_core.u_rf.u_bankA.u_lo_RAM.WDATA_0
+Info:      setup  0.10  22.02 Source u_pochoco.u_core.u_rf.u_bankA.u_lo_RAM.WDATA_0
+Info: 7.54 ns logic, 14.48 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge i_Clk$SB_IO_IN_$glb_clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source i_Switch[2]$sb_io.D_IN_0
+Info:    routing  1.65  1.65 Net i_Switch[2]$SB_IO_IN (13,6) -> (12,1)
+Info:                          Sink u_pochoco.u_periph.btn_meta_q_SB_DFFR_Q_DFFLC.I0
+Info:                          Defined in:
+Info:                               rtl/pochoco_periph.v:21.22-21.27
+Info:      setup  0.47  2.12 Source u_pochoco.u_periph.btn_meta_q_SB_DFFR_Q_DFFLC.I0
+Info: 0.47 ns logic, 1.65 ns routing
+
+Info: Critical path report for cross-domain path 'posedge i_Clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  0.54  0.54 Source o_LED_SB_DFFER_Q_2_DFFLC.O
+Info:    routing  2.65  3.19 Net o_LED[1]$SB_IO_OUT (12,5) -> (1,16)
+Info:                          Sink o_Segment1_A_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               rtl/pochoco_periph.v:20.22-20.28
+Info:      logic  0.38  3.56 Source o_Segment1_A_SB_LUT4_O_LC.O
+Info:    routing  0.59  4.15 Net o_Segment1_G$SB_IO_OUT (1,16) -> (1,16)
+Info:                          Sink o_Segment2_A_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               rtl/pochoco_soc.v:21.49-21.61
+Info:      logic  0.31  4.47 Source o_Segment2_A_SB_LUT4_O_LC.O
+Info:    routing  1.28  5.75 Net o_Segment2_G$SB_IO_OUT (1,16) -> (4,17)
+Info:                          Sink o_Segment2_G$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               rtl/pochoco_soc.v:23.49-23.61
+Info: 1.23 ns logic, 4.51 ns routing
+
+Info: Max frequency for clock 'i_Clk$SB_IO_IN_$glb_clk': 45.41 MHz (PASS at 25.00 MHz)
+
+Info: Max delay <async>                         -> posedge i_Clk$SB_IO_IN_$glb_clk: 2.12 ns
+Info: Max delay posedge i_Clk$SB_IO_IN_$glb_clk -> <async>                        : 5.75 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 4 endpoint(s)
+Info:          + represents [1,4) endpoint(s)
+Info: [ 17979,  19019) |*******+
+Info: [ 19019,  20059) |************+
+Info: [ 20059,  21099) |***********+
+Info: [ 21099,  22139) |*************+
+Info: [ 22139,  23179) |******+
+Info: [ 23179,  24219) |********+
+Info: [ 24219,  25259) |+
+Info: [ 25259,  26299) | 
+Info: [ 26299,  27339) |+
+Info: [ 27339,  28379) |*+
+Info: [ 28379,  29419) |*+
+Info: [ 29419,  30459) |**********************+
+Info: [ 30459,  31499) |***+
+Info: [ 31499,  32539) |********+
+Info: [ 32539,  33579) |***+
+Info: [ 33579,  34619) |*****+
+Info: [ 34619,  35659) |*******************************************************+
+Info: [ 35659,  36699) |*************+
+Info: [ 36699,  37739) |***********************************************+
+Info: [ 37739,  38779) |************************************************************ 
+
+Info: Program finished normally.

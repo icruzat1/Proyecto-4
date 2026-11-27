@@ -1,0 +1,16 @@
+Patrimonio final:          8353
+Ordenes ejecutadas:        4
+Perdida maxima:            3254
+No operar:                 10000
+Comprar y mantener:        6695
+Peor caso precio->decision: 307 ciclos (disponibles: 2262)
+Detalle por tick en decisiones.csv
+PASS MISO sin valores X
+PASS el programa escribe DECISION
+PASS el programa lee todos los precios
+PASS la decision llega antes del siguiente tick
+Testbenchs aprobados: 4/4
+- /Users/ics/Desktop/Universidad/UAndes/Segundo Semestre - 2026/Arquitectura de Computadores/proyecto-4/tb/original/tb_proyecto_4.sv:149: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.051 devel
+- Verilator: $finish at 200ms; walltime 0.710 s; speed 281.871 ms/s
+- Verilator: cpu 0.709 s on 1 threads; allocated 2 MB

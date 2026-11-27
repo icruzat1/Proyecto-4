@@ -1,0 +1,16 @@
+mercado,anterior,nueva,rondas,mejores,empates,peores,mediana_diferencias,diferencia_medianas,llega_solo_nueva,llega_solo_anterior
+AAPL,swing30,swing30_v2,15,6,0,9,-349,-418,0,0
+AAPL,swing30_v2,swing30_v3,15,0,14,1,0,0,0,0
+AAPL,swing30,swing30_v3,15,6,0,9,-349,-418,0,0
+AMD,swing30,swing30_v2,15,10,2,3,164,491,0,0
+AMD,swing30_v2,swing30_v3,15,2,12,1,0,295,0,0
+AMD,swing30,swing30_v3,15,10,2,3,164,786,0,0
+META,swing30,swing30_v2,15,9,0,6,98,-226,0,0
+META,swing30_v2,swing30_v3,15,1,13,1,0,0,1,0
+META,swing30,swing30_v3,15,9,0,6,98,-226,1,0
+NFLX,swing30,swing30_v2,15,6,1,8,-95,-1246,0,0
+NFLX,swing30_v2,swing30_v3,15,1,11,3,0,0,0,0
+NFLX,swing30,swing30_v3,15,6,1,8,-95,-1246,0,0
+TOTAL,swing30,swing30_v2,60,31,3,26,48.5,-340.0,0,0
+TOTAL,swing30_v2,swing30_v3,60,4,50,6,0.0,3.0,1,0
+TOTAL,swing30,swing30_v3,60,31,3,26,48.5,-337.0,1,0

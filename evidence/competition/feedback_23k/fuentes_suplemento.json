@@ -1,0 +1,18 @@
+[
+  {
+    "mercado": "AMD",
+    "repo": "syncster-data/historical-market-data",
+    "revision": "eff0dac55d843b3b83caec819efa213021a3e3e5",
+    "path": "data/stocks/1m/A/AMD.parquet",
+    "sha256": "3b0ffd18282dc4d6b69ff4f0195408d008ea89753570a7c8987a00dc310ebc60",
+    "bytes": 27246420
+  },
+  {
+    "mercado": "META",
+    "repo": "syncster-data/historical-market-data",
+    "revision": "eff0dac55d843b3b83caec819efa213021a3e3e5",
+    "path": "data/stocks/1m/M/META.parquet",
+    "sha256": "52906b63cf817d7565cd7df9887abd7608acd2d7da2d931d28d38684a9fed4c0",
+    "bytes": 27445728
+  }
+]

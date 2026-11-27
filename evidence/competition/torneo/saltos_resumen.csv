@@ -1,0 +1,5 @@
+tanda,regla,ternas,media,mediana,q25,q10,mediana_pareada,victorias,empates,bajo30000,porcentaje_gana,aperturas_detectadas,cobertura_ticks,top20_apertura,mediana_efecto_comision
+G,libre,2300,33341.52,31100.0,28298.0,25363.5,-3953.5,491,0,894,21.35,1070,4.67,416,31.0
+G,sobre_ancla,2300,36805.08,36799.5,33598.75,30687.5,874.5,1386,1,185,60.26,1070,4.67,416,31.0
+H,libre,2300,35689.56,33843.5,29413.25,26130.1,-5505.0,706,0,649,30.7,1068,4.81,425,50.0
+H,sobre_ancla,2300,38447.28,36513.0,33017.75,30549.1,-1146.5,744,0,183,32.35,1068,4.81,425,50.0

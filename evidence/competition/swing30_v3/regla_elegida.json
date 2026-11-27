@@ -1,0 +1,14 @@
+{
+  "rule": "proteccion",
+  "p": 16,
+  "q": 8,
+  "cierre": 35473,
+  "dd": 14.8136,
+  "b1": 0,
+  "b2": 0,
+  "b3": 0,
+  "b4": 1077,
+  "mediana": 0.0,
+  "minimo": 0,
+  "admisible": 1
+}

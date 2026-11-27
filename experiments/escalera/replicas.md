@@ -1,0 +1,3 @@
+# Sensibilidad de la tanda oficial
+
+Al terminar el sorteo 2026112601 se fija una comprobación de selección de fechas. Se incluyen todas las diez semillas consecutivas 2026112602 a 2026112611 con el mismo intervalo temporal posterior al desarrollo y los mismos criterios de disponibilidad. No se modifica ningún parámetro. Se publican en bloque los resultados de los diez sorteos, incluyendo los desfavorables. Cada sorteo contiene cinco intervalos disjuntos por empresa. Entre sorteos las sesiones pueden repetirse; no constituyen 250 observaciones independientes. También se reportan los pares cuya serie SPI nunca toca 1 y la banda causal de ±50 %. La selección de firmware se toma de desarrollo y la comparación oficial permanece la del primer sorteo.

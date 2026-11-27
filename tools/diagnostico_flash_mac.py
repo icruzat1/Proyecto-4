@@ -25,11 +25,22 @@ ACTIVITY_COMPETITION = PROJECT / 'evidence/synthesis/activity/candidata/trade.bi
 CHANNEL100R_TEST = PROJECT / 'evidence/selftest/channel100r/test.bin'
 CHANNEL100R_COMPETITION = PROJECT / 'evidence/synthesis/channel100r/candidata/trade.bin'
 ANCLA_TEST = PROJECT / 'evidence/selftest/ancla/test.bin'
+ANCLA_PRACTICA_TEST = PROJECT / 'evidence/selftest/ancla_practica/test.bin'
 ANCLA_COMPETITION = PROJECT / 'evidence/synthesis/ancla/candidata/trade.bin'
+SELECTOR_COMPETITION = PROJECT / 'evidence/synthesis/selector/candidata/trade.bin'
+SELECTOR3_COMPETITION = PROJECT / 'evidence/synthesis/selector3/candidata/trade.bin'
+SELECTOR3_DISPLAY = PROJECT / 'evidence/synthesis/selector3_display/candidata/trade.bin'
+SELECTOR4_DISPLAY = PROJECT / 'evidence/synthesis/selector4_display/candidata/trade.bin'
 SWING30P_TEST = PROJECT / 'evidence/selftest/swing30p/test.bin'
 SWING30P_COMPETITION = PROJECT / 'evidence/synthesis/swing30p/candidata/trade.bin'
 SWING30_TEST = PROJECT / 'evidence/selftest/swing30/test.bin'
 SWING30_COMPETITION = PROJECT / 'evidence/synthesis/swing30/candidata/trade.bin'
+SWING30_V2_COMPETITION = PROJECT / 'evidence/synthesis/swing30_v2/candidata/trade.bin'
+SWING30_V2_TEST = PROJECT / 'evidence/selftest/swing30_v2/test.bin'
+SWING30_V3_COMPETITION = PROJECT / 'evidence/synthesis/swing30_v3/candidata/trade.bin'
+SWING30_V3_TEST = PROJECT / 'evidence/selftest/swing30_v3/test.bin'
+SWING30_V2_1_EXPERIMENTAL = PROJECT / 'evidence/synthesis/swing30_v2_1/experimental/trade.bin'
+SWING30_V3_1_EXPERIMENTAL = PROJECT / 'evidence/synthesis/swing30_v3_1/experimental/trade.bin'
 SWING21_TEST = PROJECT / 'evidence/selftest/swing21/test.bin'
 SWING21_COMPETITION = PROJECT / 'evidence/synthesis/swing21/experimental/trade.bin'
 SWING_TEST = PROJECT / 'evidence/selftest/swing/test.bin'
@@ -156,7 +167,27 @@ def program_flash(programmer, directory, previous, image=BITSTREAM, selftest=Fal
     verified = read_flash(programmer, directory, 'verificacion_final')
     if verified != (expected, True):
         raise RuntimeError('La lectura final o CDONE no coinciden con lo esperado.')
-    if image == ANCLA_TEST:
+    if image in (SWING30_V2_TEST, SWING30_V3_TEST):
+        version = 'v3' if image == SWING30_V3_TEST else 'v2'
+        print(f'Autoprueba Swing30 {version} cargada. D2 señala 288 respuestas correctas y D1 señala un fallo.')
+        print(f'Para recibir los precios de la maestra, cargue la imagen con --program-swing30-{version}.')
+    elif image in (SWING30_V2_1_EXPERIMENTAL, SWING30_V3_1_EXPERIMENTAL):
+        version = 'v2.1' if image == SWING30_V2_1_EXPERIMENTAL else 'v3.1'
+        print(f'Swing30 {version} experimental cargada. Es una imagen independiente, no el selector.')
+        print('Para recuperar Ancla/S2/S3, usar --program-selector3-display.')
+    elif image == SELECTOR4_DISPLAY:
+        print('Selector cargado. SW1: Ancla (A); SW2: Swing v2.1 (S2); SW3: Swing v3.1 (S3); SW4: Swing v3 (S4).')
+        print('Elija antes del primer precio. La selección queda fija hasta reiniciar.')
+    elif image == SELECTOR3_DISPLAY:
+        print('Selector cargado. SW1: Ancla (A); SW2: Swing30 v2 (S2); SW3: Swing30 v3 (S3).')
+        print('La S usa el mismo patrón que el 5 en el display de siete segmentos.')
+    elif image == SELECTOR3_COMPETITION:
+        print('Selector cargado. Antes del primer precio: SW1 Ancla, SW2 Swing30 v2, SW3 Swing30 v3.')
+        print('D1, D2 y D3 indican la estrategia. La selección queda fija hasta reiniciar la placa.')
+    elif image == SELECTOR_COMPETITION:
+        print('Selector cargado. Antes del primer precio, SW1 elige Ancla y SW2 elige Swing30 v3.')
+        print('D1 indica Ancla y D2 indica Swing. La selección queda fija hasta reiniciar la placa.')
+    elif image in (ANCLA_TEST, ANCLA_PRACTICA_TEST):
         print('Autoprueba Ancla cargada. Solo D2 indica 288 respuestas correctas. D1 indica fallo.')
         print('Con D2, --program-ancla carga la versión de competencia. --program-swing30 recupera Swing30.')
     elif image == SWING30P_TEST:
@@ -320,8 +351,31 @@ def main():
                        help='Carga Canal100R para la maestra externa.')
     modes.add_argument('--prueba-ancla', dest='activity_image', action='store_const', const=ANCLA_TEST,
                        help='Autoprueba de 288 tramas de Ancla.')
+    modes.add_argument('--prueba-ancla-practica', dest='activity_image', action='store_const',
+                       const=ANCLA_PRACTICA_TEST,
+                       help='Autoprueba de Ancla con 288 precios de practica.csv.')
     modes.add_argument('--program-ancla', dest='activity_image', action='store_const', const=ANCLA_COMPETITION,
                        help='Carga la versión de Ancla para la maestra.')
+    modes.add_argument('--program-selector', dest='activity_image', action='store_const', const=SELECTOR_COMPETITION,
+                       help='Carga el selector SW1 Ancla / SW2 Swing30 v3.')
+    modes.add_argument('--program-selector3', dest='activity_image', action='store_const', const=SELECTOR3_COMPETITION,
+                       help='Carga SW1 Ancla / SW2 Swing30 v2 / SW3 Swing30 v3.')
+    modes.add_argument('--program-selector3-display', dest='activity_image', action='store_const', const=SELECTOR3_DISPLAY,
+                       help='Carga el selector de tres opciones con indicadores A, S2 y S3.')
+    modes.add_argument('--program-selector4-display', dest='activity_image', action='store_const', const=SELECTOR4_DISPLAY,
+                       help='Carga el selector de cuatro opciones con indicadores A, S2, S3 y S4.')
+    modes.add_argument('--program-swing30-v2', dest='activity_image', action='store_const', const=SWING30_V2_COMPETITION,
+                       help='Graba y verifica la imagen Swing30 v2 evaluada con practica.csv.')
+    modes.add_argument('--program-swing30-v2-1', dest='activity_image', action='store_const', const=SWING30_V2_1_EXPERIMENTAL,
+                       help='Graba Swing v2.1 experimental individual; sustituye temporalmente el selector.')
+    modes.add_argument('--prueba-swing30-v2', dest='activity_image', action='store_const', const=SWING30_V2_TEST,
+                       help='Autoprueba con 288 precios reales de practica.csv y resultado en D2/D1.')
+    modes.add_argument('--program-swing30-v3', dest='activity_image', action='store_const', const=SWING30_V3_COMPETITION,
+                       help='Graba y verifica la imagen de competencia Swing30 v3.')
+    modes.add_argument('--program-swing30-v3-1', dest='activity_image', action='store_const', const=SWING30_V3_1_EXPERIMENTAL,
+                       help='Graba Swing v3.1 experimental individual; sustituye temporalmente el selector.')
+    modes.add_argument('--prueba-swing30-v3', dest='activity_image', action='store_const', const=SWING30_V3_TEST,
+                       help='Autoprueba de la salida por retroceso con 288 precios de practica.csv.')
     modes.add_argument('--prueba-swing30p', dest='activity_image', action='store_const', const=SWING30P_TEST,
                        help='Autoprueba física de Swing30 protegida.')
     modes.add_argument('--program-swing30p', dest='activity_image', action='store_const', const=SWING30P_COMPETITION,
@@ -399,7 +453,10 @@ def main():
         print('Diagnóstico: lectura uniforme. No se obtuvo evidencia de un bitstream en flash.')
         return 1
 
-    known = [ANCLA_TEST, ANCLA_COMPETITION, SWING30P_TEST, SWING30P_COMPETITION, CHANNEL100R_TEST, CHANNEL100R_COMPETITION, SWING30_TEST, SWING30_COMPETITION, SWING21_TEST, SWING21_COMPETITION, SWING_TEST, SWING_COMPETITION, SCALED_TEST, SCALED_COMPETITION, COMPETITION_BITSTREAM, ACTIVITY_COMPETITION, ACTIVITY_TEST, FILTERED_COMPETITION, FILTERED_TEST,
+    known = [ANCLA_TEST, ANCLA_PRACTICA_TEST, ANCLA_COMPETITION, SELECTOR_COMPETITION, SELECTOR3_COMPETITION, SELECTOR3_DISPLAY, SELECTOR4_DISPLAY,
+             SWING30_V2_TEST, SWING30_V2_COMPETITION, SWING30_V3_TEST, SWING30_V3_COMPETITION,
+             SWING30_V2_1_EXPERIMENTAL, SWING30_V3_1_EXPERIMENTAL,
+             SWING30P_TEST, SWING30P_COMPETITION, CHANNEL100R_TEST, CHANNEL100R_COMPETITION, SWING30_TEST, SWING30_COMPETITION, SWING21_TEST, SWING21_COMPETITION, SWING_TEST, SWING_COMPETITION, SCALED_TEST, SCALED_COMPETITION, COMPETITION_BITSTREAM, ACTIVITY_COMPETITION, ACTIVITY_TEST, FILTERED_COMPETITION, FILTERED_TEST,
              BITSTREAM, PROJECT.parent / 'Proyecto 1/top.bin',
              PROJECT.parent / 'Proyecto 1/_build/default/hardware.bin']
     matches = [path for path in known if path.is_file() and first.startswith(path.read_bytes())]

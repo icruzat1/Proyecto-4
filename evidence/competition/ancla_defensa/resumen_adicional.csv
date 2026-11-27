@@ -1,0 +1,10 @@
+grupo,escala,regla,n,empresas,mediana,caida,mediana_equilibrada,pierden,pierden_pct,meta15,meta15_pct,meta23,meta23_pct,criterio
+adicional,banda25,SW1,3,3,11159,23.09,11668.33,0,0.0,0,0.0,0,0.0,0.0
+adicional,banda25,seis_alza,3,3,13819,23.09,13624,1,33.3333,1,33.3333,0,0.0,0.0
+adicional,banda25,pico16,3,3,10769,23.09,11522.33,0,0.0,0,0.0,0,0.0,0.0
+adicional,banda50,SW1,3,3,11507,11.5,11458,0,0.0,0,0.0,0,0.0,0.0
+adicional,banda50,seis_alza,3,3,10784,17.37,11284.67,1,33.3333,0,0.0,0,0.0,-33.3333
+adicional,banda50,pico16,3,3,11339,11.5,11545.67,0,0.0,0,0.0,0,0.0,0.0
+adicional,extremos100,SW1,3,3,10680,23.4,11090.33,1,33.3333,0,0.0,0,0.0,-33.3333
+adicional,extremos100,seis_alza,3,3,13600,23.4,13583.67,1,33.3333,1,33.3333,0,0.0,0.0
+adicional,extremos100,pico16,3,3,10621,23.4,12670,1,33.3333,1,33.3333,0,0.0,0.0

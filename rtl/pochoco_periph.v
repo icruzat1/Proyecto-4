@@ -26,6 +26,47 @@ module pochoco_periph (
   wire [5:0] off    = addr_i[7:2];
   wire       access = sel_i & req_i;
 
+  // Synchronize physical push buttons used by the selectable firmware.
+`ifdef P4_SELECTOR4
+  reg [3:0] btn_meta_q, btn_sync_q;
+  always @(posedge clk_i or negedge rst_ni) begin
+    if (!rst_ni) begin
+      btn_meta_q <= 4'b0;
+      btn_sync_q <= 4'b0;
+    end else begin
+      btn_meta_q <= btn_i;
+      btn_sync_q <= btn_meta_q;
+    end
+  end
+  wire [3:0] buttons = btn_sync_q;
+`elsif P4_SELECTOR3
+  reg [2:0] btn_meta_q, btn_sync_q;
+  always @(posedge clk_i or negedge rst_ni) begin
+    if (!rst_ni) begin
+      btn_meta_q <= 3'b0;
+      btn_sync_q <= 3'b0;
+    end else begin
+      btn_meta_q <= btn_i[2:0];
+      btn_sync_q <= btn_meta_q;
+    end
+  end
+  wire [3:0] buttons = {btn_i[3], btn_sync_q};
+`elsif P4_SELECTOR
+  reg [1:0] btn_meta_q, btn_sync_q;
+  always @(posedge clk_i or negedge rst_ni) begin
+    if (!rst_ni) begin
+      btn_meta_q <= 2'b0;
+      btn_sync_q <= 2'b0;
+    end else begin
+      btn_meta_q <= btn_i[1:0];
+      btn_sync_q <= btn_meta_q;
+    end
+  end
+  wire [3:0] buttons = {btn_i[3:2], btn_sync_q};
+`else
+  wire [3:0] buttons = btn_i;
+`endif
+
   // LEDs and raw digit registers
   
   reg [3:0]  led_q;
@@ -88,14 +129,30 @@ module pochoco_periph (
     end
   endfunction
 
+`ifdef P4_SELECTOR4_DISPLAY
+  // S2 y S3 son v2.1 y v3.1; S4 indica la v3 original.
+  assign seg1_o = (led_q[1] | led_q[2] | led_q[3]) ? 7'b1101101 : 7'b0000000;
+  assign seg2_o = led_q[0] ? 7'b1110111 :
+                  led_q[1] ? 7'b1011011 :
+                  led_q[2] ? 7'b1001111 :
+                  led_q[3] ? 7'b1100110 : 7'b0000000;
+`elsif P4_SELECTOR3_DISPLAY
+  // La selección ya queda latched en LED[2:0]; muestra S2/S3 o una A aislada.
+  // En siete segmentos la S se representa con el mismo patrón que el número 5.
+  assign seg1_o = (led_q[1] | led_q[2]) ? 7'b1101101 : 7'b0000000;
+  assign seg2_o = led_q[0] ? 7'b1110111 :
+                  led_q[1] ? 7'b1011011 :
+                  led_q[2] ? 7'b1001111 : 7'b0000000;
+`else
   assign seg1_o = hex2seg(digit_q[7:4]);
   assign seg2_o = hex2seg(digit_q[3:0]);
+`endif
 
   always @(posedge clk_i or negedge rst_ni) begin
     if (!rst_ni) rdata_o <= 32'b0;
     else if (access & ~we_i) begin
       case (off)
-        6'd2: rdata_o <= {28'b0, btn_i};
+        6'd2: rdata_o <= {28'b0, buttons};
         // \\
 `ifdef P4_CYCLE_COUNTER
         6'd3: rdata_o <= cycles_q;

@@ -1,0 +1,40 @@
+{
+  "clave": "AMD_20260717_1200",
+  "ejecucion_siguiente": {
+    "carteras": [
+      {
+        "acciones": 55,
+        "caja": 3065
+      },
+      {
+        "acciones": 0,
+        "caja": 10760
+      }
+    ],
+    "precio": 140,
+    "tick": 241
+  },
+  "estrategias": [
+    "Cierre confirmado",
+    "Venta a ocho"
+  ],
+  "finales": [
+    21303,
+    25127
+  ],
+  "ordenes": [
+    39,
+    78
+  ],
+  "primera_orden_distinta": {
+    "acciones": 55,
+    "caja": 3065,
+    "decisiones": [
+      0,
+      183
+    ],
+    "precio": 139,
+    "primera_compra": 126,
+    "tick": 240
+  }
+}

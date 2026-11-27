@@ -1,0 +1,13 @@
+{
+  "serie": "tb/practica.csv",
+  "sha256": "9db90594ce790c7d046f4045a0affcefdb04012a7f2e2ab989ba45d15794ec7f",
+  "longitud_serie": 20000,
+  "longitud_ventana": 20000,
+  "inicios_posibles": 1,
+  "rondas_sorteadas": 1,
+  "semilla": 20261124,
+  "inicio_posiciones": [
+    0
+  ],
+  "advertencia": "Los inicios de la misma serie pueden solaparse. Los resultados no son una probabilidad de competencia ni muestras independientes."
+}

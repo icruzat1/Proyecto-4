@@ -1,0 +1,2 @@
+fuente,sesion,paso,muestreo,tick,inicios,desde_fuente,hasta_fuente,inicio_ajuste,inicio_validacion,correlacion,pendiente,constante,val_exacto,val_error_hasta1,val_n,val_mae,resto_n,resto_exacto,resto_error_hasta1,pasa
+control_inyectado,sintetica,2,observaciones,0,47002,2020-01-02 00:00:00+00:00,2020-02-09 04:39:00+00:00,2020-01-02 16:57:00+00:00,2020-01-05 11:37:00+00:00,0.99958983,2.000431004,-32.732088,1980,2000,2000,0.01,18000,17789,18000,1

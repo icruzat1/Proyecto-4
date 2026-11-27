@@ -1,0 +1,102 @@
+{
+  "instrucciones": 147,
+  "celdas": 1060,
+  "capacidad": 1280,
+  "fmax_mhz": 47.21,
+  "objetivo_mhz": 25,
+  "bitstream_sha256": "750d627dc11a939698a9a0dd4f1ff67af26c26ffcce6a0a14fc8e694c24f4762",
+  "assembly_sha256": "53be6f195b4d7c40eef320933879ec01c7374fe4c2873d12ec49f10557355e45",
+  "rtl_sha256": {
+    "rtl/espino_core/espino_alu.v": "b2c9d809834d54f798230cbf43b1451d625851db7ed97eeade2c9a81d0aa4503",
+    "rtl/espino_core/espino_controller.v": "bd82d8404d8f09de2a6968da87e6a7e9c750af9138a4b74c43b3ec89a742c215",
+    "rtl/espino_core/espino_core.v": "9e3e3cae616a4ff057ddcb01728bf8f912eab721d26e3a5fe68daf1c68e9905c",
+    "rtl/espino_core/espino_decoder.v": "33e913fec63d9fc899e27a10a31493b3bcb634a86cc0fc10d70ed391febf7ad3",
+    "rtl/espino_core/espino_id_stage.v": "740698037d1e4372e3e26c3a828143debb71b62992d7a69e21ed3b6fc128c704",
+    "rtl/espino_core/espino_if_stage.v": "4734ae2fb9cd60c8f5019be50303504e50e6d25bc09d09a3f06d396d1c5902f4",
+    "rtl/espino_core/espino_load_store_unit.v": "76051d9aba219452dc4e80fd47f306d024c40aea47050dd59fc3c821ea7f5954",
+    "rtl/espino_core/espino_register_file.v": "a19d94587e54d05373a257c95e515979d2f7910328ec8920f649d280bc07b212",
+    "rtl/pochoco_periph.v": "c73f7f4ba62c5a379a23dbe1191e88d42d9cde7cbac332dc62ab8a20f64497aa",
+    "rtl/pochoco_ram.v": "0eda65a86c53f468ec10342706a9be87c3cfdf1b64f4b7c6ec64c57db0ba1fd8",
+    "rtl/pochoco_soc.v": "456efb16b313d6149f44e9d3cd879538747bfadd05c0c5fc6bcac7680b207810",
+    "rtl/pochoco_spi_slave.v": "b5a99ef1870b1c38945d35b8352c12d6c5b8384e4fb3dfb83c1586bd8732b047",
+    "rtl/pochoco_window.v": "1722c6ee501821f84d27590abb3f21c7428a40dfaaca3b9bbfbc943a19954396",
+    "rtl/trade_top.v": "93dd466aa955da5489fc0d9a312a945f6f32fa3f714844fdea790e27e2b9766d",
+    "tb/tb_proyecto_4.sv": "8ee9298b18126b51a7c53ed02cd181d4c74e98f61211a21c685640c3ada59142",
+    "goboard.pcf": "3a05f16c2a9b6b09e92546113f61ac7a8d0e322310ce949ffaf60c9a4672b75f"
+  },
+  "simulaciones": [
+    {
+      "serie": "practica",
+      "ticks": 20000,
+      "patrimonio": 9703,
+      "ordenes": 37,
+      "ciclos_max": 455,
+      "plazo_ciclos": 2262,
+      "verificacion": "5/5, bytes y carteras por tick",
+      "sha_precios": "1f0e504e7e88e77180a625146a14e5e15f114193eb63840219ecca6226573113",
+      "sha_ordenes": "41cee21970a9fefb5f2b83f378f3f514e3e9da63dd01fcc13f5552c6d6957509",
+      "eventos": []
+    },
+    {
+      "serie": "NFLX",
+      "ticks": 20000,
+      "patrimonio": 13757,
+      "ordenes": 22,
+      "ciclos_max": 422,
+      "plazo_ciclos": 2262,
+      "verificacion": "5/5, bytes y carteras por tick",
+      "sha_precios": "7a1726c1231cb07346121aecea16e9e710597c63b9880bafca65d1e7c06519c9",
+      "sha_ordenes": "06bca0aab75c5248ae5ef0bbad31f7105812f56b009cba7ecab5d04d06b09a3d",
+      "eventos": []
+    },
+    {
+      "serie": "AAPL",
+      "ticks": 20000,
+      "patrimonio": 8982,
+      "ordenes": 29,
+      "ciclos_max": 429,
+      "plazo_ciclos": 2262,
+      "verificacion": "5/5, bytes y carteras por tick",
+      "sha_precios": "d99bdd64eaf35cae677afba319265a20541ffce62ce5bb42070ca17a7db04e6e",
+      "sha_ordenes": "27b7749638a0d8eac0dbe7f8027b4a30df64aae7e377c64a3625431c479cf228",
+      "eventos": []
+    },
+    {
+      "serie": "TSLA",
+      "ticks": 20000,
+      "patrimonio": 16225,
+      "ordenes": 37,
+      "ciclos_max": 457,
+      "plazo_ciclos": 2262,
+      "verificacion": "5/5, bytes y carteras por tick",
+      "sha_precios": "03bf008257e0a5e1904cca99de40d85fcac55e1dfc86fb8debff327f6ceae288",
+      "sha_ordenes": "5bdedc0bbd43b5daadae637f8c6b898effea79bd9b185e9e65a0025d38f9ac90",
+      "eventos": []
+    },
+    {
+      "serie": "AMD",
+      "ticks": 20000,
+      "patrimonio": 19330,
+      "ordenes": 67,
+      "ciclos_max": 511,
+      "plazo_ciclos": 2262,
+      "verificacion": "5/5, bytes y carteras por tick",
+      "sha_precios": "85a94aa60d4343ecb7d3efea746966b1fe552e879dfeec138ed5261debf3a0d9",
+      "sha_ordenes": "e16570d3d5a357793723f9249327a696fda3e2a2bef37d8235b899408588c877",
+      "eventos": []
+    },
+    {
+      "serie": "META",
+      "ticks": 20000,
+      "patrimonio": 7161,
+      "ordenes": 34,
+      "ciclos_max": 437,
+      "plazo_ciclos": 2262,
+      "verificacion": "5/5, bytes y carteras por tick",
+      "sha_precios": "6deaf679040669e17d43ca1e27d42107d0d4381301084786d79d740c61450185",
+      "sha_ordenes": "366f0716325a82e91bfd8908bcf235e33b1e34d878641314f274c43f8f022a5f",
+      "eventos": []
+    }
+  ],
+  "placa_fisica": false
+}

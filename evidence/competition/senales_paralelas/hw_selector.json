@@ -1,0 +1,12 @@
+{
+  "instrucciones": 416,
+  "sintesis": {
+    "ruta_completa": false,
+    "celdas": 1434,
+    "capacidad": 1280,
+    "lut4": 1184,
+    "bram": 13,
+    "fmax_mhz": null
+  },
+  "simulaciones": []
+}

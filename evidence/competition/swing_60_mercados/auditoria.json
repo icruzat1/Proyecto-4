@@ -1,0 +1,46 @@
+{
+  "capital_inicial": 10000,
+  "comision": 5,
+  "maximo_orden": 63,
+  "objetivo": 23000,
+  "rondas_historicas": 60,
+  "versiones": [
+    "swing30",
+    "swing30_v2",
+    "swing30_v3"
+  ],
+  "simulaciones_historicas": 180,
+  "rondas_con_referencia_original_comprobada": 60,
+  "simulaciones_rtl": 18,
+  "ticks_cotejados_en_rtl": 360000,
+  "periodo_spi_ns": 100000,
+  "reloj_hz": 25000000,
+  "placa_fisica": false,
+  "fuentes_sha256": {
+    "evidence/competition/feedback_23k/insumos_nuevos.npz": "c03d50803e4a7ce4ef1b40c785defaa602e8701ce7f2dbc29a76fdbc1c336e73",
+    "evidence/competition/feedback_23k/bloques_nuevos.csv": "04b30dce1b3ee741be8c0eef797ce098fc135ce3be97074881b1f24556c74c69",
+    "evidence/competition/feedback_23k/evaluacion_nueva.csv": "54692d4511fe74339b96e2b4eda6a7c6f10c1c6c393d9cdd33b3c76137bc3380",
+    "strategy/swing30.py": "181233a1a7d36cf6293852554a2f25045fcdbbbc10c27e41bee6c74b39b8bfe9",
+    "strategy/swing30_v2.py": "78af160dcd15cd806b0f7608d95cab5aabde470175b9e3a278f64bf428fbf49d",
+    "strategy/swing30_v3.py": "81d89c1a7862e86586bb58cb079dab8990e59e7baa213ec4bb7f3bbbfcb8053e",
+    "sw/trade_swing30.s": "4b3242eb51e2b8c13e7489f6fbccadaa54f25bcf0538f7657702922746563494",
+    "sw/trade_swing30_v2.s": "fc5d867fdb1e97edc8a75793608e7f3012d3f4faf40c04bfd27861e08530ba07",
+    "sw/trade_swing30_v3.s": "3a6e2ec4dd6d784c2414700996f2b8a0753a7babc58deb562c6dc04a6ba90a06",
+    "tools/medir_swing_por_mercado.py": "3ac8cf97c743cc9479c9e030630ddeb1ec4a530d5219120fe15de18809ebaca3",
+    "tools/comparar_practicas.py": "3205d1ef801f9fee9f7b8a8aeb087746aee8afb7049d52b011609ecef7c7c40b",
+    "strategy/reference.py": "faf5b4a3be3f954e93a807fd0b05d20e8a3964d08ba57741bc30d72e994d64ba",
+    "strategy/evaluar_feedback23.py": "ebc00345f07b0d6e97c9ec7885fbf493c4ab9cd9a6e84040913199ac754932df",
+    "strategy/filtered.py": "12fbef2120437129e1a3e547e24aaef31ad2f27c48639cfc5f7ec592e8249193",
+    "strategy/swing.py": "75ced0f4bf1a79c663374cf3485950e435146bb04fdfec0daf033e737792fb6e",
+    "tb/practica.csv": "9db90594ce790c7d046f4045a0affcefdb04012a7f2e2ab989ba45d15794ec7f"
+  },
+  "salidas_sha256": {
+    "rondas.csv": "d7e5f8b154930b775160ccce5c0c20cf7e92298a6e603d5a9d8a17a94f3e28a7",
+    "por_mercado.csv": "4bc8abf82d66747272ac6242e6c0a387843ab0c14c20c3cd9f372347d1d8a60d",
+    "comparacion_pareada.csv": "01cb07c56d97d2e384aa064e1b4bc8367790482049d23254eb169ffe852910b8",
+    "rondas_comparadas.csv": "4d84e7f562e544641886217531d2cbd00009dbd6da99d890e882327525e7d342",
+    "sin_solapamiento_meta.csv": "ce1eec5f0373d9eb5c36e5932ed2b6daa3777115b3443dc61e69f3c95942b7bc",
+    "control_practica.csv": "d45a60736aebbb7cdab7caed25f064a9cbf69f9013b778f9ca96828a1203eed2",
+    "comprobacion_rtl.csv": "bf4c948b72bacd2cbe7b63c2fb7510d27035f89bf826a5b80729d12564e52436"
+  }
+}
